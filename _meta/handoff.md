@@ -47,7 +47,21 @@ Website läuft unter <https://fdoebbelin.github.io/Knowledge/>. Kurse aus `01-Co
 
 ## Nächster Schritt
 
-**`02-Tech/Linux` fortsetzen:** Durchgang 3 Sway/Hyprland/Wayland (10), 4 Netzwerk und Dienste (10), 5 Anwendungen, Wine, CUDA, Steam (16).
+**Pause (2026-11-29), auf Wunsch des Eigentümers, bis alle Chatprotokolle zur Windows-Rettung beisammen sind.**
+
+Anlass: Nach einer gescheiterten Linux-Installation war eine Windows-Installation verschwunden, im schlimmsten Fall mit zerstörter Partitionstabelle. Der Eigentümer möchte **auch die bisher weggelassenen Teile** zur Boot- und Windows-Rettung übernommen haben, zusammen mit dem Wissen aus den Protokollen.
+
+- **Plan:** neuer Strukturzettel als Rettungspfad (Arbeitstitel „Windows nach gescheiterter Linux-Installation zurückholen“): nichts mehr schreiben und Abbild sichern → Partitionstabelle prüfen und ggf. wiederherstellen → Bootmodus → ESP und Startdateien → Booteintrag (`efibootmgr`, Firmware-Setup, UEFI-Shell) → in einer VM eingrenzen → Windows-Bootmanager neu aufbauen. Vorhandene Zettel weiterverwenden.
+- **Aus dem Archiv nachzuholen:** Firmware-Setup, UEFI-Shell `bcfg`, Fehlerbilder, `bcdedit`/`bcdboot` aus `UEFI-Boot/01-…`; Sitzungsprotokoll vom 21.10. (bisher `verworfen`) und `13-winpe-rettungs-vm`. Tasten und Menüs je Hersteller diesmal aufnehmen, Unbelegtes als „aus eigener Notiz, nicht geprüft“ kennzeichnen.
+- **Fehlt im Archiv:** nach Stichwortsuche keine Anleitung zur Wiederherstellung einer Partitionstabelle – nur aus den Protokollen, **nichts erfinden**.
+- **Offen:** Soll auch „Passwort-Reset über Live-System“ (CachyOS/Arch, verworfen) zurückkommen?
+- **Zerlegung erst vorschlagen**, wenn der Eigentümer sagt, dass die Protokolle vollständig sind.
+
+**Chatprotokolle nicht committen:** Das Repository ist öffentlich, und `inbox/` wird nicht von Git ignoriert. Auf dem Windows-Rechner liegt ein erstes Protokoll **unversioniert** in `inbox/`; es ist ungelesen und absichtlich **nicht** gepusht. Auf einem anderen System kommt es nur über einen nicht öffentlichen Weg an. Protokolle gehören in einen Ordner außerhalb des Repositorys. Vor dem Lesen Zugangsdaten entfernen lassen; `git add` nie mit `-A` oder ganz `inbox/`.
+
+**Danach `02-Tech/Linux` fortsetzen:** Durchgang 3 Sway/Hyprland/Wayland (10), 4 Netzwerk und Dienste (10), 5 Anwendungen, Wine, CUDA, Steam (16). Vor dem Vorschlag Layering und Hyprland-Bezug ansprechen.
+
+**Auf einem anderen System:** `git pull`; Archiv-Klon holen bzw. aktualisieren und `KNOWLEDGE_ARCHIV` mitgeben; Nushell ab 0.114. Das Gedächtnis von Claude Code und das Hilfsskript zum maskierten Lesen liegen nur auf dem Windows-Rechner – die Vorgaben stehen hier. Maskiertes Lesen heißt: jede Zeile, die auf Muster für Passwörter, Schlüssel, Tokens oder Anmeldedaten passt, **ganz** ersetzen, bei umbrochenen Befehlen auch die Folgezeile.
 
 **Vorgaben des Eigentümers für Fedora Sway Atomic:** CachyOS-Leitfäden anpassen oder weglassen. **Im Standardablauf wird nichts gelayert** – nichts übernehmen, dessen üblicher Weg `rpm-ostree install` voraussetzt, und das schon vor dem Zerlegungsvorschlag ansprechen.
 
@@ -55,7 +69,7 @@ Website läuft unter <https://fdoebbelin.github.io/Knowledge/>. Kurse aus `01-Co
 
 **Praxistest offen:** Die Zettel aus `02-Tech/Virtualization` sind an Dokumentation geprüft, aber nicht auf Fedora ausgeführt – zuerst der virtiofs-Entwurf sowie Quadlet, Pod, `:Z` und der QEMU-Befehl zur SSD-Prüfung (echtes Laufwerk, Vorsicht).
 
-**Nächster Archivbereich:** noch nicht entschieden (`02-Tech/Linux` und `Terminal` passen zur Zielgruppe). Vor dem Lesen nach Zugangsdaten suchen und **jede verdächtige Zeile vollständig maskieren** – das Maskieren einzelner Werte hat bei `02-Tech/Git` versagt.
+**Beim Migrieren:** Vor dem Lesen nach Zugangsdaten suchen und **jede verdächtige Zeile vollständig maskieren** – das Maskieren einzelner Werte hat bei `02-Tech/Git` versagt.
 
 **Vor dem Migrieren prüfen, ob der lokale Archiv-Klon aktuell ist** (`git fetch`, dann Vergleich mit `origin/main`). Auf dem Windows-Rechner lag er am 2026-11-28 31 Commits zurück, weil `git fetch` über SSH scheiterte; er ist jetzt auf HTTPS umgestellt und auf Stand `bdd3689`. Die an diesem Tag vorher aus dem alten Stand übernommenen Notizen unterscheiden sich, soweit geprüft, nur in entfernten Wikilinks, Linklisten und Formatierung. Neuere Inhalte in anderen Bereichen (z. B. `02-Tech/AI/OpenCode`, Helix) sind beim Weitermigrieren zu beachten.
 
