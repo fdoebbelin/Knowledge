@@ -16,5 +16,6 @@ Wissensbasis zu Linux, Softwareentwicklung, Virtualisierung und Containern – a
 - [[Software modellieren mit UML]] – die Diagrammarten und zwei leicht verwechselte Beziehungen
 - [[Web und Browser]] – Internet und Web, Code im Browser, Solid und Linked Data
 - [[Künstliche Intelligenz]] – lokale Sprachmodelle und KI-Agenten: wie sie arbeiten und wie man sie absichert
+- [[Virtualisierung und Container]] – VMs und Container, ihre Bausteine, Rechte und Isolation
 - [[Entwickeln auf Fedora Atomic]] – Toolbx, Flatpak und Tauri auf einem unveränderlichen System
 - [[Git und Dateiablage]] – wie Git Dateien speichert und wie man sie zwischen Projekten weiterreicht
