@@ -90,7 +90,17 @@ altpfad,ergebnis,zettel,datum,notiz
 02-Tech/Virtualization/Docker/Benutzer aus einer lokalen Gruppe entfernen.md,verworfen,,2026-11-29,allgemeine Windows- und AD-Verwaltung
 02-Tech/Virtualization/Docker/Rebuild images.md,teilweise,202611291610,2026-11-29,Aussagen zu Cache und force-recreate berichtigt
 02-Tech/Virtualization/Docker/als normale Benutzer ausführen.md,teilweise,202611291613,2026-11-29,Gruppe docker-users; Abfragen des Benutzernamens weggelassen
+02-Tech/Virtualization/Podman/00 Installationsarten.md,verworfen,,2026-11-29,Windows/WSL2
+02-Tech/Virtualization/Podman/00 Warum WSL2-Installation die beste Wahl ist.md,verworfen,,2026-11-29,Windows/WSL2; fast wortgleich mit Installationsarten
+02-Tech/Virtualization/Podman/01 Podman in Windows WSL2.md,verworfen,,2026-11-29,Windows/WSL2-Installationsanleitung
+02-Tech/Virtualization/Podman/02 LAMP Pod Setup mit Podman.md,teilweise,202611291619,2026-11-29,nur Pod-Prinzip; LAMP-Aufbau weggelassen
+02-Tech/Virtualization/Podman/Installation/00 Podman in Windows WSL2 - Optimierter Installationsleitfaden.md,verworfen,,2026-11-29,Windows/WSL2-Installationsanleitung
+02-Tech/Virtualization/Podman/Installation/01 Übersicht der Lösungen.md,verworfen,,2026-11-29,Uebersicht zu den WSL-Skripten
+02-Tech/Virtualization/Podman/Installation/hardware-analyzer.ps1.md,verworfen,,2026-11-29,Skript fuer WSL-Ressourcen
+02-Tech/Virtualization/Podman/Installation/wsl-monitor.ps1.md,verworfen,,2026-11-29,Skript fuer WSL-Ressourcen
+02-Tech/Virtualization/Podman/Installation/wsl-resource-manager.ps1.md,verworfen,,2026-11-29,Skript fuer WSL-Ressourcen
 02-Tech/Virtualization/Toolbx.md,verworfen,,2026-11-29,Stichwortnotiz; Kernpunkte durch vorhandene Zettel abgedeckt
+02-Tech/Virtualization/podman-docker-cachyos-leitfaden.md,teilweise,202611291621 202611291628 202611291622 202611291619 202611291623 202611291609 202611291620 202611291612 202611291626 202611291629 202611291627 202611291625 202611291624,2026-11-29,"Fuer Fedora Atomic neu formuliert und an Dokumentation geprueft; pacman, Distrobox, Docker-Installation, Setup-Skript, Befehlstabellen sowie Kurs- und Hardwarebezug weggelassen; enable bei Quadlet und SELinux-Hinweis berichtigt"
 04-Languages/Rust/Tauri/Von der leeren Toolbx zur installierten Flatpak-App.md,uebernommen,202611262015 202611262016 202611262017 202611262018 202611262019 202611262020 202611262021 202611262022 202611262023 202611262024 202611262025 202611262026 202611262027 202611262028 202611262029 202611262030 202611262031,2026-11-26,"16 Zettel + Quelle; Volltext als Anhang in fdoebbelin/Tauri-Kurs; Versionsstände, Beispiel-App, Setup-Skript, Spickzettel weggelassen; Nushell-Präfix-Aussage überholt"
 "05-Notes/Clippings/AI/Anthropic sagt, dass über 90 % von Claudes Code mittlerweile von KI geschrieben wird.md",verworfen,,2026-11-28,KI-Zusammenfassung mit zeitgebundenen Zahlen
 05-Notes/Clippings/AI/KI-Programmiertools verlagern den Fokus von Geschwindigkeit zu Governance.md,verworfen,,2026-11-28,KI-Zusammenfassung mit zeitgebundenen Zahlen

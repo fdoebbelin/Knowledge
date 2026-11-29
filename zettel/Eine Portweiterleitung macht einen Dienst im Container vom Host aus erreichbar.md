@@ -6,7 +6,9 @@ tags:
   - container/docker
   - sicherheit
 created: 2026-11-29
-herkunft: 02-Tech/Virtualization/00 Einrichtung einer Container-Umgebung.md
+herkunft:
+  - 02-Tech/Virtualization/00 Einrichtung einer Container-Umgebung.md
+  - 02-Tech/Virtualization/podman-docker-cachyos-leitfaden.md
 ---
 
 Ein Dienst in einem Container lauscht in dessen eigenem Netzwerk. Damit man ihn über den Host erreicht, **veröffentlicht** man beim Start einen Port. Die Angabe lautet `-p HOSTPORT:CONTAINERPORT`:
@@ -16,6 +18,8 @@ docker run -d -p 8080:80 --name webserver nginx
 ```
 
 Der Webserver lauscht im Container auf Port 80. Auf dem Host ist er unter `http://localhost:8080` erreichbar. `-d` lässt den Container im Hintergrund laufen.
+
+Die Anweisung `EXPOSE` in einem Dockerfile veröffentlicht dagegen **nichts**. Sie hält nur fest, auf welchem Port der Dienst im Container lauscht. Beim Start braucht es trotzdem `-p`, oder `-P`, das die so genannten Ports auf Ports des Hosts legt.
 
 ## Nicht nur für den eigenen Rechner
 
@@ -36,3 +40,4 @@ Laut Docker-Dokumentation konnten vor Version 28.0.0 Rechner im selben Netzsegme
 ## Quellen
 
 - Docker-Dokumentation: [Port publishing and mapping](https://docs.docker.com/engine/network/port-publishing/)
+- Docker-Dokumentation: [Dockerfile reference, EXPOSE](https://docs.docker.com/reference/dockerfile/)

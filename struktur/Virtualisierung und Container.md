@@ -27,6 +27,25 @@ Wie sich virtuelle Maschinen und Container unterscheiden, woraus Container beste
 - [[Eine Portweiterleitung macht einen Dienst im Container vom Host aus erreichbar]] – samt der Frage, für wen er erreichbar ist
 - [[docker compose up --build baut die Images mit Cache neu]] – Bauen, Cache und neu erzeugte Container
 
+## Mit Podman arbeiten
+
+Die Beispiele sind mit Blick auf Fedora Atomic geschrieben, die Zettel gelten aber überwiegend auch anderswo. Bei Fedora Silverblue und CoreOS ist Podman laut [podman.io](https://podman.io/docs/installation) schon dabei. Auf anderen Varianten, etwa Sway Atomic, zeigt `podman --version`, ob das auch dort gilt.
+
+- [[Ein vollständiger Image-Name legt die Registry fest]] – woher ein Image wirklich kommt
+- [[Bind-Mounts zeigen ein Host-Verzeichnis, benannte Volumes verwaltet Podman]] – wo dauerhafte Daten liegen
+- [[Die Volume-Option Z gibt einem Bind-Mount ein eigenes SELinux-Label]] – wenn SELinux den Zugriff verweigert
+- [[In einem eigenen Netzwerk erreichen sich Container über ihren Namen]] – mehrere Container verbinden
+- [[Ein Pod gibt mehreren Containern ein gemeinsames Netzwerk]] – die engere Kopplung über `localhost`
+- [[Rootless-Container öffnen standardmäßig keine Ports unter 1024]] – eine Grenze ohne root
+- [[Compose-Dateien laufen auch mit Podman]] – vorhandene Compose-Setups weiterverwenden
+- [[Multi-Stage-Builds lassen Bauwerkzeuge aus dem fertigen Image heraus]] – schlanke eigene Images
+
+## Container als Dienste
+
+- [[Quadlet macht aus einer Textdatei einen systemd-Dienst für einen Container]] – dauerhaft laufende Container
+- [[Mit Linger laufen Benutzerdienste auch ohne Anmeldung]] – Dienste ab dem Booten
+- [[podman auto-update erneuert dafür gekennzeichnete Container]] – neue Images mit Rückfall
+
 ## Rechte und Isolation
 
 - [[Wer den Docker-Daemon steuern darf, hat praktisch Root-Rechte]] – was die Gruppe `docker` wirklich gibt

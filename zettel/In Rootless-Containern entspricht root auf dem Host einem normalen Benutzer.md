@@ -6,7 +6,9 @@ tags:
   - container/podman
   - sicherheit
 created: 2026-11-29
-herkunft: 02-Tech/Virtualization/00 Recherche Virtualisierung und Container.md
+herkunft:
+  - 02-Tech/Virtualization/00 Recherche Virtualisierung und Container.md
+  - 02-Tech/Virtualization/podman-docker-cachyos-leitfaden.md
 ---
 
 Startet ein normaler Benutzer einen Container mit Podman, läuft dieser **rootless**. Möglich macht das ein **User-Namespace**: Benutzer-IDs im Container werden auf andere IDs auf dem Host abgebildet.
@@ -22,6 +24,17 @@ Prozesse, die im Container als root laufen, haben auf dem Host nicht dessen Rech
 
 Podman lässt sich auch als root betreiben. Rootless ist es dann, wenn man es als normaler Benutzer aufruft.
 
+## Getrennter Speicher
+
+Beide Betriebsarten führen ihre eigenen Images, Container und Volumes:
+
+| Aufruf | Speicherort (Voreinstellung) |
+|---|---|
+| als normaler Benutzer | `~/.local/share/containers/storage` |
+| als root | `/var/lib/containers/storage` |
+
+Ein Image, das man ohne `sudo` geholt hat, findet `sudo podman` deshalb nicht, und umgekehrt.
+
 ## Verbindungen
 
 - [[Namespaces trennen die Sicht, cgroups begrenzen den Verbrauch]] – der User-Namespace in der Reihe der anderen
@@ -32,3 +45,4 @@ Podman lässt sich auch als root betreiben. Rootless ist es dann, wenn man es al
 
 - Podman: [Rootless-Tutorial](https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md)
 - Linux-Handbuch: [newuidmap(1)](https://man7.org/linux/man-pages/man1/newuidmap.1.html)
+- Podman-Handbuch: [podman(1)](https://docs.podman.io/en/latest/markdown/podman.1.html)
