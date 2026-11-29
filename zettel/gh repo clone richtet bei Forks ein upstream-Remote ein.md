@@ -31,6 +31,7 @@ Gibt man dagegen eine vollständige Adresse an, gilt deren Protokoll. `git remot
 ## Verbindungen
 
 - [[gh liefert Git das Token für HTTPS]] – die Anmeldung, wenn über HTTPS geklont wird
+- [[Einen Fork bringt man über das upstream-Remote auf Stand]] – wozu das zweite Remote dient
 - [[gh repo create bringt ein lokales Repository zu GitHub]] – der umgekehrte Weg, vom Rechner zu GitHub
 - [[Git und Dateiablage]] – Strukturzettel zu diesem Thema
 

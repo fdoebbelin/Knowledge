@@ -72,6 +72,16 @@ altpfad,ergebnis,zettel,datum,notiz
 02-Tech/AI/OpenCode,teilweise,202611271319,2026-11-27,"Zettel AGENTS.md; Installation, Provider, Konfiguration und Berechtigungen (OpenCode V2) als Werkzeugdoku weggelassen"
 02-Tech/AI/n8n Workflow für PDFD-Analyse und Dateinamenerstellung.md,verworfen,,2026-11-27,"Chat-Protokoll, Werkzeugliste, README-Kopie oder veraltetes Angebot"
 02-Tech/Git/Arbeitsblatt-GitHub-CLI-gh.md,uebernommen,202611281433 202611281432 202611281435 202611281434,2026-11-28,"Weggelassen: Lernziele, Übungen, Kontrollfragen, Installation, Passkey-Einrichtung, Kontowechsel im Web, Beispielausgaben"
+02-Tech/Git/Cheatsheet_ Branching mit Git.md,teilweise,202611291539 202611291544 202611291540 202611291541 202611291542 202611291543,2026-11-29,"Force-Push mit Lease statt einfach erzwungen; Aliase, Umbenennen von Branches, lokales Klonen, PHP-Pruefung und Linkliste weggelassen"
+02-Tech/Git/GIT.md,verworfen,,2026-11-29,alter Konfigurationsauszug
+02-Tech/Git/Git-Workflow Atlassian Git Tutorial.md,teilweise,202611291548 202611291538 202611291547 202611291540 202611291541,2026-11-29,"Quelle und Zettel; Bilder, Werbung und SVN-Beispiel weggelassen"
+02-Tech/Git/Leitfaden zum Einrichten eines GitHub Repository.md,teilweise,202611291546,2026-11-29,Anmeldung uebernommen; Befehlsfolgen zum Anlegen und Pushen nicht gesondert uebernommen
+02-Tech/Git/Mit Git auf dem Server verbinden.md,teilweise,202611291538,2026-11-29,"Bare-Repository auf eigenem Server; Server- und Kontoangaben, Bitvise-Einstellung und Skript mit E-Mail-Versand weggelassen"
+02-Tech/Git/Quick setup.md,verworfen,,2026-11-29,kopierte Startseite eines leeren GitHub-Repositorys
+02-Tech/Git/Standardbranch auf main.md,uebernommen,202611291538,2026-11-29,
+02-Tech/Git/ssh config.md,teilweise,202611291545,2026-11-29,mit neutralen Beispielwerten; echte Hosts weggelassen
+02-Tech/Git/ssh id_rsa.pub.md,verworfen,,2026-11-29,einzelner oeffentlicher Schluessel
+02-Tech/Git/tj_git-extras.md,verworfen,,2026-11-29,Auszug aus fremder README
 04-Languages/Rust/Tauri/Von der leeren Toolbx zur installierten Flatpak-App.md,uebernommen,202611262015 202611262016 202611262017 202611262018 202611262019 202611262020 202611262021 202611262022 202611262023 202611262024 202611262025 202611262026 202611262027 202611262028 202611262029 202611262030 202611262031,2026-11-26,"16 Zettel + Quelle; Volltext als Anhang in fdoebbelin/Tauri-Kurs; Versionsstände, Beispiel-App, Setup-Skript, Spickzettel weggelassen; Nushell-Präfix-Aussage überholt"
 "05-Notes/Clippings/AI/Anthropic sagt, dass über 90 % von Claudes Code mittlerweile von KI geschrieben wird.md",verworfen,,2026-11-28,KI-Zusammenfassung mit zeitgebundenen Zahlen
 05-Notes/Clippings/AI/KI-Programmiertools verlagern den Fokus von Geschwindigkeit zu Governance.md,verworfen,,2026-11-28,KI-Zusammenfassung mit zeitgebundenen Zahlen

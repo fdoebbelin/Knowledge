@@ -28,6 +28,7 @@ Ein Passkey ersetzt diese Anmeldung nicht. Er meldet an der Website an und kann 
 ## Verbindungen
 
 - [[Das Konto in gh ist unabhängig vom Konto im Browser]] – welches Konto das Token liefert
+- [[GitHub nimmt für Git-Zugriffe kein Kontopasswort an]] – warum es ein Token oder einen SSH-Schlüssel braucht
 - [[Ein gepushtes Geheimnis muss man austauschen]] – auch das Token ist ein Geheimnis
 - [[Git und Dateiablage]] – Strukturzettel zu diesem Thema
 
