@@ -39,6 +39,7 @@ Die normale Windows-ISO startet bereits eine kleine Windows-Umgebung (**WinPE**)
 
 ## Verbindungen
 
+- [[Ob UEFI oder Legacy gilt, entscheidet sich beim Einschalten]] – die häufige Ursache auf der Seite des PCs
 - [[OVMF-Code und OVMF-Variablen müssen zueinander passen]] – die Firmware der VM
 - [[BitLocker in einer VM hängt an ihrem virtuellen TPM]] – warum eine andere Plattform nach dem Schlüssel fragen kann
 - [[KVM, QEMU und libvirt teilen sich die Arbeit]] – hier wird QEMU direkt benutzt, ohne libvirt

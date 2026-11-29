@@ -83,6 +83,16 @@ altpfad,ergebnis,zettel,datum,notiz
 02-Tech/Git/ssh config.md,teilweise,202611291545,2026-11-29,mit neutralen Beispielwerten; echte Hosts weggelassen
 02-Tech/Git/ssh id_rsa.pub.md,verworfen,,2026-11-29,einzelner oeffentlicher Schluessel
 02-Tech/Git/tj_git-extras.md,verworfen,,2026-11-29,Auszug aus fremder README
+02-Tech/Linux/Fedora/00 Ventoy Multiboot-Stick einrichten.md,teilweise,202611291738,2026-11-29,"Grundprinzip, Secure Boot und Binaerdateien; Paketinstallation, GLIM-Vergleich und Pfade weggelassen"
+02-Tech/Linux/Fedora/00b-bootmedien-mediawriter-ventoy.md,teilweise,202611291738,2026-11-29,Media Writer gegen Ventoy; Installationsschritte und Geraetebezug weggelassen
+02-Tech/Linux/Fedora/Passwort-Reset über Live-System.md,verworfen,,2026-11-29,CachyOS/Arch; Verfahren fuer Atomic nicht enthalten
+02-Tech/Linux/LINUX Live-ISOs.md,verworfen,,2026-11-29,Linkliste
+02-Tech/Linux/UEFI-Boot/01-UEFI-Booteinträge anlegen.md,teilweise,202611291732 202611291731 202611291730 202611291729,2026-11-29,"Grundlagen, efibootmgr und Fallback; Setup-Tasten und Menues je Hersteller, UEFI-Shell und Fehlertabelle weggelassen"
+02-Tech/Linux/UEFI-Boot/02-Legacy-zu-UEFI bei Fedora Atomic.md,teilweise,202611291733,2026-11-29,"als Entwurf, nicht auf echter Hardware erprobt; Pruefskript, PDF, Mainboard-Menues und PC-Bezug weggelassen"
+02-Tech/Linux/UEFI-Boot/03-btrfs und SMART im Live-System prüfen.md,teilweise,202611291736 202611291734 202611291735,2026-11-29,"btrfs, SMART und Live-System; PC-Fallbeispiel weggelassen, SMART-Aussagen eingeschraenkt"
+02-Tech/Linux/UEFI-Boot/2026-10-21 Windows-SSD und Legacy-zu-UEFI Umstellung.md,verworfen,,2026-11-29,Sitzungsprotokoll; Wesentliches in den verdichteten Notizen
+02-Tech/Linux/UEFI-Boot/Schulungs-PCs – Stand der Umstellung.md,verworfen,,2026-11-29,Arbeitsstand einzelner Rechner
+02-Tech/Linux/ddrescue.md,teilweise,202611291737,2026-11-29,Bedeutung von -N berichtigt; Kopierschutz-Bezug und Projektverweise weggelassen
 02-Tech/Virtualization/00 Einrichtung einer Container-Umgebung.md,teilweise,202611291609,2026-11-29,Arbeitsblatt; nur die Portweiterleitung uebernommen
 02-Tech/Virtualization/00 Recherche Virtualisierung und Container.md,teilweise,202611291602 202611291606 202611291605 202611291603 202611291612 202611291604 202611291611 202611291613,2026-11-29,"KI-Recherche; keine Quelle. An Dokumentation geprueft und berichtigt; Preise, Lizenzen, Benchmarks, Empfehlungen und PDF-Liste weggelassen"
 02-Tech/Virtualization/00 Virtualisierung und Container ein technischer Marktüberblick.md,teilweise,202611291614 202611291602 202611291606 202611291605 202611291607 202611291603 202611291640 202611291604,2026-11-29,"KI-Recherche; keine Quelle. Marktlage, Versionsstaende, Produkte und Kursplan weggelassen"

@@ -1,0 +1,33 @@
+---
+id: 202611291739
+title: Booten, UEFI und Rettung
+type: struktur
+tags:
+  - linux/boot
+created: 2026-11-29
+---
+
+Wie ein PC startet, was man tut, wenn er es nicht tut, und wie man dabei keine Daten verliert. Zuerst die Grundlagen zu UEFI, dann die Arbeit mit Booteinträgen, zuletzt Prüfen und Retten aus einem Live-System.
+
+## Wie der Start funktioniert
+
+- [[UEFI-Booteinträge liegen im Mainboard, nicht auf der Platte]] – das Zusammenspiel von NVRAM und EFI-Systempartition
+- [[Ob UEFI oder Legacy gilt, entscheidet sich beim Einschalten]] – den Modus erkennen
+- [[Der Fallback-Pfad startet eine Platte auch ohne Booteintrag]] – der Start ohne Eintrag
+
+## Ändern und umbauen
+
+- [[Mit BootNext testet man einen Booteintrag gefahrlos]] – `efibootmgr` mit Rückweg
+- [[Fedora Atomic lässt sich ohne Neuinstallation auf UEFI umstellen]] – Entwurf, nicht auf echter Hardware erprobt
+
+## Live-System
+
+- [[Ventoy startet viele ISOs von einem Stick, bringt aber vorkompilierte Binärdateien mit]] – Bootmedien erstellen
+- [[Aus einem Live-System rettet man Ergebnisse vor dem Herunterfahren]] – nichts beim Ausschalten verlieren
+
+## Prüfen und retten
+
+- [[Ein beschädigtes btrfs prüft man zuerst nur lesend]] – das Dateisystem untersuchen
+- [[SMART-Werte helfen zu entscheiden, ob man eine SSD tauscht]] – den Datenträger beurteilen
+- [[ddrescue rettet zuerst das Lesbare und merkt sich den Stand]] – Daten von defekten Datenträgern holen
+- [[Eine ausgebaute Windows-SSD lässt sich in einer VM prüfen]] – Platte oder PC als Ursache trennen

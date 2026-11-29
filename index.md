@@ -19,4 +19,5 @@ Wissensbasis zu Linux, Softwareentwicklung, Virtualisierung und Containern – a
 - [[Virtualisierung und Container]] – VMs und Container, ihre Bausteine, Rechte und Isolation
 - [[Virtuelle Maschinen mit KVM]] – libvirt, Windows als Gast, Sichern, Umziehen und Fehlersuche
 - [[Entwickeln auf Fedora Atomic]] – Toolbx, Flatpak und Tauri auf einem unveränderlichen System
+- [[Booten, UEFI und Rettung]] – Booteinträge, Live-Systeme und Datenrettung
 - [[Git und Dateiablage]] – wie Git Dateien speichert und wie man sie zwischen Projekten weiterreicht
