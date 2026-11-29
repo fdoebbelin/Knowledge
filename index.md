@@ -18,5 +18,6 @@ Wissensbasis zu Linux, Softwareentwicklung, Virtualisierung und Containern – a
 - [[Künstliche Intelligenz]] – lokale Sprachmodelle und KI-Agenten: wie sie arbeiten und wie man sie absichert
 - [[Virtualisierung und Container]] – VMs und Container, ihre Bausteine, Rechte und Isolation
 - [[Virtuelle Maschinen mit KVM]] – libvirt, Windows als Gast, Sichern, Umziehen und Fehlersuche
+- [[Systemcontainer mit Incus]] – Container, die sich wie Rechner verhalten: einrichten, benutzen, absichern
 - [[Entwickeln auf Fedora Atomic]] – Toolbx, Flatpak und Tauri auf einem unveränderlichen System
 - [[Git und Dateiablage]] – wie Git Dateien speichert und wie man sie zwischen Projekten weiterreicht
