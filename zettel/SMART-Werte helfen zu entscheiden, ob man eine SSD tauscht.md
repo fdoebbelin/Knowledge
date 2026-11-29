@@ -10,6 +10,8 @@ herkunft: 02-Tech/Linux/UEFI-Boot/03-btrfs und SMART im Live-System prüfen.md
 
 Datenträger führen über **SMART** Buch über sich selbst. Mit `smartctl` aus den `smartmontools` liest man das aus. Die Werte sind ein Hinweis. Weder beweisen sie Gesundheit, noch sagt jeder Wert über null den Ausfall voraus.
 
+Auf Fedora Atomic prüft man am einfachsten aus einem **Live-System**. Fehlt `smartctl` dort, lässt es sich für diese Sitzung nachinstallieren, am installierten System ändert das nichts.
+
 ```bash
 sudo smartctl -H /dev/sdX            # Gesamturteil des Laufwerks
 sudo smartctl -x /dev/sdX            # alle Angaben
