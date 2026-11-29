@@ -23,6 +23,8 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 - [[Ein Bare-Repository auf einem SSH-Server genügt als Remote]] – ein gemeinsames Repository ohne Hosting-Dienst
 - [[Die SSH-Konfiguration gibt einer Verbindung einen Kurznamen]] – kurze Adressen für Server und Remotes
 - [[Ein Upstream-Branch erspart bei Push und Pull die Zielangabe]] – die Zuordnung zwischen lokal und Remote
+- [[git status fragt das Remote nicht]] – woher die Angabe „vor/zurück“ stammt
+- [[Ein User-Timer hält die Remote-Stände im Hintergrund aktuell]] – den Fetch automatisieren
 - [[Mit pull.ff only spult git pull nur vor]] – holen, ohne nebenbei zu mergen
 - [[Git lehnt einen Push ab, wenn dem lokalen Branch Commits des Remotes fehlen]] – die Sperre, die fremde Arbeit schützt
 - [[git pull --rebase setzt eigene Commits auf den neuen Stand]] – der Ausweg mit linearer Historie, samt Konflikten

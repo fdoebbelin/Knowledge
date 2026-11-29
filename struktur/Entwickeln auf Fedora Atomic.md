@@ -11,6 +11,10 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 
 ## Das System
 
+- [[Image-basierte Fedora-Varianten tauschen das System als Ganzes]] – das Grundprinzip
+- [[Auf Fedora Atomic entscheidet die Art der Software über ihren Ort]] – Flatpak, Home, Toolbx oder Basisabbild
+- [[Flatpak-Quellen gibt es systemweit oder je Benutzer]] – Programme mit Oberfläche beziehen
+- [[Eigene Sway-Einstellungen gehören ins Home und nicht unter usr]] – Anpassungen, die Updates überstehen
 - [[Auf Fedora Atomic ist das Verzeichnis home ein Symlink]] – warum Pfade auf Host und im Container verschieden aussehen
 - [[Gelayerte Pakete liest man aus rpm-ostree aus, statt sie aufzuzählen]] – wie man das Basisimage wieder sauber bekommt
 
@@ -27,6 +31,8 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 - [[Statisch gelinkte musl-Binaries sind unabhängig von der glibc-Version]] – ein Binary für alle Umgebungen
 - [[Versionsverzeichnis und Symlink machen Updates umkehrbar]] – Installieren ohne Paketmanager
 - [[In Nushell ist PATH eine Liste]] – Umgebung einrichten in Nushell
+- [[Nushell-Befehle verdecken gleichnamige Programme]] – wann das `^` nötig ist
+- [[In interpolierten Nushell-Strings sind runde Klammern Code]] – die Falle beim Filtern mit Mustern
 - [[grep -m1 am Ende einer Pipe lässt curl abbrechen]] – ein Stolperstein beim Download-Skript
 
 ## Ausliefern als Flatpak

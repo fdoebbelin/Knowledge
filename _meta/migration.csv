@@ -83,9 +83,22 @@ altpfad,ergebnis,zettel,datum,notiz
 02-Tech/Git/ssh config.md,teilweise,202611291545,2026-11-29,mit neutralen Beispielwerten; echte Hosts weggelassen
 02-Tech/Git/ssh id_rsa.pub.md,verworfen,,2026-11-29,einzelner oeffentlicher Schluessel
 02-Tech/Git/tj_git-extras.md,verworfen,,2026-11-29,Auszug aus fremder README
+02-Tech/Linux/Fedora/00 Flathub einrichten.md,teilweise,202611291845,2026-11-29,systemweit gegen je Benutzer; Kursbezug weggelassen
 02-Tech/Linux/Fedora/00 Ventoy Multiboot-Stick einrichten.md,teilweise,202611291738,2026-11-29,"Grundprinzip, Secure Boot und Binaerdateien; Paketinstallation, GLIM-Vergleich und Pfade weggelassen"
+02-Tech/Linux/Fedora/00 Werkzeuge ins HOME-Verzeichnis installieren.md,teilweise,202611291843 202611291847 202611291846,2026-11-29,Ortswahl und Nushell-Fallen; Helix-Skript und Konfiguration weggelassen; uebrige Gedanken schon als Zettel vorhanden
 02-Tech/Linux/Fedora/00b-bootmedien-mediawriter-ventoy.md,teilweise,202611291738,2026-11-29,Media Writer gegen Ventoy; Installationsschritte und Geraetebezug weggelassen
+02-Tech/Linux/Fedora/Akkustatus anzeigen.md,teilweise,202611291850,2026-11-29,sysfs; Hyprland-Kuerzel und acpi weggelassen
+02-Tech/Linux/Fedora/Alle ausführbaren Dateien im PATH auflisten.md,verworfen,,2026-11-29,KI-Antwort
+02-Tech/Linux/Fedora/Bluefin.md,verworfen,,2026-11-29,Stichwortnotiz
+02-Tech/Linux/Fedora/Deckelkontakt-Suspend-konfigurieren.md,teilweise,202611291848,2026-11-29,logind; Geraetebezug und Erkennung des Sensors weggelassen
+02-Tech/Linux/Fedora/Fedora Sway Atomic.md,teilweise,202611291843 202611291844 202611291842,2026-11-29,"Grundprinzip, Ortswahl und Sway-Overrides; Verweisliste weggelassen; Layering als Ausnahme eingeordnet"
+02-Tech/Linux/Fedora/GUI-Toolkit-Strategie.md,verworfen,,2026-11-29,persoenliche Hyprland-Entscheidung mit Paketinstallation
+02-Tech/Linux/Fedora/Hibernate einrichten.md,teilweise,202611291849,2026-11-29,nur Prinzip; Einrichtungsschritte fuer klassisches Fedora weggelassen; Lockdown nach Handbuch eingeordnet
+02-Tech/Linux/Fedora/Images mit Podman.md,verworfen,,2026-11-29,allgemeine KI-Antwort
+02-Tech/Linux/Fedora/Liste aller Programme die im GNOME-Startmenü angezeit werden.md,verworfen,,2026-11-29,KI-Antwort fuer Ubuntu
+02-Tech/Linux/Fedora/Login-Manager und Ruhezustand einrichten.md,verworfen,,2026-11-29,Hyprland auf klassischem Fedora mit Paketinstallation
 02-Tech/Linux/Fedora/Passwort-Reset über Live-System.md,verworfen,,2026-11-29,CachyOS/Arch; Verfahren fuer Atomic nicht enthalten
+02-Tech/Linux/Fedora/systemd-User-Timer für git fetch.md,teilweise,202611291853 202611291851 202611291852,2026-11-29,"Vorlage, Timer und git status; Prompt-Konfiguration und Nushell-Helfer weggelassen"
 02-Tech/Linux/LINUX Live-ISOs.md,verworfen,,2026-11-29,Linkliste
 02-Tech/Linux/UEFI-Boot/01-UEFI-Booteinträge anlegen.md,teilweise,202611291732 202611291731 202611291730 202611291729,2026-11-29,"Grundlagen, efibootmgr und Fallback; Setup-Tasten und Menues je Hersteller, UEFI-Shell und Fehlertabelle weggelassen"
 02-Tech/Linux/UEFI-Boot/02-Legacy-zu-UEFI bei Fedora Atomic.md,teilweise,202611291733,2026-11-29,"als Entwurf, nicht auf echter Hardware erprobt; Pruefskript, PDF, Mainboard-Menues und PC-Bezug weggelassen"
