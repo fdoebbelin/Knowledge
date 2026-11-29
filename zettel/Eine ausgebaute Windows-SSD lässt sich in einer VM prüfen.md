@@ -12,6 +12,21 @@ Startet ein Windows-Rechner nicht, lässt sich klären, ob es an der SSD oder am
 
 > **Vorsicht:** Die VM arbeitet mit dem echten Laufwerk. Schon ein Windows-Start schreibt darauf. Vorher gehören wichtige Daten gesichert. Auf dem Host darf nichts davon eingehängt sein. Bei verschlüsselter SSD den BitLocker-Wiederherstellungsschlüssel bereithalten.
 
+## Auf Fedora Sway Atomic: ausnahmsweise layern
+
+QEMU und die Firmware OVMF waren auf dem geprüften Sway-Atomic-System nicht installiert. Im Alltag soll dort nichts gelayert werden. Für dieses Beispiel ist es eine **bewusste Ausnahme**:
+
+```bash
+sudo rpm-ostree install --apply-live qemu-kvm edk2-ovmf
+```
+
+`--apply-live` macht neu hinzugefügte Pakete schon im laufenden System nutzbar, ohne Neustart. Dienste werden dabei nicht neu gestartet. Die Pakete sind als Layer vorgemerkt und bleiben so, bis man sie wieder entfernt. Das geht nach getaner Arbeit so, wirksam nach einem Neustart:
+
+```bash
+sudo rpm-ostree uninstall qemu-kvm edk2-ovmf
+systemctl reboot
+```
+
 ## Aufbau
 
 Zusätzlich liegt die Windows-ISO bei. Mit `bootindex` hat sie Vorrang. `vars.fd` ist eine frische Kopie der OVMF-Variablenvorlage, damit keine alten Booteinträge mitwirken.
@@ -43,9 +58,12 @@ Die normale Windows-ISO startet bereits eine kleine Windows-Umgebung (**WinPE**)
 - [[OVMF-Code und OVMF-Variablen müssen zueinander passen]] – die Firmware der VM
 - [[BitLocker in einer VM hängt an ihrem virtuellen TPM]] – warum eine andere Plattform nach dem Schlüssel fragen kann
 - [[KVM, QEMU und libvirt teilen sich die Arbeit]] – hier wird QEMU direkt benutzt, ohne libvirt
+- [[Gelayerte Pakete liest man aus rpm-ostree aus, statt sie aufzuzählen]] – die zusätzlichen Pakete wieder loswerden
 
 ## Quellen
 
 - QEMU-Dokumentation: [bootindex](https://www.qemu.org/docs/master/system/bootindex.html)
 - QEMU-Dokumentation: [Disk Images und Block-Treiber](https://www.qemu.org/docs/master/system/qemu-block-drivers.html)
 - Microsoft Learn: [BCDBoot](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bcdboot)
+- rpm-ostree: [Apply live](https://coreos.github.io/rpm-ostree/apply-live/)
+- rpm-ostree: [Man-Page (Quelltext)](https://github.com/coreos/rpm-ostree/blob/main/man/rpm-ostree.xml)

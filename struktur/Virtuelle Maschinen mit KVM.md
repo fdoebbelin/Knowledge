@@ -9,6 +9,8 @@ created: 2026-11-29
 
 Virtuelle Maschinen unter Linux betreiben, vor allem mit Windows als Gast. Erst die Bausteine und die Verbindung zu libvirt, dann Sichern und Umziehen, zuletzt Fehlersuche und Austausch mit dem Gast. Den Unterschied zu Containern behandelt [[Virtualisierung und Container]].
 
+Auf Fedora Sway Atomic waren die Pakete `qemu-kvm`, `edk2-ovmf`, `libvirt-daemon`, `virt-install` und `virt-manager` auf dem geprüften System nicht installiert (November 2026). Wer die Beispiele dort ausführen will, braucht sie zusätzlich. Das ist eine Ausnahme vom Grundsatz, im Alltag nichts zu layern. Ein Beispiel mit QEMU steht bei der Prüfung einer ausgebauten Windows-SSD.
+
 ## Bausteine
 
 - [[KVM, QEMU und libvirt teilen sich die Arbeit]] – wer was tut
