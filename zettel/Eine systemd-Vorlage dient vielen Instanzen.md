@@ -10,12 +10,13 @@ herkunft: 02-Tech/Linux/Fedora/systemd-User-Timer für git fetch.md
 
 Braucht man denselben Dienst mehrmals mit einem kleinen Unterschied, schreibt man eine **Vorlage** statt vieler Unit-Dateien. Ihr Name trägt ein `@` vor der Endung: `aufgabe@.service`. Eine Instanz entsteht, wenn man hinter das `@` einen Namen setzt: `aufgabe@eins.service`.
 
-In der Vorlage steht für diesen Instanznamen ein Platzhalter:
+In der Vorlage stehen für diesen Instanznamen Platzhalter:
 
 | Platzhalter | Inhalt |
 |---|---|
 | `%i` | der Instanzname, wie er im Unit-Namen steht (maskiert) |
 | `%I` | derselbe Name mit aufgehobener Maskierung |
+| `%f` | der Name als Pfad: Maskierung aufgehoben und ein `/` davor |
 
 ## Pfade als Instanzname
 
@@ -26,7 +27,7 @@ systemd-escape --path /home/anna/projekte/beispiel
 # → home-anna-projekte-beispiel
 ```
 
-So kann der Instanzname ein Verzeichnis benennen, an dem der Dienst arbeiten soll, etwa mit `WorkingDirectory=%I`. Beim Zurückwandeln eines Pfads muss der führende Schrägstrich stimmen. Das prüft man an einer Instanz mit `systemctl --user show`.
+So kann der Instanzname ein Verzeichnis benennen, an dem der Dienst arbeiten soll: mit `WorkingDirectory=%f`. Die Pfad-Maskierung **entfernt führende Schrägstriche**. `%I` ergäbe deshalb `home/anna/projekte/beispiel` ohne `/` am Anfang. Pfade in Units müssen aber absolut sein. Dafür ist `%f` da.
 
 Auch Timer lassen sich als Vorlage schreiben: `aufgabe@eins.timer` startet ohne weitere Angabe `aufgabe@eins.service`.
 

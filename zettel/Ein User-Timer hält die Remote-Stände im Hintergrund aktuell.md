@@ -15,12 +15,12 @@ Ein **systemd-Timer** des eigenen Benutzers kann regelmäßig `git fetch` ausfü
 
 ```ini
 [Unit]
-Description=git fetch für %I
-ConditionPathExists=%I/.git
+Description=git fetch für %f
+ConditionPathExists=%f/.git
 
 [Service]
 Type=oneshot
-WorkingDirectory=%I
+WorkingDirectory=%f
 ExecStart=/usr/bin/git fetch --prune --quiet
 Environment=GIT_TERMINAL_PROMPT=0
 Environment="GIT_SSH_COMMAND=ssh -o BatchMode=yes"
@@ -33,7 +33,7 @@ Die zwei `Environment`-Zeilen verhindern, dass Git oder SSH auf eine Eingabe war
 
 ```ini
 [Unit]
-Description=git fetch alle 15 Minuten für %I
+Description=git fetch alle 15 Minuten für %f
 
 [Timer]
 OnCalendar=*:0/15
@@ -44,7 +44,7 @@ Persistent=true
 WantedBy=timers.target
 ```
 
-`RandomizedDelaySec` verteilt viele Instanzen zeitlich. `Persistent` holt einen verpassten Lauf nach und wirkt nur zusammen mit `OnCalendar`.
+`%f` macht aus dem Instanznamen wieder den absoluten Pfad. `RandomizedDelaySec` verteilt viele Instanzen zeitlich. `Persistent` holt einen verpassten Lauf nach und wirkt nur zusammen mit `OnCalendar`.
 
 ## Einschalten und prüfen
 
