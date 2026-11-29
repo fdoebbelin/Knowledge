@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Stand | 2026-11-28 |
+| Stand | 2026-11-29 |
 | Branch | main |
 
 ## Stand
@@ -37,6 +37,7 @@ Website läuft unter <https://fdoebbelin.github.io/Knowledge/>. Kurse aus `01-Co
 - Schritt 5 für Projektmanagement: `fdoebbelin/Projektmanagement` (privat, 144 Dateien), Quelle „Projektmanagement-Kurs mit YouTrack und AP1-Vorbereitung“ mit `draft: true`. `alt/` und `_WICHTIG_/` auch aus der Historie des Kurs-Repos entfernt; die übrige Historie per Mustersuche auf Zugangsdaten geprüft
 - Schritt 5 für FreeCAD: `fdoebbelin/FreeCAD-Kurs` (privat, 328 Dateien inkl. neuer `LIZENZEN.md`), Quelle „FreeCAD-Kurse zu Grundlagen und Innenarchitektur“ mit `draft: true`. Von 300 Anhängen nennen 204 eine Lizenz in den Metadaten, 96 nicht. Die früher gemeldeten drei fehlenden Bilder sind nur Syntaxbeispiele im Text
 - Schritt 5 für die Datenbankkurse: `fdoebbelin/Datenbanken-SQL` (privat, 58 Dateien, Ordner `SQL-Course` und `Database-Intro`; KI-Recherchen auch aus der Historie entfernt), Quelle „Datenbanken und SQL – Einführungskurse“ mit `draft: true`
+- `02-Tech/Git` abgeschlossen: 10 Zettel (neuer Abschnitt „Branches und Remotes“ in „Git und Dateiablage“), Quelle „Atlassian – Git-Workflows im Vergleich“; 4 Altnotizen verworfen. Der E-Mail-Versand aus dem Server-Skript ist auf Entscheidung des Eigentümers weggelassen. Git-Abläufe an der Dokumentation von Git 2.56 geprüft und lokal mit einem Bare-Repository durchgespielt (nicht über SSH), SSH-Konfiguration mit `ssh -G`, GitHub- und nvie-Aussagen über zusammenfassende Seitenabrufe. Der Artikeltext bei Atlassian war nicht abrufbar; die Quelle beruht auf der Kopie im Archiv
 
 ## Nächster Schritt
 
@@ -51,8 +52,6 @@ Hinweis für Agenten: `git filter-repo` ist nicht installiert, `uvx git-filter-r
 Hinweis für Agenten: `migration.nu eintragen` verlangt, dass eine Notiz `herkunft` **exakt** auf den eingetragenen Pfad setzt (Ordner ≠ Datei darin); sonst Abbruch „Keine Notiz trägt diese herkunft“.
 
 Hinweis für Agenten: `KNOWLEDGE_ARCHIV` steht nur in `~/.config/nushell/env.nu`, die `nu scripts/…` nicht lädt. Aus bash heraus mitgeben: `KNOWLEDGE_ARCHIV=$HOME/Projekte/Knowledge-Archiv nu scripts/migration.nu …`
-
-Vorgabe für die Übernahme von `02-Tech/Git/Mit Git auf dem Server verbinden.md`: Das Skript darin übergibt ein E-Mail-Passwort im Klartext. Für eine Übernahme **einen anderen Weg zur Übermittlung vorsehen**: Das Passwort steht weder im Skript noch in der Notiz und wird nicht als Kommandozeilenargument übergeben, sondern zur Laufzeit aus einem geschützten Speicher gelesen. Den alten Wert nirgends übernehmen; das Passwort ist laut Eigentümer geändert (2026-11-28). Die Altnotiz steht weiter im öffentlichen Archiv.
 
 ## Offene Entscheidungen
 
