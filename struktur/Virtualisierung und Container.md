@@ -38,8 +38,8 @@ Die Beispiele sind mit Blick auf Fedora Atomic geschrieben, die Zettel gelten ab
 - [[In einem eigenen Netzwerk erreichen sich Container über ihren Namen]] – mehrere Container verbinden
 - [[Ein Pod gibt mehreren Containern ein gemeinsames Netzwerk]] – die engere Kopplung über `localhost`
 - [[Rootless-Container öffnen standardmäßig keine Ports unter 1024]] – eine Grenze ohne root
-- [[Compose-Dateien laufen auch mit Podman]] – vorhandene Compose-Setups weiterverwenden
 - [[Multi-Stage-Builds lassen Bauwerkzeuge aus dem fertigen Image heraus]] – schlanke eigene Images
+- [[Compose-Dateien laufen auch mit Podman]] – nur für vorhandene Compose-Dateien; für Dauerbetrieb ist Quadlet der Standard (nächster Abschnitt)
 
 ## Container als Dienste
 
