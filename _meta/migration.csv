@@ -85,11 +85,20 @@ altpfad,ergebnis,zettel,datum,notiz
 02-Tech/Git/tj_git-extras.md,verworfen,,2026-11-29,Auszug aus fremder README
 02-Tech/Virtualization/00 Einrichtung einer Container-Umgebung.md,teilweise,202611291609,2026-11-29,Arbeitsblatt; nur die Portweiterleitung uebernommen
 02-Tech/Virtualization/00 Recherche Virtualisierung und Container.md,teilweise,202611291602 202611291606 202611291605 202611291603 202611291612 202611291604 202611291611 202611291613,2026-11-29,"KI-Recherche; keine Quelle. An Dokumentation geprueft und berichtigt; Preise, Lizenzen, Benchmarks, Empfehlungen und PDF-Liste weggelassen"
-02-Tech/Virtualization/00 Virtualisierung und Container ein technischer Marktüberblick.md,teilweise,202611291614 202611291602 202611291606 202611291605 202611291607 202611291603 202611291604,2026-11-29,"KI-Recherche; keine Quelle. Marktlage, Versionsstaende, Produkte und Kursplan weggelassen"
+02-Tech/Virtualization/00 Virtualisierung und Container ein technischer Marktüberblick.md,teilweise,202611291614 202611291602 202611291606 202611291605 202611291607 202611291603 202611291640 202611291604,2026-11-29,"KI-Recherche; keine Quelle. Marktlage, Versionsstaende, Produkte und Kursplan weggelassen"
 02-Tech/Virtualization/Docker/Alpine Linux Container.md,teilweise,202611291608,2026-11-29,"Befehle run, start, exec; Systemabfragen weggelassen"
 02-Tech/Virtualization/Docker/Benutzer aus einer lokalen Gruppe entfernen.md,verworfen,,2026-11-29,allgemeine Windows- und AD-Verwaltung
 02-Tech/Virtualization/Docker/Rebuild images.md,teilweise,202611291610,2026-11-29,Aussagen zu Cache und force-recreate berichtigt
 02-Tech/Virtualization/Docker/als normale Benutzer ausführen.md,teilweise,202611291613,2026-11-29,Gruppe docker-users; Abfragen des Benutzernamens weggelassen
+02-Tech/Virtualization/KVM-QEMU/11-kvm-windows11-vm.md,teilweise,202611291643 202611291645 202611291641 202611291647 202611291644 202611291646 202611291642,2026-11-29,"Prinzipien und Beobachtungen; Containerfile, Restore-Skript, Geraete- und Projektbezug weggelassen; Standardverbindung von virt-manager offener formuliert"
+02-Tech/Virtualization/KVM-QEMU/12-dateifreigabe-host-gast.md,teilweise,202611291648,2026-11-29,"virtiofs als Entwurf, nie live erprobt; Nextcloud-Aufbau, Windows-Registry und Samba weggelassen"
+02-Tech/Virtualization/KVM-QEMU/13-winpe-rettungs-vm.md,teilweise,202611291649,2026-11-29,Vorgehen; Skript und Laufwerkskennungen weggelassen
+02-Tech/Virtualization/KVM-QEMU/KVM-QEMU Leitfaden.md,verworfen,,2026-11-29,allgemeiner KI-Leitfaden mit Arch-Installation
+02-Tech/Virtualization/KVM-QEMU/Looking Glass.md,verworfen,,2026-11-29,kurze KI-Antwort fuer Ubuntu
+02-Tech/Virtualization/KVM-QEMU/QEMU für den Export vorbereiten.md,verworfen,,2026-11-29,Kopierskript fuer eine Garuda-VM
+02-Tech/Virtualization/KVM-QEMU/QEMU-VMs Internetzugriff erlauben.md,verworfen,,2026-11-29,"ufw-Regeln, nicht fuer Fedora"
+02-Tech/Virtualization/KVM-QEMU/Sicherung einer VM.md,teilweise,202611291642,2026-11-29,KI-Antwort; TPM-Aussage berichtigt
+02-Tech/Virtualization/KVM-QEMU/Virt-Install Hinweis Erklärung.md,teilweise,202611291641,2026-11-29,ChatGPT-Verlauf zu Arch/Garuda; nur System- und Benutzersitzung
 02-Tech/Virtualization/Podman/00 Installationsarten.md,verworfen,,2026-11-29,Windows/WSL2
 02-Tech/Virtualization/Podman/00 Warum WSL2-Installation die beste Wahl ist.md,verworfen,,2026-11-29,Windows/WSL2; fast wortgleich mit Installationsarten
 02-Tech/Virtualization/Podman/01 Podman in Windows WSL2.md,verworfen,,2026-11-29,Windows/WSL2-Installationsanleitung

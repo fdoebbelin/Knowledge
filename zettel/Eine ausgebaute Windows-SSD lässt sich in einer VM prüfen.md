@@ -1,0 +1,50 @@
+---
+id: 202611291649
+title: Eine ausgebaute Windows-SSD lässt sich in einer VM prüfen
+type: zettel
+tags:
+  - virtualisierung/kvm
+created: 2026-11-29
+herkunft: 02-Tech/Virtualization/KVM-QEMU/13-winpe-rettungs-vm.md
+---
+
+Startet ein Windows-Rechner nicht, lässt sich klären, ob es an der SSD oder am PC liegt: Man schließt die ausgebaute SSD per USB-Adapter an einen Linux-Rechner an und reicht das ganze Laufwerk an eine UEFI-VM mit QEMU durch. Startet Windows dort, ist die Startkette auf der SSD weitgehend in Ordnung, und die Ursache liegt eher beim PC. In einem Fall hatte dieser im Legacy-Modus statt mit UEFI gestartet.
+
+> **Vorsicht:** Die VM arbeitet mit dem echten Laufwerk. Schon ein Windows-Start schreibt darauf. Vorher gehören wichtige Daten gesichert. Auf dem Host darf nichts davon eingehängt sein. Bei verschlüsselter SSD den BitLocker-Wiederherstellungsschlüssel bereithalten.
+
+## Aufbau
+
+Zusätzlich liegt die Windows-ISO bei. Mit `bootindex` hat sie Vorrang. `vars.fd` ist eine frische Kopie der OVMF-Variablenvorlage, damit keine alten Booteinträge mitwirken.
+
+```bash
+qemu-system-x86_64 -enable-kvm -machine q35 -cpu host -m 4G -nic none \
+  -drive if=pflash,format=raw,readonly=on,file=/usr/share/edk2/ovmf/OVMF_CODE.fd \
+  -drive if=pflash,format=raw,file=vars.fd \
+  -device ahci,id=ahci \
+  -drive file=Windows.iso,format=raw,media=cdrom,readonly=on,if=none,id=cd \
+  -device ide-cd,drive=cd,bus=ahci.0,bootindex=0 \
+  -drive file=/dev/disk/by-id/LAUFWERK,format=raw,if=none,id=win \
+  -device ide-hd,drive=win,bus=ahci.1,bootindex=1
+```
+
+Die Firmware-Pfade stammen von Fedora.
+
+- **Richtiges Laufwerk:** Namen wie `/dev/sda` wechseln. Besser den Pfad unter `/dev/disk/by-id/` nehmen und mit `lsblk` gegenprüfen.
+- **Rechte:** Statt QEMU mit `sudo` zu starten, kann man dem eigenen Benutzer vorübergehend Zugriff geben (`sudo setfacl -m u:$USER:rw GERÄT`, danach `-x u:$USER`). Unter Sway scheiterte QEMU als root an der grafischen Sitzung.
+- **CD-Abfrage:** Wer bei „Press any key to boot from CD“ nichts drückt, startet das installierte Windows.
+
+## Reparieren
+
+Die normale Windows-ISO startet bereits eine kleine Windows-Umgebung (**WinPE**). Im Setup öffnet Shift+F10 eine Konsole mit Werkzeugen wie `diskpart`, `chkdsk` und `bcdboot`. Fehlen auf der EFI-Partition die Startdateien, schreibt `bcdboot C:\Windows /s S: /f UEFI` sie neu, wenn `S:` zuvor in `diskpart` dieser Partition zugewiesen wurde. `wpeutil shutdown` beendet WinPE.
+
+## Verbindungen
+
+- [[OVMF-Code und OVMF-Variablen müssen zueinander passen]] – die Firmware der VM
+- [[BitLocker in einer VM hängt an ihrem virtuellen TPM]] – warum eine andere Plattform nach dem Schlüssel fragen kann
+- [[KVM, QEMU und libvirt teilen sich die Arbeit]] – hier wird QEMU direkt benutzt, ohne libvirt
+
+## Quellen
+
+- QEMU-Dokumentation: [bootindex](https://www.qemu.org/docs/master/system/bootindex.html)
+- QEMU-Dokumentation: [Disk Images und Block-Treiber](https://www.qemu.org/docs/master/system/qemu-block-drivers.html)
+- Microsoft Learn: [BCDBoot](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bcdboot)

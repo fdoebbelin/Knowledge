@@ -14,6 +14,7 @@ Wie sich virtuelle Maschinen und Container unterscheiden, woraus Container beste
 
 - [[Container teilen sich den Kernel des Hosts, VMs bringen einen eigenen mit]] – der Unterschied, aus dem fast alles folgt
 - [[Hypervisoren vom Typ 1 und 2 unterscheiden sich darin, worauf sie laufen]] – die Grundlage der VMs, mit KVM als Grenzfall
+- [[Virtuelle Maschinen mit KVM]] – eigener Lesepfad für den Betrieb von VMs unter Linux
 
 ## Woraus Container bestehen
 
