@@ -7,7 +7,7 @@ tags:
 created: 2026-11-29
 ---
 
-Einzelne Aufgaben rund um ein laufendes Linux-System: eigene Dienste mit systemd, Energie und Notebook. Die Abschnitte sind voneinander unabhängig. Wie der Rechner startet, steht unter [[Booten, UEFI und Rettung]], das image-basierte Fedora unter [[Entwickeln auf Fedora Atomic]].
+Einzelne Aufgaben rund um ein laufendes Linux-System: Dienste mit systemd, Dateien und Programme, Energie und Notebook. Die Abschnitte sind voneinander unabhängig. Wie der Rechner startet, steht unter [[Booten, UEFI und Rettung]], das image-basierte Fedora unter [[Entwickeln auf Fedora Atomic]].
 
 ## Eigene Dienste
 
@@ -15,9 +15,16 @@ Einzelne Aufgaben rund um ein laufendes Linux-System: eigene Dienste mit systemd
 - [[Ein User-Timer hält die Remote-Stände im Hintergrund aktuell]] – die Vorlage in der Anwendung
 - [[Mit Linger laufen Benutzerdienste auch ohne Anmeldung]] – Dienste ohne Sitzung
 - [[Neue Verzeichnisse unter var legt man auf Image-Systemen mit tmpfiles.d an]] – Verzeichnisse beim Start anlegen lassen
+- [[Nur ein Display-Manager kann aktiviert sein]] – den Anmeldebildschirm wechseln
+
+## Dateien und Programme
+
+- [[xdg-mime legt das Standardprogramm je Dateityp fest]] – bestimmen, womit sich eine Datei öffnet
+- [[Editoren ersetzen eine Datei beim Speichern oder überschreiben sie]] – warum manche Programme eine Änderung nicht bemerken
 
 ## Energie und Notebook
 
 - [[logind bestimmt, was beim Zuklappen eines Notebooks passiert]] – das Verhalten des Deckels
 - [[Für den Ruhezustand reicht zram nicht]] – Voraussetzungen und Grenzen
 - [[Den Akkustand liest man direkt aus sysfs]] – Abfrage ohne Zusatzprogramm
+- [[Ein sauberes Journal beweist nicht, dass der Rechner aus war]] – prüfen, ob das Ausschalten geklappt hat
