@@ -14,7 +14,7 @@ Wissensbasis zu Linux, Softwareentwicklung, Virtualisierung und Containern – a
 - [[Grundlagen der Informatik]] – Begriffe, Geschichte und Grundmechanismen: Berechenbarkeit, Speicherverwaltung, Grafikkoordinaten
 - [[Programmieren lernen]] – Lernumgebungen, Vorgehen in kleinen Schritten und Fehlersuche
 - [[Software modellieren mit UML]] – die Diagrammarten und zwei leicht verwechselte Beziehungen
-- [[Web und Browser]] – Internet und Web, Code im Browser, Solid und Linked Data
+- [[Web und Browser]] – Internet und Web, Code im Browser, Fingerprinting, Solid und Linked Data
 - [[Künstliche Intelligenz]] – lokale Sprachmodelle und KI-Agenten: wie sie arbeiten und wie man sie absichert
 - [[Virtualisierung und Container]] – VMs und Container, ihre Bausteine, Rechte und Isolation
 - [[Virtuelle Maschinen mit KVM]] – libvirt, Windows als Gast, Sichern, Umziehen und Fehlersuche

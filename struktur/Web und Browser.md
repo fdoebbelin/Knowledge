@@ -7,7 +7,7 @@ tags:
 created: 2026-11-27
 ---
 
-Wie das Web funktioniert, was im Browser läuft und wohin sich das Web entwickeln soll. Der Lesepfad geht von den Grundbegriffen über den Browser als Laufzeitumgebung zu den Ideen für ein Web, in dem die Daten den Menschen gehören.
+Wie das Web funktioniert, was im Browser läuft und wohin sich das Web entwickeln soll. Der Lesepfad geht von den Grundbegriffen über den Browser als Laufzeitumgebung und die Spuren, die er hinterlässt, zu den Ideen für ein Web, in dem die Daten den Menschen gehören.
 
 ## Grundbegriffe
 
@@ -19,6 +19,11 @@ Wie das Web funktioniert, was im Browser läuft und wohin sich das Web entwickel
 - [[p5.js ist Processing für den Browser]] – Zeichnen und Animieren mit einer JavaScript-Bibliothek
 - [[Python-Spiele kommen auf drei Wegen in den Browser]] – WebAssembly, Interpreter in JavaScript oder Webview
 - [[Pygame läuft nicht direkt im Browser, weil es über SDL die Hardware anspricht]] – warum die Sandbox den einfachen Weg versperrt und wie Pygbag ihn öffnet
+
+## Wiedererkannt werden
+
+- [[Ein VPN verbirgt die IP-Adresse, nicht den Fingerabdruck des Browsers]] – zwei Merkmale, zwei verschiedene Gegenmittel
+- [[Gegen Fingerprinting hilft es, auszusehen wie alle anderen]] – warum möglichst viel Absicherung auch auffallen kann
 
 ## Das nächste Web
 

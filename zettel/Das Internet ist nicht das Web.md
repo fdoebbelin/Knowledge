@@ -19,4 +19,5 @@ Neben dem Web laufen über dasselbe Internet viele andere Dienste: E-Mail, SSH, 
 
 - [[Web 3.0 und Web3 meinen zwei verschiedene Ideen]] – beide Begriffe beziehen sich auf das Web, nicht auf das Internet
 - [[Ein script-Tag mit src ignoriert seinen Inhalt]] – ein Detail aus der Web-Schicht: wie JavaScript in ein HTML-Dokument kommt
+- [[Ein VPN verbirgt die IP-Adresse, nicht den Fingerabdruck des Browsers]] – dieselbe Trennung bei der Frage, woran eine Seite Besucher erkennt
 - [[Web und Browser]] – Strukturzettel zu diesem Thema
