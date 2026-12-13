@@ -30,6 +30,7 @@ Wird es zu groß, gibt es zwei Auswege: **Git LFS** lagert große Dateien aus de
 
 - [[Git speichert gleichen Inhalt nur einmal]] – Kopien derselben Datei kosten dagegen kaum Platz
 - [[Eine gelöschte Datei bleibt in der Git-Historie]] – warum Löschen ein gewachsenes Repository nicht verkleinert
+- [[Jupytext macht aus einer Markdown-Datei ein Notebook]] – hält Bilder aus Notebook-Ausgaben aus Git heraus
 - [[Git und Dateiablage]] – Strukturzettel zu diesem Thema
 
 ## Quellen

@@ -27,4 +27,5 @@ Beim selbst geschriebenen Code ist das anders. Dort helfen sofortige Rückmeldun
 - [[Ein Bug ist ein technischer Fehler und ein falsches Bild im Kopf zugleich]] – Tracing deckt das falsche Bild auf
 - [[Wer KI-Code prüfen soll, braucht ein eigenes Programmverständnis]] – wozu diese Fähigkeit später gebraucht wird
 - [[Parsons-Puzzles üben den Programmaufbau ohne die Hürde der Syntax]] – die zweite Übungsform
+- [[Im Übungsnotebook steht nur der Aufruf, der Inhalt liegt im Modul]] – wo die Lösung so lange liegt
 - [[Programmieren lernen]] – Strukturzettel zu diesem Thema

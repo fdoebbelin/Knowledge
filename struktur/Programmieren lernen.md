@@ -13,6 +13,7 @@ Wie man Programmieren lernt und lehrt: was eine Lernumgebung leisten muss, wie m
 
 - [[Eine Lernumgebung muss die Daten zeigen, nicht den Code]] – die Kernforderung: Wirkung sichtbar machen statt sie im Kopf nachzuspielen
 - [[p5.js ist Processing für den Browser]] – ein Beispiel für eine Lernumgebung, die sofort ein Bild liefert
+- [[Im Übungsnotebook steht nur der Aufruf, der Inhalt liegt im Modul]] – Übungen so verteilen, dass Lernende nur den Code sehen, um den es geht
 
 ## Das Vorgehen
 

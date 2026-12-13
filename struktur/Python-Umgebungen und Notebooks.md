@@ -1,0 +1,24 @@
+---
+id: 202612131240
+title: Python-Umgebungen und Notebooks
+type: struktur
+tags:
+  - python/tooling
+created: 2026-12-13
+---
+
+Das Werkzeug rund um Python: in welcher Umgebung ein Programm läuft und wie man mit Notebooks arbeitet, ohne dass sie unübersichtlich werden. Die beiden Abschnitte lassen sich unabhängig voneinander lesen.
+
+## Umgebungen
+
+- [[uv run braucht keine aktivierte Umgebung]] – der einfachste Weg, in jeder Shell gleich
+- [[Nushell aktiviert eine virtuelle Umgebung mit overlay use]] – wenn man in Nushell doch aktivieren will
+- [[Mit pixi run nu öffnet sich Nushell in der Pixi-Umgebung]] – Umgebungen aus Conda-Paketen
+
+## Notebooks
+
+- [[Jupytext macht aus einer Markdown-Datei ein Notebook]] – Notebooks, die sich in Git und im Editor gut lesen
+- [[Im Übungsnotebook steht nur der Aufruf, der Inhalt liegt im Modul]] – Code auslagern, damit das Notebook lesbar bleibt
+- [[Ein zweites import lädt ein geändertes Python-Modul nicht neu]] – die Falle, sobald man eigene Module bearbeitet
+
+Wie man Programmieren lernt und lehrt, steht unter [[Programmieren lernen]].
