@@ -31,6 +31,7 @@ Dasselbe gilt bei `sudo`: Es startet ein externes Programm und kennt die Befehle
 
 - [[In interpolierten Nushell-Strings sind runde Klammern Code]] – eine zweite Stelle, an der Gewohnheiten aus anderen Shells täuschen
 - [[In Nushell ist PATH eine Liste]] – strukturierte Daten statt Text
+- [[Eine Closure ist in Nushell kein Text für externe Programme]] – was ein externes Programm als Argument annimmt
 
 ## Quellen
 
