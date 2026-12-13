@@ -18,6 +18,7 @@ Für Anfänger reicht diese Regel allein nicht. Sie können oft nicht einschätz
 
 - [[Eine Lernumgebung muss die Daten zeigen, nicht den Code]] – eine Umgebung, die den Zustand zeigt, korrigiert das falsche Bild
 - [[Inkrementelle Entwicklung baut ein Programm in Schritten, die jeder für sich laufen]] – wer in kleinen Schritten baut, muss nur die letzte Änderung verdächtigen
+- [[return liefert einen Wert, console.log zeigt ihn nur an]] – ein typisches falsches Bild am Anfang
 - [[Programmieren lernen]] – Strukturzettel zu diesem Thema
 
 ## Quellen

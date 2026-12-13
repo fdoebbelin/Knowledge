@@ -27,9 +27,14 @@ Wie man Programmieren lernt und lehrt: was eine Lernumgebung leisten muss, wie m
 - [[Eine Tracing-Aufgabe verlangt eine eigene Vorhersage vor der Lösung]] – Abläufe im Kopf durchspielen üben
 - [[Parsons-Puzzles üben den Programmaufbau ohne die Hürde der Syntax]] – Programme aus vorgegebenen Zeilen zusammensetzen
 
-## Erste Schritte im Browser
+## Einen Kurs planen
+
+- [[Ein Anfängerkurs legt auch fest, was nicht vorkommt]] – warum zur Liste der Inhalte eine Liste der Auslassungen gehört
+
+## Erste Schritte mit JavaScript
 
 - [[Ein script-Tag mit src ignoriert seinen Inhalt]] – eine stille Falle beim Einbinden von JavaScript
+- [[return liefert einen Wert, console.log zeigt ihn nur an]] – woher ein unerklärliches `undefined` kommt
 
 ## Quellen
 

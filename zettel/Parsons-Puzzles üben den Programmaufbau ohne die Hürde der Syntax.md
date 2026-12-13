@@ -29,4 +29,5 @@ Das Puzzle liegt zwischen Lesen und freiem Schreiben und eignet sich als Zwische
 - [[Eine Tracing-Aufgabe verlangt eine eigene Vorhersage vor der Lösung]] – die zweite Übungsform: Abläufe nachvollziehen statt zusammensetzen
 - [[Wer KI-Code prüfen soll, braucht ein eigenes Programmverständnis]] – wozu das Üben ohne KI dient
 - [[Abstraktion lernt man, indem man konkreten Code schrittweise verallgemeinert]] – ein weiterer Zwischenschritt zum eigenen Programm
+- [[Ein Anfängerkurs legt auch fest, was nicht vorkommt]] – die Hürde der Syntax schon bei der Kursplanung klein halten
 - [[Programmieren lernen]] – Strukturzettel zu diesem Thema
