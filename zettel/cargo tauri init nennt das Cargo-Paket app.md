@@ -33,7 +33,8 @@ ls src-tauri/target/release | where type == file | get name
 
 - [[withGlobalTauri macht Tauri ohne Bundler nutzbar]] – die zweite Einstellung, die ein schlankes Tauri-Projekt braucht
 - [[Gebaut wird gegen dieselbe Umgebung, in der später gelaufen wird]] – im Flatpak-Build fällt der falsche Name erst auf
-- [[Entwickeln auf Fedora Atomic]] – Strukturzettel zu diesem Thema
+- [[Ohne icon.ico bricht der Bau einer Tauri-App unter Windows ab]] – eine weitere Falle, die sich erst am Ende des Baus zeigt
+- [[Entwickeln auf Fedora Atomic]] und [[Desktop-Apps mit Tauri]] – Strukturzettel zu diesem Thema
 
 ## Quellen
 

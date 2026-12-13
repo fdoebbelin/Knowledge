@@ -43,6 +43,8 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 
 ## Tauri auf Fedora Atomic
 
+Hier steht nur, was für dieses System wichtig ist. Den ganzen Lesepfad zeigt [[Desktop-Apps mit Tauri]].
+
 - [[withGlobalTauri macht Tauri ohne Bundler nutzbar]] – Tauri mit `cargo` allein
 - [[cargo tauri init nennt das Cargo-Paket app]] – der Binärname, der erst beim Paketieren auffällt
 - [[AppImages lassen sich in Toolbx nicht bauen]] – warum Flatpak statt AppImage

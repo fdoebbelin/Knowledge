@@ -30,6 +30,7 @@ Getestet im Dezember 2026 mit WSL 2.7.11: unter Windows mit `fs.watch` aus Node 
 
 - [[Projektdateien gehören auf die Seite, auf der die Werkzeuge laufen]] – derselbe Rat, begründet mit der Geschwindigkeit
 - [[virtiofs reicht ein Host-Verzeichnis ohne Netzwerk in die VM]] – eine andere Art, Dateien über die Grenze einer virtuellen Maschine zu reichen
+- [[cargo tauri dev lädt auch ein Frontend ohne Bundler von selbst neu]] – ein Entwicklungsserver, der auf geänderte Dateien wartet
 
 ## Quellen
 

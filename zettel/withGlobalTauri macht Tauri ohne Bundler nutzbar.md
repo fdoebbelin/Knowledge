@@ -25,7 +25,9 @@ Sobald Single-File-Components oder TypeScript dazukommen, braucht es den Build-S
 
 - [[cargo tauri init nennt das Cargo-Paket app]] – die zweite Falle beim Aufsetzen eines Tauri-Projekts
 - [[AppImages lassen sich in Toolbx nicht bauen]] – die dritte Anpassung in `tauri.conf.json` für Toolbx
-- [[Entwickeln auf Fedora Atomic]] – Strukturzettel zu diesem Thema
+- [[cargo tauri dev lädt auch ein Frontend ohne Bundler von selbst neu]] – auch das automatische Neuladen geht ohne Vite
+- [[serde lässt unbekannte Felder beim Einlesen stillschweigend weg]] – was beim Aufruf von `invoke` mit zusätzlichen Feldern geschieht
+- [[Entwickeln auf Fedora Atomic]] und [[Desktop-Apps mit Tauri]] – Strukturzettel zu diesem Thema
 
 ## Quellen
 

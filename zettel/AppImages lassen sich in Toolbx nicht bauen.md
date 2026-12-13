@@ -30,7 +30,7 @@ Auf einem Atomic-System ist das kein Verlust: Ein AppImage bringt dort weder San
 - [[Toolbx teilt mit dem Host nur das Home-Verzeichnis]] – `toolbox create` kann keine Geräte durchreichen
 - [[Toolbx ist keine Sandbox]] – Flatpak bringt die Abschottung mit, die AppImage fehlt
 - [[withGlobalTauri macht Tauri ohne Bundler nutzbar]] – beide Einstellungen stehen in `tauri.conf.json`
-- [[Entwickeln auf Fedora Atomic]] – Strukturzettel zu diesem Thema
+- [[Entwickeln auf Fedora Atomic]] und [[Desktop-Apps mit Tauri]] – Strukturzettel zu diesem Thema
 
 ## Quellen
 
