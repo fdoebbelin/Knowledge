@@ -14,6 +14,7 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 - [[Image-basierte Fedora-Varianten tauschen das System als Ganzes]] – das Grundprinzip
 - [[Auf Fedora Atomic entscheidet die Art der Software über ihren Ort]] – Flatpak, Home, Toolbx oder Basisabbild
 - [[Flatpak-Quellen gibt es systemweit oder je Benutzer]] – Programme mit Oberfläche beziehen
+- [[Ein Flatpak-Programm braucht für Wayland den passenden Socket]] – wenn ein Programm kein Fenster zeigt oder über XWayland läuft
 - [[Eigene Sway-Einstellungen gehören ins Home und nicht unter usr]] – Anpassungen, die Updates überstehen
 - [[Auf Fedora Atomic ist das Verzeichnis home ein Symlink]] – warum Pfade auf Host und im Container verschieden aussehen
 - [[Gelayerte Pakete liest man aus rpm-ostree aus, statt sie aufzuzählen]] – wie man das Basisimage wieder sauber bekommt

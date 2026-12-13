@@ -24,6 +24,7 @@ Toolbx trennt also Paketbestände, nicht Rechte. Genau dafür ist es gedacht: Bu
 - [[Namespaces trennen die Sicht, cgroups begrenzen den Verbrauch]] – die Kernelfunktionen, mit denen Container überhaupt trennen können
 - [[Gebaut wird gegen dieselbe Umgebung, in der später gelaufen wird]] – warum die ausgelieferte App im Flatpak entsteht und nicht im Toolbx
 - [[AppImages lassen sich in Toolbx nicht bauen]] – AppImage fehlt genau die Sandbox, die Flatpak mitbringt
+- [[Ein Flatpak-Programm braucht für Wayland den passenden Socket]] – der Gegensatz: in der Sandbox ist selbst die Bildschirmausgabe eine eigene Freigabe
 - [[Entwickeln auf Fedora Atomic]] – Strukturzettel zu diesem Thema
 
 ## Quellen

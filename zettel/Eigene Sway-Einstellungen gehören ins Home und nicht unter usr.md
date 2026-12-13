@@ -38,6 +38,8 @@ Beschrieben ist die Vorlage im Repository von Fedora (Stand November 2026). Was 
 
 - [[Image-basierte Fedora-Varianten tauschen das System als Ganzes]] – warum Änderungen unter `/usr` keinen Platz haben
 - [[logind bestimmt, was beim Zuklappen eines Notebooks passiert]] – ein anderer Dienst mit demselben Muster aus ergänzenden Dateien
+- [[In Sway gehört die Titelleiste zum Rahmen]] – ein Beispiel für eine eigene Einstellung
+- [[Sway erkennt Wayland-Fenster an app_id und XWayland-Fenster an class]] – Fensterregeln, die in einer solchen Datei stehen
 
 ## Quellen
 
