@@ -31,6 +31,8 @@ Wie KI-Systeme arbeiten und wie man sie sicher einsetzt. Der Lesepfad beginnt be
 - [[Einen Skill mit Nebenwirkungen startet nur der Mensch]] – das Laden bei Bedarf gezielt abschalten
 - [[additionalDirectories gibt Claude Code nur Dateizugriff]] – Nachbarordner freigeben, ohne deren Konfiguration zu laden
 - [[Das Kontextfenster begrenzt ein Gespräch, das Nutzungslimit die Zeit]] – die beiden Grenzen, an die man stößt
+- [[Claude Code speichert Sitzungen nur lokal und löscht sie nach 30 Tagen]] – wo der Verlauf liegt und wie lange
+- [[Eine Übergabedatei im Repository ersetzt beim Rechnerwechsel den Chatverlauf]] – den Stand von einer Sitzung zur nächsten weitergeben
 - [[Aider macht jede Änderung zu einem Git-Commit]] – Git als Sicherheitsnetz für Agentenarbeit
 
 ## Programmieren mit KI
