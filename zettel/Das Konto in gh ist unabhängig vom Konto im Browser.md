@@ -33,6 +33,7 @@ Auch ein privates Repository, das sich trotz richtiger Adresse nicht klonen läs
 ## Verbindungen
 
 - [[gh liefert Git das Token für HTTPS]] – der Mechanismus, über den das aktive Konto bei Git ankommt
+- [[Bei mehreren GitHub-Konten entscheidet der Kontoname in der Adresse]] – dieselbe Frage, wenn der Git Credential Manager die Konten verwaltet
 - [[Git und Dateiablage]] – Strukturzettel zu diesem Thema
 
 ## Quellen

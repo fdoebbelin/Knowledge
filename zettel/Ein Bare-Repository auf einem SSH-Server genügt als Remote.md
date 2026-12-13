@@ -42,6 +42,7 @@ git config --global init.defaultBranch main
 - [[Die SSH-Konfiguration gibt einer Verbindung einen Kurznamen]] – kürzt die Adresse des Remotes ab
 - [[Ein Upstream-Branch erspart bei Push und Pull die Zielangabe]] – was `-u` beim ersten Push bewirkt
 - [[gh repo create bringt ein lokales Repository zu GitHub]] – derselbe Zweck mit GitHub statt eigenem Server
+- [[Ein Bare-Repository kann Force-Push und Löschen verbieten]] – der Schutz, den sonst der Hosting-Dienst bietet
 
 ## Quellen
 

@@ -15,29 +15,46 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 - [[Git speichert gleichen Inhalt nur einmal]] – die Prüfsumme als Adresse eines Inhalts
 - [[Binärdateien lassen ein Git-Repository schnell wachsen]] – PDFs und Bilder, Größengrenzen, Auswege
 - [[Eine gelöschte Datei bleibt in der Git-Historie]] – zurückholen, und warum Löschen keinen Platz schafft
+- [[Git findet Inhalte auch in alten Commits]] – nach einem Text suchen, der längst gelöscht ist
 - [[Ein gepushtes Geheimnis muss man austauschen]] – die Folge für Zugangsdaten
 - [[Aider macht jede Änderung zu einem Git-Commit]] – die Historie als Sicherheitsnetz für Agentenarbeit
+
+## Stolpersteine
+
+- [[Aus einem ausgeschlossenen Ordner kann .gitignore nichts wieder freigeben]] – warum eine Ausnahme ohne Meldung wirkungslos bleibt
+- [[Git maskiert Umlaute in Dateinamen]] – die Falle für Skripte, die Dateilisten verarbeiten
 
 ## Branches und Remotes
 
 - [[Ein Bare-Repository auf einem SSH-Server genügt als Remote]] – ein gemeinsames Repository ohne Hosting-Dienst
+- [[Ein Bare-Repository kann Force-Push und Löschen verbieten]] – Branches auf dem eigenen Server schützen
 - [[Die SSH-Konfiguration gibt einer Verbindung einen Kurznamen]] – kurze Adressen für Server und Remotes
 - [[Ein Upstream-Branch erspart bei Push und Pull die Zielangabe]] – die Zuordnung zwischen lokal und Remote
 - [[git status fragt das Remote nicht]] – woher die Angabe „vor/zurück“ stammt
 - [[Ein User-Timer hält die Remote-Stände im Hintergrund aktuell]] – den Fetch automatisieren
+- [[git fetch kann einen Branch aktualisieren, ohne dorthin zu wechseln]] – den lokalen Branch gleich mitziehen
+
+## Zusammenführen und Konflikte
+
 - [[Mit pull.ff only spult git pull nur vor]] – holen, ohne nebenbei zu mergen
 - [[Git lehnt einen Push ab, wenn dem lokalen Branch Commits des Remotes fehlen]] – die Sperre, die fremde Arbeit schützt
 - [[git pull --rebase setzt eigene Commits auf den neuen Stand]] – der Ausweg mit linearer Historie, samt Konflikten
+- [[git merge-tree zeigt Konflikte, bevor man zusammenführt]] – die Vorschau, ohne etwas anzufassen
+- [[Beim Rebase sind ours und theirs vertauscht]] – im Konflikt die richtige Seite wählen
 - [[Wer gepushte Commits umschreibt, muss den Push erzwingen]] – und warum `--force-with-lease` die bessere Wahl ist
+
+## Zusammenarbeit mit anderen
+
 - [[Einen Fork bringt man über das upstream-Remote auf Stand]] – zwei Remotes für einen Klon
+- [[Ein eigener Branch trennt die eigene Arbeit vom fremden Stand]] – der einfachere Weg, wenn man nicht pushen darf
 - [[Ein Git-Workflow legt fest, wie ein Team Änderungen zusammenführt]] – wie sich die Bausteine zu einer Verabredung fügen
 
 ## GitHub auf der Kommandozeile
 
-
 - [[GitHub nimmt für Git-Zugriffe kein Kontopasswort an]] – die zwei Wege der Anmeldung, auch ohne die CLI
 - [[gh liefert Git das Token für HTTPS]] – wie Git sich über die GitHub CLI anmeldet
 - [[Das Konto in gh ist unabhängig vom Konto im Browser]] – die Ursache, wenn ein Push mit dem falschen Konto scheitert
+- [[Bei mehreren GitHub-Konten entscheidet der Kontoname in der Adresse]] – dasselbe mit dem Git Credential Manager
 - [[gh repo create bringt ein lokales Repository zu GitHub]] – ein vorhandenes Projekt hochladen
 - [[gh repo create legt ein neues Repository an und klont es sofort]] – ein neues Projekt auf GitHub beginnen
 - [[gh repo clone richtet bei Forks ein upstream-Remote ein]] – ein Repository auf den Rechner holen

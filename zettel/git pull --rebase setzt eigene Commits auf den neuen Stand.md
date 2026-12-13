@@ -33,7 +33,7 @@ git rebase --continue
 | `git rebase --skip` | den auslösenden Commit auslassen |
 | `git rebase --abort` | alles zurück auf den Stand vor dem Rebase |
 
-Vorsicht bei den Seitenbezeichnungen: Während eines Rebase meint `ours` die Basis, auf die aufgesetzt wird, also hier den Stand des Remotes. `theirs` ist der eigene Commit. Gegenüber einem Merge sind die Seiten vertauscht.
+Vorsicht, wenn man ganze Dateien mit `--ours` oder `--theirs` übernimmt: [[Beim Rebase sind ours und theirs vertauscht]].
 
 ## Verbindungen
 

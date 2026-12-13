@@ -37,6 +37,7 @@ GitHub bietet auf der Seite des Forks „Sync fork“ an, die CLI den Befehl `gh
 - [[gh repo clone richtet bei Forks ein upstream-Remote ein]] – erspart das Anlegen des zweiten Remotes
 - [[Mit pull.ff only spult git pull nur vor]] – was Vorspulen bedeutet
 - [[Ein Git-Workflow legt fest, wie ein Team Änderungen zusammenführt]] – der Forking-Workflow baut auf solchen Forks auf
+- [[Ein eigener Branch trennt die eigene Arbeit vom fremden Stand]] – kommt ohne eigenes Repository auf GitHub aus
 
 ## Quellen
 

@@ -33,6 +33,7 @@ Was nie committet wurde, kennt die Historie nicht.
 - [[Ein gepushtes Geheimnis muss man austauschen]] – die unangenehme Folge, wenn Zugangsdaten in der Historie liegen
 - [[Binärdateien lassen ein Git-Repository schnell wachsen]] – dort wird das dauerhafte Aufbewahren zum Platzproblem
 - [[Aider macht jede Änderung zu einem Git-Commit]] – nutzt die Historie, um Schritte zurückzunehmen
+- [[Git findet Inhalte auch in alten Commits]] – nach einem Text suchen statt nach einem Dateinamen
 - [[Git und Dateiablage]] – Strukturzettel zu diesem Thema
 
 ## Quellen
