@@ -1,0 +1,24 @@
+---
+id: 202612132159
+title: Shell und Terminal
+type: struktur
+tags:
+  - shell
+created: 2026-12-13
+---
+
+Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das Zeichen darstellt, und die Shell, die Befehle startet. Der Lesepfad beginnt bei der Shell und dem Wechseln von Verzeichnissen und geht dann zu dem, was beim Einrichten eines neuen Terminalprogramms auffällt.
+
+## Verzeichnisse wechseln
+
+- [[Ein Programm kann das Arbeitsverzeichnis seiner Shell nicht ändern]] – warum `cd` zur Shell gehört und Dateimanager eine Hilfsfunktion brauchen
+- [[zoxide ordnet Verzeichnisse nach Häufigkeit und Aktualität]] – schnell zu Verzeichnissen springen, die man schon kennt
+- [[Die Ausschlussliste von zoxide muss in jeder Umgebung gleich sein]] – warum Einträge scheinbar grundlos verschwinden
+
+## Das Terminalprogramm
+
+- [[Terminfo-Einträge lassen sich ohne Root-Rechte installieren]] – wenn Programme das neue Terminal nicht kennen
+- [[Ein Host-Programm kann ein Terminal aus der Flatpak-Sandbox nicht benennen]] – eine Meldung, die nach einem Konfigurationsfehler aussieht
+- [[Eine Schriftgröße in Punkt ist um ein Drittel größer als dieselbe Zahl in Pixel]] – warum die gleiche Zahl verschieden groß aussieht
+
+Was an einer bestimmten Shell besonders ist, steht unter [[Nushell]].

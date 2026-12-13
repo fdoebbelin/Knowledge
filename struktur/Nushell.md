@@ -18,6 +18,7 @@ Nushell arbeitet mit strukturierten Daten statt mit Text. Wer von bash oder Powe
 
 - [[Nushell-Befehle verdecken gleichnamige Programme]] – wann das `^` nötig ist
 - [[Eine Closure ist in Nushell kein Text für externe Programme]] – wie man einem Programm den Inhalt der Pipeline übergibt
+- [[Nushell führt die Skripte aus profile.d nicht aus]] – warum Variablen fehlen können, die in Bash gesetzt sind
 
 ## Projektumgebungen
 
@@ -25,4 +26,4 @@ Nushell arbeitet mit strukturierten Daten statt mit Text. Wer von bash oder Powe
 - [[uv run braucht keine aktivierte Umgebung]] – der Weg ohne Aktivierung, in jeder Shell gleich
 - [[Mit pixi run nu öffnet sich Nushell in der Pixi-Umgebung]] – dasselbe für Conda-Pakete
 
-Wie man Nushell und andere Werkzeuge auf einem unveränderlichen System einrichtet, steht unter [[Entwickeln auf Fedora Atomic]].
+Was für jede Shell gilt, steht unter [[Shell und Terminal]]. Wie man Nushell und andere Werkzeuge auf einem unveränderlichen System einrichtet, steht unter [[Entwickeln auf Fedora Atomic]].
