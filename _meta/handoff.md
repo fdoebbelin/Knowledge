@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Stand | 2026-11-29 |
+| Stand | 2026-12-13 |
 | Branch | main |
 
 ## Stand
@@ -44,10 +44,12 @@ Website läuft unter <https://fdoebbelin.github.io/Knowledge/>. Kurse aus `01-Co
 - `02-Tech/Virtualization` Durchgang 4 (Incus): auf Entscheidung des Eigentümers **ganz verworfen**. Ein angepasster Stand (9 Zettel, Strukturzettel) war lokal committet (`034a0ee`) und wurde vor dem Push per `git revert` zurückgenommen. **Damit ist `02-Tech/Virtualization` abgeschlossen** (28 Notizen, laut `migration.csv` keine offen)
 - `02-Tech/Linux` Durchgang 1 (Boot, UEFI, Rettung; 10 Notizen): 10 Zettel, neuer Strukturzettel „Booten, UEFI und Rettung“; 6 `teilweise`, 4 verworfen. Der Zettel zum Umbau von Legacy auf UEFI hat `status: entwurf` (laut Altnotiz nicht auf echter Hardware durchgeführt). An Dokumentation geprüft über Seitenabrufe, nichts ausgeführt. UEFI-Spezifikation und smartmontools-Wiki wiesen den Abruf ab; stattdessen Handbuchseiten. `-N` bei ddrescue gegenüber der Altnotiz berichtigt. Restplan: 2 Atomic-System und Arbeitsplatz (13), 3 Sway/Hyprland/Wayland (10), 4 Netzwerk und Dienste (10), 5 Anwendungen, Wine, CUDA, Steam (16)
 - `02-Tech/Linux` Durchgang 2 (Fedora-Atomic-System und Arbeitsplatz; 13 Notizen): 12 Zettel, neuer Strukturzettel „Linux-Systemverwaltung“, „Entwickeln auf Fedora Atomic“ und „Git und Dateiablage“ ergänzt; 7 `teilweise`, 6 verworfen (darunter Login-Manager und GUI-Toolkit wegen Paketinstallation). Sway-`config.d`-Rangfolge aus dem Repository `sway-config-fedora` belegt. Nushell-Interpolation lokal mit 0.116.1 getestet; das Beispiel der Altnotiz (und mein erster Entwurf) war falsch. Ebenso berichtigt: Für Pfad-Instanzen gehört in die Unit `%f`, nicht `%I` wie in der Altnotiz (die Pfad-Maskierung entfernt den führenden `/`); der Timer ist nicht ausprobiert. Sonst an Dokumentation geprüft, auf Fedora nichts ausgeführt
+- Sendung aus `00-Poststelle` vom 2026-12-13 eingeordnet (trotz Pause vorgezogen): 12 Zettel, drei neue Strukturzettel „Sway und Wayland“, „Windows und WSL“ und „Nushell“. Aussagen zu Sway, Electron 38 und zur Sandbox von Claude Code an der Dokumentation geprüft (Seitenabrufe); die übrigen Zettel sind übernommen wie geliefert. Verweise auf Chatprotokolle sind entfernt, weil diese nicht öffentlich sind
+- `fdoebbelin/Knowledge-Archiv` ist **seit 2026-12-13 privat** (auf GitHub weiterhin archiviert); die offene Entscheidung dazu ist erledigt
 
 ## Nächster Schritt
 
-**Pause (2026-11-29), auf Wunsch des Eigentümers, bis alle Chatprotokolle zur Windows-Rettung beisammen sind.**
+**Pause (2026-11-29), auf Wunsch des Eigentümers, bis alle Chatprotokolle zur Windows-Rettung beisammen sind.** Sie gilt am 2026-12-13 weiter.
 
 Anlass: Nach einer gescheiterten Linux-Installation war eine Windows-Installation verschwunden, im schlimmsten Fall mit zerstörter Partitionstabelle. Der Eigentümer möchte **auch die bisher weggelassenen Teile** zur Boot- und Windows-Rettung übernommen haben, zusammen mit dem Wissen aus den Protokollen.
 
@@ -57,9 +59,9 @@ Anlass: Nach einer gescheiterten Linux-Installation war eine Windows-Installatio
 - **Offen:** Soll auch „Passwort-Reset über Live-System“ (CachyOS/Arch, verworfen) zurückkommen?
 - **Zerlegung erst vorschlagen**, wenn der Eigentümer sagt, dass die Protokolle vollständig sind.
 
-**Chatprotokolle nicht committen:** Das Repository ist öffentlich, und `inbox/` wird nicht von Git ignoriert. Auf dem Windows-Rechner liegt ein erstes Protokoll **unversioniert** in `inbox/`; es ist ungelesen und absichtlich **nicht** gepusht. Auf einem anderen System kommt es nur über einen nicht öffentlichen Weg an. Protokolle gehören in einen Ordner außerhalb des Repositorys. Vor dem Lesen Zugangsdaten entfernen lassen; `git add` nie mit `-A` oder ganz `inbox/`.
+**Chatprotokolle nicht committen:** Das Repository ist öffentlich, und `inbox/` wird nicht von Git ignoriert. Auf dem Windows-Rechner liegt ein erstes Protokoll **unversioniert** in `inbox/`; es ist ungelesen und absichtlich **nicht** gepusht. Auf einem anderen System kommt es nur über einen nicht öffentlichen Weg an. Protokolle gehören in einen Ordner außerhalb des Repositorys. Vor dem Lesen Zugangsdaten entfernen lassen; `git add` nie mit `-A` oder ganz `inbox/`. **Achtung:** `neu.nu` und `pruefen.nu` öffnen jede Datei in `inbox/`, also auch dieses Protokoll. Solange es dort liegt, den Stand des Git-Index prüfen: Dateien einzeln hinzufügen, `git checkout-index -a --prefix=<leerer Ordner außerhalb>/`, dann `pruefen.nu` in dieser Kopie starten; die `id` neuer Zettel von Hand vergeben.
 
-**Danach `02-Tech/Linux` fortsetzen:** Durchgang 3 Sway/Hyprland/Wayland (10), 4 Netzwerk und Dienste (10), 5 Anwendungen, Wine, CUDA, Steam (16). Vor dem Vorschlag Layering und Hyprland-Bezug ansprechen.
+**Danach `02-Tech/Linux` fortsetzen:** Durchgang 3 Sway/Hyprland/Wayland (10; Strukturzettel „Sway und Wayland“ ist schon da), 4 Netzwerk und Dienste (10), 5 Anwendungen, Wine, CUDA, Steam (16). Vor dem Vorschlag Layering und Hyprland-Bezug ansprechen.
 
 **Auf einem anderen System:** `git pull`; Archiv-Klon holen bzw. aktualisieren und `KNOWLEDGE_ARCHIV` mitgeben; Nushell ab 0.114. Das Gedächtnis von Claude Code und das Hilfsskript zum maskierten Lesen liegen nur auf dem Windows-Rechner – die Vorgaben stehen hier. Maskiertes Lesen heißt: jede Zeile, die auf Muster für Passwörter, Schlüssel, Tokens oder Anmeldedaten passt, **ganz** ersetzen, bei umbrochenen Befehlen auch die Folgezeile.
 
@@ -92,7 +94,7 @@ Hinweis für Agenten: `KNOWLEDGE_ARCHIV` steht nur in `~/.config/nushell/env.nu`
 - Projektmanagement-Repo vor dem Veröffentlichen sichten: Drei Dateien nennen im Frontmatter fremde Quellen (zwei Seiten der JetBrains-Dokumentation, eine Seite des IPH Hannover, mit Bildern); einige Dateien unter `Aufgaben` sehen nach fremdem Lehr- oder Prüfungsmaterial aus; die YouTrack-Installationsnotiz enthält ein Einrichtungs-Token einer lokalen Instanz. Eine README gibt es nicht.
 - FreeCAD-Repo vor dem Veröffentlichen: Lizenzen laut `LIZENZEN.md` beim FreeCAD-Projekt klären (96 Anhänge ohne Angabe, einige mit CC BY-SA oder mehreren Angaben) und Lizenztexte ergänzen. Eine README gibt es nicht.
 - Datenbankkurse: Die Gliederungen reichen weiter als das Material (Einführung: Module 5–7 ohne eigene Dateien; SQL: u. a. Transaktionen, Indizes, Abschlussprojekt). Ergänzen? Eine README gibt es nicht.
-- Vor dem Weiterarbeiten am Archiv: Bei der Bestandsaufnahme am 2026-11-28 gab es weitere Funde, die dafür sprechen, es bald auf privat zu stellen (Details bewusst nicht hier).
+- Zugangsdaten, die vor dem 2026-12-13 im damals öffentlichen Archiv standen, gelten weiter als bekannt und müssen ausgetauscht werden; privat stellen allein genügt nicht. Das Archiv ist nicht gezielt auf weitere Geheimnisse geprüft.
 - Tauri-Kompaktkurs verlinkt per Wikilink noch auf `[[00 Kurskonzept Tauri]]` und den Leitfaden, die jetzt im Repo Tauri-Kurs liegen: durch URLs ersetzen?
 - Der Leitfaden im Tauri-Kurs behauptet, Nushell kenne kein Variablen-Präfix – dort korrigieren.
 - Wiederverwendbares Wissen aus den Kursen als Zettel übernehmen (z. B. Python-Basics: Closures, Dekoratoren, Git Flow vs. GitHub Flow) – eigener Durchgang.
@@ -103,5 +105,4 @@ Hinweis für Agenten: `KNOWLEDGE_ARCHIV` steht nur in `~/.config/nushell/env.nu`
 - p5-Kurs: Lizenz für das Repo festlegen, bevor es öffentlich wird. Inhalte vor dem Veröffentlichen gegenlesen (von Claude geschrieben, technisch geprüft, didaktisch noch nicht).
 - Programming-Basics: Die Teams-Aufgabe (99a) verweist auf eine Word-Datei mit den Fragen, die im Archiv fehlt.
 - Python-Basics vor dem Veröffentlichen sichten: `00 Kursorganisation` mit Zertifikatsvorlage und Projektideen.
-- `Knowledge-Archiv` ist laut GitHub bereits archiviert und öffentlich (abgefragt 2026-11-28), obwohl noch nicht alle Kurse herausgelöst sind. Auf privat stellen oder die Historie bereinigen? Das Archiv ist nicht gezielt auf weitere Geheimnisse geprüft.
 - Eigene Domain für GitHub Pages? Dann `baseUrl` in `_meta/quartz/quartz.config.yaml` anpassen.
