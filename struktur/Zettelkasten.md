@@ -12,3 +12,9 @@ Wie diese Wissensbasis aufgebaut ist und warum.
 ## Grundgedanke
 
 - [[Ein Zettel enthält genau einen Gedanken]] – das Prinzip, auf dem alles andere aufbaut
+
+## Obsidian erweitern
+
+Diese Wissensbasis setzt keine der hier genannten Erweiterungen voraus.
+
+- [[Meta Bind verbindet Eingabefelder mit den Eigenschaften einer Notiz]] – Werte im Text ändern statt im Frontmatter
