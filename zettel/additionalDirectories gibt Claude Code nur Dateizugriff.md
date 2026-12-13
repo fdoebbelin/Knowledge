@@ -32,6 +32,7 @@ Stand: Dokumentation vom November 2026.
 
 - [[Ein KI-Agent bekommt nur die Rechte, die seine Aufgabe braucht]] – nur die Ordner freigeben, die gebraucht werden
 - [[Ein Skill ist ein Ordner mit einer SKILL.md, die der Agent erst bei Bedarf lädt]] – was `--add-dir` zusätzlich mitbringt
+- [[Unter Windows gibt es die Sandbox von Claude Code nur in WSL 2]] – die Grenze für Shell-Befehle statt für Ordner
 - [[Künstliche Intelligenz]] – Strukturzettel zu diesem Thema
 
 ## Quellen

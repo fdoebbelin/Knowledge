@@ -22,4 +22,5 @@ Wissensbasis zu Linux, Softwareentwicklung, Virtualisierung und Containern – a
 - [[Sway und Wayland]] – Einstellungen, Fensterregeln und Programme, die nativ unter Wayland laufen
 - [[Booten, UEFI und Rettung]] – Booteinträge, Live-Systeme und Datenrettung
 - [[Linux-Systemverwaltung]] – eigene systemd-Dienste, Energie und Notebook
+- [[Windows und WSL]] – zwei Dateisysteme auf einem Rechner, Ordnerverweise und Claude Code unter Windows
 - [[Git und Dateiablage]] – wie Git Dateien speichert und wie man sie zwischen Projekten weiterreicht

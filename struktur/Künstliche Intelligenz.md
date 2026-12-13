@@ -45,6 +45,7 @@ Wie man dabei programmieren lernt, steht unter [[Programmieren lernen]].
 
 - [[Je weniger umkehrbar eine Aktion ist, desto eher braucht ein Agent eine Freigabe]] – wo der Mensch entscheidet
 - [[Ein KI-Agent bekommt nur die Rechte, die seine Aufgabe braucht]] – die technische Grenze, die immer hält
+- [[Unter Windows gibt es die Sandbox von Claude Code nur in WSL 2]] – was die Sandbox abdeckt und wo es sie gibt
 - [[Indirekte Prompt Injection versteckt Anweisungen in Daten, die der Agent liest]] – der Angriff über die Daten, die der Agent verarbeitet
 - [[Ein dauerhaftes Gedächtnis macht aus einer Prompt Injection ein bleibendes Problem]] – was sich ändert, wenn der Agent sich erinnert
 - [[Ein per Messenger erreichbarer Agent braucht eine Liste erlaubter Absender]] – wer dem Agenten Aufträge geben darf

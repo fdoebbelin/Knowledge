@@ -1,0 +1,24 @@
+---
+id: 202612130910
+title: Windows und WSL
+type: struktur
+tags:
+  - windows
+  - windows/wsl
+created: 2026-12-13
+---
+
+Arbeiten unter Windows, mit und ohne das Linux-Subsystem (WSL 2). Fast alle Überraschungen mit WSL kommen von der Grenze zwischen den beiden Dateisystemen, deshalb steht sie am Anfang. Die übrigen Abschnitte lassen sich unabhängig davon lesen.
+
+## Zwei Dateisysteme
+
+- [[Projektdateien gehören auf die Seite, auf der die Werkzeuge laufen]] – wo ein Projekt liegen sollte und wie viel Zeit der Weg über die Grenze kostet
+- [[Unter WSL funktioniert Dateiüberwachung nur auf der Seite, auf der die Dateien liegen]] – warum automatisches Neuladen manchmal stumm ausfällt
+
+## Ordner unter Windows
+
+- [[Eine Junction gibt einem lokalen Ordner einen zweiten Namen]] – ein Verweis auf einen Ordner, der aber nicht bis nach WSL reicht
+
+## Claude Code
+
+- [[Unter Windows gibt es die Sandbox von Claude Code nur in WSL 2]] – was der Wechsel nach WSL bringt und was er kostet
