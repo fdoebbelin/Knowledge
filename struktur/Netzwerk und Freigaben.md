@@ -1,0 +1,28 @@
+---
+id: 202612131312
+title: Netzwerk und Freigaben
+type: struktur
+tags:
+  - netzwerk
+created: 2026-12-13
+---
+
+Wie Rechner einander erreichen und wie man Dateien und Dienste über das Netz freigibt. Der Lesepfad beginnt mit der Schicht, auf der alles aufbaut, und geht dann zu einzelnen Aufgaben.
+
+## Grundbegriffe
+
+- [[Das Internet ist nicht das Web]] – das Netz und die Dienste, die darauf laufen
+
+## Dateien freigeben
+
+- [[macOS 27 öffnet keine AFP-Freigaben mehr]] – warum ein NAS vom Mac aus über SMB eingebunden wird
+- [[virtiofs reicht ein Host-Verzeichnis ohne Netzwerk in die VM]] – die Alternative, wenn die Gegenseite eine VM auf demselben Rechner ist
+
+## Andere Rechner erreichen
+
+- [[Die SSH-Konfiguration gibt einer Verbindung einen Kurznamen]] – Adresse, Benutzer und Schlüssel einmal festlegen
+
+## Dienste erreichbar machen
+
+- [[Eine Portweiterleitung macht einen Dienst im Container vom Host aus erreichbar]] – und warum er dann oft auch im ganzen Netz steht
+- [[Rootless-Container öffnen standardmäßig keine Ports unter 1024]] – die Grenze für normale Benutzer
