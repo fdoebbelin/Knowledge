@@ -34,7 +34,7 @@ for_window [app_id="obsidian"] floating enable
 for_window [class="obsidian"] floating enable
 ```
 
-`for_window` wirkt, wenn ein Fenster erscheint. Ein schon offenes Programm muss man also neu starten.
+`for_window` wirkt, wenn ein Fenster erscheint oder sich sein Titel ändert. Bei einem schon offenen Programm, dessen Titel gleich bleibt, greift eine neue Regel deshalb erst nach einem Neustart des Programms.
 
 Nach dem Fenstertitel (`title`) sollte man nicht allgemein filtern: Ein Browser-Tab, in dessen Titel dasselbe Wort vorkommt, wäre ebenfalls betroffen.
 
@@ -45,6 +45,7 @@ Der Wechsel von `class` zu `app_id` wurde auf Fedora Sway Atomic beobachtet. Die
 - [[Eigene Sway-Einstellungen gehören ins Home und nicht unter usr]] – wo die Datei mit der Regel hingehört
 - [[Ein Flatpak-Programm braucht für Wayland den passenden Socket]] – ein Grund, warum ein Programm über XWayland läuft
 - [[Ein Fenstermanager sieht nur Fenster, nicht was ein Programm darin zeichnet]] – was sich mit Regeln nicht erreichen lässt
+- [[Eine Sway-Fensterregel greift auch, wenn der Titel sich später ändert]] – was passiert, wenn der Titel erst später passt
 
 ## Quellen
 

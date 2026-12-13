@@ -14,10 +14,12 @@ Wie man Sway einrichtet, einzelne Fenster gezielt anspricht und dafür sorgt, da
 
 - [[Eigene Sway-Einstellungen gehören ins Home und nicht unter usr]] – wo die eigenen Dateien liegen und welche gewinnt
 - [[In Sway gehört die Titelleiste zum Rahmen]] – Titelleisten ausblenden, ohne den Rahmen zu verlieren
+- [[Eine Sway-Variable muss vor der Tastenbelegung gesetzt sein]] – warum ein zweites `set` die Tastenbelegung nicht ändert
 
 ## Fensterregeln
 
 - [[Sway erkennt Wayland-Fenster an app_id und XWayland-Fenster an class]] – das Merkmal, an dem eine Regel ihr Fenster findet
+- [[Eine Sway-Fensterregel greift auch, wenn der Titel sich später ändert]] – Fenster, die ihren Namen erst nach dem Erscheinen bekommen
 - [[Ein Fenstermanager sieht nur Fenster, nicht was ein Programm darin zeichnet]] – warum manche Dialoge für keine Regel erreichbar sind
 
 ## Programme nativ unter Wayland
