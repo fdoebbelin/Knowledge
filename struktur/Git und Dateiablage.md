@@ -16,6 +16,7 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 - [[Binärdateien lassen ein Git-Repository schnell wachsen]] – PDFs und Bilder, Größengrenzen, Auswege
 - [[Eine gelöschte Datei bleibt in der Git-Historie]] – zurückholen, und warum Löschen keinen Platz schafft
 - [[Git findet Inhalte auch in alten Commits]] – nach einem Text suchen, der längst gelöscht ist
+- [[Ein neu gesetzter Git-Tag lässt das alte Tag-Objekt zurück]] – verworfene Stände vor dem Weitergeben aufräumen
 - [[Ein gepushtes Geheimnis muss man austauschen]] – die Folge für Zugangsdaten
 - [[Aider macht jede Änderung zu einem Git-Commit]] – die Historie als Sicherheitsnetz für Agentenarbeit
 
@@ -33,6 +34,7 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 - [[git status fragt das Remote nicht]] – woher die Angabe „vor/zurück“ stammt
 - [[Ein User-Timer hält die Remote-Stände im Hintergrund aktuell]] – den Fetch automatisieren
 - [[git fetch kann einen Branch aktualisieren, ohne dorthin zu wechseln]] – den lokalen Branch gleich mitziehen
+- [[git fetch lässt einen vorhandenen Tag auf dem alten Stand]] – warum man veröffentlichte Tags nicht verschiebt
 
 ## Zusammenführen und Konflikte
 

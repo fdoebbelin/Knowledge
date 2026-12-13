@@ -34,6 +34,7 @@ Was nie committet wurde, kennt die Historie nicht.
 - [[Binärdateien lassen ein Git-Repository schnell wachsen]] – dort wird das dauerhafte Aufbewahren zum Platzproblem
 - [[Aider macht jede Änderung zu einem Git-Commit]] – nutzt die Historie, um Schritte zurückzunehmen
 - [[Git findet Inhalte auch in alten Commits]] – nach einem Text suchen statt nach einem Dateinamen
+- [[Ein neu gesetzter Git-Tag lässt das alte Tag-Objekt zurück]] – auch ein ersetzter Tag und sein Commit bleiben zunächst erhalten
 - [[Git und Dateiablage]] – Strukturzettel zu diesem Thema
 
 ## Quellen

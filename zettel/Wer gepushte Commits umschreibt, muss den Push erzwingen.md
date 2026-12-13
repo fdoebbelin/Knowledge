@@ -31,6 +31,7 @@ Auf Branches, auf denen andere aufbauen, schreibt man die Historie nicht um, den
 - [[Git lehnt einen Push ab, wenn dem lokalen Branch Commits des Remotes fehlen]] – die Sperre, die hier bewusst umgangen wird
 - [[git pull --rebase setzt eigene Commits auf den neuen Stand]] – Rebase ohne Zwang, solange die Commits nur lokal liegen
 - [[Ein gepushtes Geheimnis muss man austauschen]] – warum auch ein erzwungener Push Veröffentlichtes nicht zurückholt
+- [[git fetch lässt einen vorhandenen Tag auf dem alten Stand]] – dasselbe Problem bei Tags
 
 ## Quellen
 
