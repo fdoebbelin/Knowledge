@@ -24,4 +24,5 @@ Wissensbasis zu Linux, Softwareentwicklung, Virtualisierung und Containern – a
 - [[Linux-Systemverwaltung]] – eigene systemd-Dienste, Energie und Notebook
 - [[Nushell]] – strukturierte Daten, externe Programme und Projektumgebungen
 - [[Windows und WSL]] – zwei Dateisysteme auf einem Rechner, Ordnerverweise und Claude Code unter Windows
+- [[Videos mit ffmpeg]] – Bilder, Texte und Ton aus einem Skript zu Videos zusammensetzen
 - [[Git und Dateiablage]] – wie Git Dateien speichert und wie man sie zwischen Projekten weiterreicht

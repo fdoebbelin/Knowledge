@@ -29,4 +29,5 @@ Diese Regeln lassen sich dem Agenten in den Prompt schreiben. Verlassen sollte m
 
 - [[Der ReAct-Zyklus wechselt zwischen Denken, Handeln und Beobachten]] – die Beobachtung ist der Schritt, in dem geprüft wird
 - [[Ein Bug ist ein technischer Fehler und ein falsches Bild im Kopf zugleich]] – auch ein Agent kann ein falsches Bild vom System haben
+- [[Eine Fortschrittsanzeige muss messen statt schätzen]] – derselbe Grundsatz für gewöhnliche Programme
 - [[Künstliche Intelligenz]] – Strukturzettel zu diesem Thema
