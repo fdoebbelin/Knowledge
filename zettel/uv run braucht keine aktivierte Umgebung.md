@@ -30,6 +30,7 @@ Geprüft unter Windows mit uv 0.10.4, aufgerufen aus Nushell und PowerShell.
 ## Verbindungen
 
 - [[Nushell aktiviert eine virtuelle Umgebung mit overlay use]] – der Weg mit Aktivierung, wenn man ihn doch braucht
+- [[Mit pixi run nu öffnet sich Nushell in der Pixi-Umgebung]] – derselbe Gedanke bei Conda-Paketen
 - [[Rust-Toolchains lassen sich je Container trennen]] – derselbe Gedanke für eine andere Sprache: Werkzeuge je Projekt statt für das ganze System
 
 ## Quellen
