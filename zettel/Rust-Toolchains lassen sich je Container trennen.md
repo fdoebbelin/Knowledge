@@ -22,7 +22,7 @@ if ("/run/.toolboxenv" | path exists) {
 }
 ```
 
-Installiert wird danach mit `--no-modify-path`, damit `rustup` die Shell-Konfiguration nicht selbst umschreibt. Auf dem Host bleibt `cargo` dann unbekannt, und ein `rustup self uninstall` auf der einen Seite löscht nicht die Toolchain der anderen.
+Die Variablen müssen gesetzt sein, **bevor** `rustup` installiert wird. Sonst landet die Installation doch in `~/.cargo`, und man muss sie entfernen und neu installieren. Installiert wird mit `--no-modify-path`, damit `rustup` die Shell-Konfiguration nicht selbst umschreibt. Auf dem Host bleibt `cargo` dann unbekannt, und ein `rustup self uninstall` auf der einen Seite löscht nicht die Toolchain der anderen.
 
 ## Verbindungen
 

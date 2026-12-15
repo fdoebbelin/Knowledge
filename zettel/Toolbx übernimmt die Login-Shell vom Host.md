@@ -21,11 +21,12 @@ chsh -s "$HOME/.local/bin/nu"
 
 `/etc` ist auch auf Atomic-Systemen beschreibbar, dafür braucht es kein Layering.
 
-Soll bash Login-Shell bleiben, kann die `.bashrc` im Container per `exec` zu Nushell wechseln. Dann braucht es drei Bedingungen – Markerdatei vorhanden, Binary ausführbar, eine Variable gegen das Zurückspringen – und die `.bashrc` muss nicht-interaktive Aufrufe vorher abfangen, sonst landet auch `toolbox run … bash -c` in Nushell.
+Soll bash Login-Shell bleiben, kann die `.bashrc` im Container per `exec` zu Nushell wechseln. Dann braucht es drei Bedingungen – Markerdatei vorhanden, Binary ausführbar, eine Variable gegen das Zurückspringen – und die `.bashrc` muss nicht-interaktive Aufrufe vorher abfangen, sonst landet jedes `toolbox run` in Nushell und bricht ohne Terminal ab.
 
 ## Verbindungen
 
 - [[Eine Markerdatei zeigt an, dass die Shell im Toolbx-Container läuft]] – die Abfrage, mit der bash im Container gezielt wechselt
+- [[toolbox run führt jeden Befehl über eine Login-bash aus]] – warum die `.bashrc` auch bei nicht-interaktiven Aufrufen mitläuft
 - [[Toolbx teilt mit dem Host nur das Home-Verzeichnis]] – warum die Shell im Home liegen muss, damit der Pfad auf beiden Seiten gilt
 - [[Entwickeln auf Fedora Atomic]] – Strukturzettel zu diesem Thema
 
