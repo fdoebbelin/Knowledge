@@ -35,7 +35,7 @@ podman start <container>
 podman exec --user "$USER" -e HOME="$HOME" <container> bash -c 'dnf history list'
 ```
 
-Der Aufruf mit Debug-Ausgabe, die Fehlermeldung und `podman exec` sind getestet (Fedora Sway Atomic 44, 2026-12-15), die Abfrage auf `$-` nur außerhalb des Containers.
+Der Aufruf mit Debug-Ausgabe, die Fehlermeldung und `podman exec` sind getestet (Fedora Sway Atomic 44, 2026-12-15). Mit der Abfrage auf `$-` läuft `toolbox run` ohne Terminal wieder durch; der Wechsel zu Nushell bei `toolbox enter` ist danach nicht eigens geprüft.
 
 ## Verbindungen
 
