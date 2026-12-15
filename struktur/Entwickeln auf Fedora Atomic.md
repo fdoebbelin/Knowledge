@@ -28,6 +28,7 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 - [[Toolbx ist keine Sandbox]] – was Toolbx trennt und was nicht
 - [[Eine Markerdatei zeigt an, dass die Shell im Toolbx-Container läuft]] – eine gemeinsame Konfiguration für Host und Container
 - [[Toolbx übernimmt die Login-Shell vom Host]] – warum `chsh` im Container nicht hält
+- [[toolbox run führt jeden Befehl über eine Login-bash aus]] – warum Skripte und Agenten an einer interaktiven `.bashrc` scheitern
 - [[Rust-Toolchains lassen sich je Container trennen]] – die geteilte Toolchain als typische Falle
 
 ## Werkzeuge im Home
@@ -37,7 +38,7 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 - [[In Nushell ist PATH eine Liste]] – Umgebung einrichten in Nushell
 - [[Nushell-Befehle verdecken gleichnamige Programme]] – wann das `^` nötig ist
 - [[In interpolierten Nushell-Strings sind runde Klammern Code]] – die Falle beim Filtern mit Mustern
-- [[grep -m1 am Ende einer Pipe lässt curl abbrechen]] – ein Stolperstein beim Download-Skript
+- [[Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern]] – ein Stolperstein beim Download-Skript
 
 ## Ausliefern als Flatpak
 

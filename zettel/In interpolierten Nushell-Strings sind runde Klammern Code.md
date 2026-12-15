@@ -42,7 +42,7 @@ In einfachen Anführungszeichen **ohne** `$` bleibt der Text, wie er ist. Auch e
 ## Verbindungen
 
 - [[Nushell-Befehle verdecken gleichnamige Programme]] – ein weiterer Stolperstein beim Umstieg
-- [[grep -m1 am Ende einer Pipe lässt curl abbrechen]] – eine Falle desselben Installationsskripts in der Bash-Fassung
+- [[Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern]] – eine Falle desselben Installationsskripts in der Bash-Fassung
 
 ## Quellen
 

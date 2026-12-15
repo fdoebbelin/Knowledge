@@ -44,5 +44,5 @@ Versionsstände (GNOME 50 auf Freedesktop 25.08), die vollständige Beispiel-App
 - [[cargo tauri init nennt das Cargo-Paket app]]
 - [[withGlobalTauri macht Tauri ohne Bundler nutzbar]]
 - [[AppImages lassen sich in Toolbx nicht bauen]]
-- [[grep -m1 am Ende einer Pipe lässt curl abbrechen]]
+- [[Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern]]
 - [[In Nushell ist PATH eine Liste]]

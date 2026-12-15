@@ -25,7 +25,7 @@ Wissensbasis zu Linux, Softwareentwicklung, Virtualisierung und Containern – a
 - [[Linux-Systemverwaltung]] – systemd-Dienste, Dateien und Programme, Energie und Notebook
 - [[Netzwerk und Freigaben]] – Dateifreigaben, SSH und erreichbare Dienste
 - [[Python-Umgebungen und Notebooks]] – virtuelle Umgebungen, Jupytext und eigene Module im Notebook
-- [[Shell und Terminal]] – Verzeichnisse wechseln und ein Terminalprogramm einrichten
+- [[Shell und Terminal]] – Verzeichnisse wechseln, ein Terminalprogramm einrichten und Ausgaben in Skripten auswerten
 - [[Nushell]] – strukturierte Daten, externe Programme und Projektumgebungen
 - [[Windows und WSL]] – zwei Dateisysteme auf einem Rechner, Ordnerverweise und Claude Code unter Windows
 - [[Videos mit ffmpeg]] – Bilder, Texte und Ton aus einem Skript zu Videos zusammensetzen

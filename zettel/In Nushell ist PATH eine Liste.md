@@ -22,7 +22,7 @@ Externe Programme sehen davon nichts: Beim Aufruf setzt Nushell die Liste wieder
 ## Verbindungen
 
 - [[Rust-Toolchains lassen sich je Container trennen]] – ein Anwendungsfall: das `bin`-Verzeichnis je Container voranstellen
-- [[grep -m1 am Ende einer Pipe lässt curl abbrechen]] – noch ein Fall, in dem Nushell strukturierte Daten statt Text liefert
+- [[Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern]] – noch ein Fall, in dem Nushell strukturierte Daten statt Text liefert
 - [[Entwickeln auf Fedora Atomic]] – Strukturzettel zu diesem Thema
 
 ## Quellen

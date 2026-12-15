@@ -42,7 +42,7 @@ Geprüft mit Nushell 0.116.1 und der bash aus Git für Windows.
 
 - [[Nushell-Befehle verdecken gleichnamige Programme]] – woran man erkennt, ob man einen eingebauten Befehl oder ein externes Programm aufruft
 - [[In interpolierten Nushell-Strings sind runde Klammern Code]] – eine andere Klammer, die mehr tut, als man erwartet
-- [[grep -m1 am Ende einer Pipe lässt curl abbrechen]] – eine Falle bei Installationsskripten in bash
+- [[Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern]] – eine Falle bei Installationsskripten in bash
 
 ## Quellen
 
