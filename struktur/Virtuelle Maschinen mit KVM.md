@@ -14,6 +14,7 @@ Auf Fedora Sway Atomic waren die Pakete `qemu-kvm`, `edk2-ovmf`, `libvirt-daemon
 ## Bausteine
 
 - [[KVM, QEMU und libvirt teilen sich die Arbeit]] – wer was tut
+- [[Eine UEFI-VM braucht eine eigene, beschreibbare Kopie von OVMF_VARS.fd]] – die Firmware, wenn man QEMU direkt startet
 - [[libvirt führt System- und Benutzersitzung getrennt]] – warum VMs scheinbar verschwinden
 
 ## Windows als Gast

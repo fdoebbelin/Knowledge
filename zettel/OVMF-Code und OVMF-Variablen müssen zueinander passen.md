@@ -30,6 +30,7 @@ Wird Secure Boot umgestellt, muss laut libvirt auch der Variablenspeicher neu au
 
 - [[Zu einer VM-Sicherung gehören Definition, Platte, NVRAM und TPM-Zustand]] – der Variablenspeicher als Teil der Sicherung
 - [[Laufend in virsh heißt noch nicht, dass der Gast startet]] – wie sich eine nicht startende Firmware zeigt
+- [[Eine UEFI-VM braucht eine eigene, beschreibbare Kopie von OVMF_VARS.fd]] – die Kopie der Vorlage, wenn man QEMU ohne libvirt startet
 
 ## Quellen
 

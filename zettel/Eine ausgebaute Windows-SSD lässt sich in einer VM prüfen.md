@@ -44,7 +44,7 @@ qemu-system-x86_64 -enable-kvm -machine q35 -cpu host -m 4G -nic none \
 
 Die Firmware-Pfade stammen von Fedora.
 
-- **Richtiges Laufwerk:** Namen wie `/dev/sda` wechseln. Besser den Pfad unter `/dev/disk/by-id/` nehmen und mit `lsblk` gegenprüfen.
+- **Richtiges Laufwerk:** Namen wie `/dev/sda` wechseln. Besser den Pfad unter `/dev/disk/by-id/` nehmen und mit `lsblk` gegenprüfen. Ein Startskript lehnt am besten jedes Laufwerk ab, von dem etwas eingehängt ist (`lsblk -no MOUNTPOINTS`), und verlangt vor dem Start eine ausdrückliche Bestätigung.
 - **Rechte:** Statt QEMU mit `sudo` zu starten, kann man dem eigenen Benutzer vorübergehend Zugriff geben (`sudo setfacl -m u:$USER:rw GERÄT`, danach `-x u:$USER`). Unter Sway scheiterte QEMU als root an der grafischen Sitzung.
 - **CD-Abfrage:** Wer bei „Press any key to boot from CD“ nichts drückt, startet das installierte Windows.
 
@@ -56,6 +56,8 @@ Die normale Windows-ISO startet bereits eine kleine Windows-Umgebung (**WinPE**)
 
 - [[Ob UEFI oder Legacy gilt, entscheidet sich beim Einschalten]] – die häufige Ursache auf der Seite des PCs
 - [[OVMF-Code und OVMF-Variablen müssen zueinander passen]] – die Firmware der VM
+- [[Eine UEFI-VM braucht eine eigene, beschreibbare Kopie von OVMF_VARS.fd]] – wann man die Kopie behält und wann eine frische besser ist
+- [[Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern]] – die Falle bei der Prüfung mit `lsblk … | grep -q`
 - [[BitLocker in einer VM hängt an ihrem virtuellen TPM]] – warum eine andere Plattform nach dem Schlüssel fragen kann
 - [[KVM, QEMU und libvirt teilen sich die Arbeit]] – hier wird QEMU direkt benutzt, ohne libvirt
 - [[Gelayerte Pakete liest man aus rpm-ostree aus, statt sie aufzuzählen]] – die zusätzlichen Pakete wieder loswerden
