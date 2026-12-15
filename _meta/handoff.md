@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Stand | 2026-12-13 |
+| Stand | 2026-12-15 |
 | Branch | main |
 
 ## Stand
@@ -49,6 +49,7 @@ Website läuft unter <https://fdoebbelin.github.io/Knowledge/>. Kurse aus `01-Co
 - Dritte Sendung aus `00-Poststelle` vom 2026-12-13 eingeordnet: 10 Zettel (6 zu ffmpeg und Fortschrittsanzeigen, 3 zu Python und Notebooks, 1 zu Meta Bind), neue Strukturzettel „Videos mit ffmpeg“ und „Python-Umgebungen und Notebooks“, neuer Abschnitt „Obsidian erweitern“ in „Zettelkasten“. ffmpeg-Beispiele mit 9.0 und `autoreload` lokal ausgeführt, Meta Bind an der Dokumentation geprüft (Seitenabrufe). **Nicht geprüft:** Jupytext (`--update`, Kopplung, Öffnen in JupyterLab); die Dokumentation kam beim Abruf leer an
 - Vierte Sendung aus `00-Poststelle` vom 2026-12-13 eingeordnet: aus 9 gelieferten wurden 10 Zettel (3 Tauri und serde, 2 VPN und Fingerprinting, 2 Programmieren lernen, 2 Git-Tags, 1 macOS und AFP), neue Strukturzettel „Desktop-Apps mit Tauri“ und „Netzwerk und Freigaben“ (noch dünn, gedacht für `02-Tech/Linux` Durchgang 4). serde, Mullvad, Brave (Stand 2020) und AFP an Webseiten geprüft (Seitenabrufe), Git-Tags und das JavaScript-Beispiel lokal getestet. **Nicht nachgestellt:** die Tauri-Beobachtungen (Neuladen ohne Bundler, Abbruch ohne `icon.ico`); die Dokumentation bestätigt beides nicht ausdrücklich
 - Fünfte Sendung aus `00-Poststelle` vom 2026-12-13 eingeordnet: aus 19 gelieferten wurden 18 Zettel (7 Shell, Terminal und Nushell, 4 Linux-Systemverwaltung, 3 Fedora Atomic, 2 Sway, 1 Tauri, 1 ffmpeg), neuer Strukturzettel „Shell und Terminal“. Vier Titel geändert (`/` und `:` sind in Dateinamen verboten). **Weggelassen:** „Ein fehlerhaftes Repository blockiert jede Installation mit rpm-ostree“, weil er Layering voraussetzt (Text in der Git-Historie der Poststelle). Was auf Fedora Sway Atomic 44 getestet ist und was nicht, steht in jedem Zettel. Berichtigt: „Sway erkennt Wayland-Fenster …“ (`for_window` greift auch bei späterer Titeländerung) und „cargo tauri dev lädt …“ (Einschränkung unter Linux)
+- Sendung vom 2026-12-15 (7 Inbox-Notizen aus der VivoBook-Erfassung) eingeordnet: 5 neue Zettel (Locale und grep, OVMF_VARS-Kopie, Monitor-Seriennummern in Sway/kanshi, `podman build --pull`, `toolbox run` über Login-bash), 4 vorhandene ergänzt. „grep -m1 am Ende einer Pipe lässt curl abbrechen“ heißt jetzt „Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern“ (Alias). Neuer Abschnitt „Ausgaben in Skripten auswerten“ in „Shell und Terminal“. Die toolbox-Notiz nannte eine falsche Ursache: `toolbox run` startet immer `capsh -- --login` (= bash), die Login-Shell aus passwd ist egal; Auslöser ist die `.bashrc`, die im Container ohne Prüfung auf interaktiv per `exec` zu nu wechselt. Berichtigt: `free` ist nicht übersetzt. Nicht geprüft: Label `org.opencontainers.image.version` (weggelassen). Die Inbox-Notizen waren unversioniert und sind gelöscht
 - `fdoebbelin/Knowledge-Archiv` ist **seit 2026-12-13 privat** (auf GitHub weiterhin archiviert); die offene Entscheidung dazu ist erledigt
 
 ## Nächster Schritt
@@ -90,6 +91,8 @@ Hinweis für Agenten: `migration.nu eintragen` verlangt, dass eine Notiz `herkun
 Hinweis für Agenten: `KNOWLEDGE_ARCHIV` steht nur in `~/.config/nushell/env.nu`, die `nu scripts/…` nicht lädt. Aus bash heraus mitgeben: `KNOWLEDGE_ARCHIV=$HOME/Projekte/Knowledge-Archiv nu scripts/migration.nu …`
 
 ## Offene Entscheidungen
+
+- Eigene `~/.bashrc` (Zeile 32): Den Wechsel zu nu im Container um `[[ $- == *i* ]]` ergänzen? Ohne diese Prüfung scheitert jedes `toolbox run` ohne Terminal, auch bei Agenten.
 
 - `migration.nu offen <Unterordner>` bricht unter Windows mit `failed to parse glob expression` ab (Zeile 79), mit `\` wie mit `/` in `KNOWLEDGE_ARCHIV`; Ursache nicht untersucht. `status` und `eintragen` liefen für eine einzelne Datei. Pfadtrenner beim Vergleich mit `migration.csv` bei `offen` noch prüfen.
 - Poststelle: Der Skill `zustellen` vergleicht mit `git hash-object` ohne `--no-filters`. Bei Dateien mit CRLF prüfen, ob das Fehlalarme gibt (ungetestet).
