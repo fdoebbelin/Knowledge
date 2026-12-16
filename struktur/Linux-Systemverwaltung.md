@@ -21,6 +21,7 @@ Einzelne Aufgaben rund um ein laufendes Linux-System: Dienste mit systemd, Datei
 
 - [[xdg-mime legt das Standardprogramm je Dateityp fest]] – bestimmen, womit sich eine Datei öffnet
 - [[Editoren ersetzen eine Datei beim Speichern oder überschreiben sie]] – warum manche Programme eine Änderung nicht bemerken
+- [[Datei nicht gefunden bei einem vorhandenen Programm meint oft den fehlenden Lader]] – was hinter einer irreführenden Fehlermeldung beim Programmstart steckt
 
 ## Energie und Notebook
 

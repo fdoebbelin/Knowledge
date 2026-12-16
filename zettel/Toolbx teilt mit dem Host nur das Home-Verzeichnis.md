@@ -20,6 +20,7 @@ Daraus folgt eine Faustregel: Ein Werkzeug, das auf dem Host und in jedem Contai
 - [[Auf Fedora Atomic ist das Verzeichnis home ein Symlink]] – die zweite Pfadfalle zwischen Host und Container
 - [[Eine Markerdatei zeigt an, dass die Shell im Toolbx-Container läuft]] – wie die geteilte Konfiguration Host und Container auseinanderhält
 - [[Statisch gelinkte musl-Binaries sind unabhängig von der glibc-Version]] – warum ein Werkzeug im Home auf beiden Seiten läuft
+- [[Homebrew-Programme laufen in einer Toolbx über einen Symlink ins Host-Dateisystem]] – wie man Homebrew trotzdem im Container nutzt
 - [[Rust-Toolchains lassen sich je Container trennen]] – wenn das geteilte Home zum Problem wird
 - [[Entwickeln auf Fedora Atomic]] – Strukturzettel zu diesem Thema
 

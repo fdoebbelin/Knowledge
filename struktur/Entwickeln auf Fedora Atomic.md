@@ -30,6 +30,8 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 - [[Toolbx übernimmt die Login-Shell vom Host]] – warum `chsh` im Container nicht hält
 - [[toolbox run führt jeden Befehl über eine Login-bash aus]] – warum Skripte und Agenten an einer interaktiven `.bashrc` scheitern
 - [[Rust-Toolchains lassen sich je Container trennen]] – die geteilte Toolchain als typische Falle
+- [[Homebrew-Programme laufen in einer Toolbx über einen Symlink ins Host-Dateisystem]] – Werkzeuge vom Host im Container nutzen, ohne sie doppelt zu installieren
+- [[Eine Änderung an einer Toolbx probiert man in einem Wegwerf-Container aus demselben Image aus]] – erst gefahrlos ausprobieren, dann im echten Container umsetzen
 
 ## Werkzeuge im Home
 
