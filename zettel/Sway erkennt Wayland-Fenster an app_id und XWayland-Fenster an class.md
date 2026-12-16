@@ -46,6 +46,7 @@ Der Wechsel von `class` zu `app_id` wurde auf Fedora Sway Atomic beobachtet. Die
 - [[Ein Flatpak-Programm braucht für Wayland den passenden Socket]] – ein Grund, warum ein Programm über XWayland läuft
 - [[Ein Fenstermanager sieht nur Fenster, nicht was ein Programm darin zeichnet]] – was sich mit Regeln nicht erreichen lässt
 - [[Eine Sway-Fensterregel greift auch, wenn der Titel sich später ändert]] – was passiert, wenn der Titel erst später passt
+- [[Sway-Kriterien sind reguläre Ausdrücke und treffen auch Teile]] – warum `app_id="obsidian"` auch `md.obsidian.Obsidian` trifft
 
 ## Quellen
 

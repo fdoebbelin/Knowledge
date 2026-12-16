@@ -20,7 +20,7 @@ Wissensbasis zu Linux, Softwareentwicklung, Virtualisierung und Containern – a
 - [[Virtuelle Maschinen mit KVM]] – libvirt, Windows als Gast, Sichern, Umziehen und Fehlersuche
 - [[Entwickeln auf Fedora Atomic]] – Toolbx, Flatpak und Tauri auf einem unveränderlichen System
 - [[Desktop-Apps mit Tauri]] – Oberfläche aus Webtechnik, Kern in Rust: aufsetzen, entwickeln, ausliefern
-- [[Sway und Wayland]] – Einstellungen, Fensterregeln und Programme, die nativ unter Wayland laufen
+- [[Sway und Wayland]] – Einstellungen, Monitore, Fensterregeln und Programme, die nativ unter Wayland laufen
 - [[Booten, UEFI und Rettung]] – Booteinträge, Live-Systeme und Datenrettung
 - [[Linux-Systemverwaltung]] – systemd-Dienste, Dateien und Programme, Energie und Notebook
 - [[Netzwerk und Freigaben]] – Dateifreigaben, SSH und erreichbare Dienste

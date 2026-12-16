@@ -8,7 +8,7 @@ tags:
 created: 2026-12-13
 ---
 
-Wie man Sway einrichtet, einzelne Fenster gezielt anspricht und dafür sorgt, dass Programme nativ unter Wayland laufen. Zuerst die eigene Konfiguration, dann die Fensterregeln. Greift eine Regel nicht, liegt es oft daran, wie das Programm läuft; davon handelt der letzte Abschnitt.
+Wie man Sway einrichtet, Monitore anordnet, einzelne Fenster gezielt anspricht und dafür sorgt, dass Programme nativ unter Wayland laufen. Zuerst die eigene Konfiguration und die Monitore, dann die Fensterregeln. Greift eine Regel nicht, liegt es oft daran, wie das Programm läuft; davon handelt der letzte Abschnitt.
 
 ## Einstellungen
 
@@ -17,11 +17,19 @@ Wie man Sway einrichtet, einzelne Fenster gezielt anspricht und dafür sorgt, da
 - [[Eine Sway-Variable muss vor der Tastenbelegung gesetzt sein]] – warum ein zweites `set` die Tastenbelegung nicht ändert
 - [[Monitornamen in Sway und kanshi enthalten die Seriennummer]] – was man vor dem Veröffentlichen der Konfiguration schwärzt
 
+## Monitore
+
+- [[kanshi nimmt das erste passende Profil und versucht nach einem Fehler kein weiteres]] – wie kanshi je nach angeschlossenen Geräten ein Profil wählt und was beim Scheitern passiert
+- [[Monitorpositionen gehören entweder in kanshi oder in die Sway-Konfiguration]] – warum doppelte Angaben erst im Fehlerfall auffallen
+- [[Monitorpositionen in Sway rechnen in logischen Pixeln]] – Positionen ausrechnen, wenn ein Monitor skaliert ist
+
 ## Fensterregeln
 
 - [[Sway erkennt Wayland-Fenster an app_id und XWayland-Fenster an class]] – das Merkmal, an dem eine Regel ihr Fenster findet
+- [[Sway-Kriterien sind reguläre Ausdrücke und treffen auch Teile]] – warum eine kurze Regel mehr trifft als gedacht und wie man sie verankert
 - [[Eine Sway-Fensterregel greift auch, wenn der Titel sich später ändert]] – Fenster, die ihren Namen erst nach dem Erscheinen bekommen
 - [[Ein Fenstermanager sieht nur Fenster, nicht was ein Programm darin zeichnet]] – warum manche Dialoge für keine Regel erreichbar sind
+- [[Sway-Regeln lassen sich in einer zweiten, unsichtbaren Sway-Instanz testen]] – Regeln und Profile ausprobieren, ohne die eigene Sitzung anzufassen
 
 ## Programme nativ unter Wayland
 

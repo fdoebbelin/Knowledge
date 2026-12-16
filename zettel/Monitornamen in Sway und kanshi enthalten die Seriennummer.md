@@ -42,6 +42,7 @@ Das sed-Muster ist getestet (GNU sed, 2026-12-15), die Angaben zu Sway und kansh
 
 - [[Eigene Sway-Einstellungen gehören ins Home und nicht unter usr]] – die Dateien, die man dann ins Repository legt
 - [[Sway erkennt Wayland-Fenster an app_id und XWayland-Fenster an class]] – auch Fenster spricht Sway über eine Kennung an
+- [[kanshi nimmt das erste passende Profil und versucht nach einem Fehler kein weiteres]] – warum ein Profil den Monitor besser über die Kennung als über den Anschluss nennt
 - [[Sway und Wayland]] – Strukturzettel zu diesem Thema
 
 ## Quellen
