@@ -14,7 +14,7 @@ Diese Datei ist die **einzige Quelle** für die Regeln. Claude Code liest sie ü
 1. **Erst lesen, dann schreiben.** Vor jedem neuen Zettel `index.md`, den passenden Strukturzettel und die Nachbarzettel lesen. Mit `nu scripts/neu.nu suchen <stichwort>` prüfen, ob es den Gedanken schon gibt.
 2. **Nichts erfinden.** Keine Links ins Leere, keine erfundenen Quellen, keine erfundenen Frontmatter-Schlüssel.
 3. **Nachfragen statt raten.** Zerlegung, Titel und Einordnung vorschlagen und bestätigen lassen, bevor geschrieben wird.
-4. **Nicht löschen.** Dateien nur mit ausdrücklicher Freigabe entfernen.
+4. **Nicht löschen.** Dateien nur mit ausdrücklicher Freigabe entfernen. Ausnahme: Inbox-Dateien nach erfolgreicher Übernahme (siehe Inbox).
 5. **Kleine Schritte.** Ein Commit je abgeschlossener Einheit (ein neuer Gedanke, eine übernommene Altnotiz). Vor jedem Commit `nu scripts/pruefen.nu` – Fehler werden behoben, nicht übergangen.
 6. **Kein Push** ohne Freigabe.
 
@@ -119,6 +119,8 @@ Ein Strukturzettel ist kein Inhaltsverzeichnis, sondern ein **Lesepfad**: Links 
 ## Inbox
 
 Die Inbox wird geleert, nicht gepflegt: Jede Notiz wird zu Zetteln/Quellen verarbeitet oder verworfen. Zettel und Strukturzettel verlinken nie auf Inbox-Notizen.
+
+**Nach erfolgreicher Übernahme werden alle Dateien der Sendung aus `inbox/` gelöscht**, ohne gesonderte Freigabe (Entscheidung des Eigentümers, 2026-12-16). Erfolgreich heißt: Zettel, Quellen und Anhänge sind committet, und der geprüfte Stand hat 0 Fehler. Das gilt für alle Dateien der Sendung, auch Chat-Protokolle, PDFs und Skripte. Anhänge, die gebraucht werden, liegen vorher als Kopie in `_resources/`. `inbox/.gitkeep` bleibt.
 
 ## Sitzungsübergabe
 
