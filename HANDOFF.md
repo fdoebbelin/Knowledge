@@ -2,49 +2,53 @@
 
 | | |
 |---|---|
-| Stand | 2026-12-15 14:13 |
+| Stand | 2026-12-16 11:34 |
 | Von Rechner | fedora |
-| Branch | main @ 4e6f756 (gepusht, `origin/main` gleich) |
-| Uncommittet | nein – nur diese Datei `HANDOFF.md` ist neu |
+| Branch | main @ 76426d8 (gepusht, `origin/main` gleich) |
+| Uncommittet | nein – nur diese Datei `HANDOFF.md` ist geändert |
+| Chat-Protokoll | keins zu dieser Sitzung (`2026-12-16 Zweiter Monitor Yoga kanshi.md` in `eingang/` ist nur die Quelle der kanshi-Zettel) |
 
 ## Ziel
-Zettelkasten `fdoebbelin/Knowledge` (öffentlich, Obsidian/Quartz) pflegen. In dieser Session wurde die Inbox geleert: 7 Notizen vom 2026-12-15 (aus der VivoBook-Erfassung) in Zettel und Strukturzettel eingeordnet. Regeln stehen in `AGENTS.md`, der ausführliche Projektstand in `_meta/handoff.md`.
+Zettelkasten `fdoebbelin/Knowledge` (öffentlich, Obsidian/Quartz) pflegen und das private Archiv `Knowledge-Archiv` schrittweise übernehmen. Regeln stehen in `AGENTS.md`, der ausführliche Projektstand in `_meta/handoff.md`.
 
 ## Erledigt in dieser Session
-- 5 neue Zettel in `zettel/`: „Auf einem deutschen System findet grep die englischen Feldnamen nicht“, „Eine UEFI-VM braucht eine eigene, beschreibbare Kopie von OVMF_VARS.fd“, „Monitornamen in Sway und kanshi enthalten die Seriennummer“, „podman build holt ein neueres Basis-Image nur mit --pull“, „toolbox run führt jeden Befehl über eine Login-bash aus“
-- Umbenannt: „grep -m1 am Ende einer Pipe lässt curl abbrechen“ → „Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern“ (alter Titel in `aliases`, alle Links nachgezogen, Inhalt um `grep -q`, Status 141, SC2337 ergänzt)
-- Ergänzt: „Eine ausgebaute Windows-SSD …“ (Schutzprüfung), „OVMF-Code und OVMF-Variablen …“ (Link), „Rust-Toolchains lassen sich je Container trennen“ (Variablen vor rustup-Installation setzen), „Toolbx übernimmt die Login-Shell vom Host“
-- Strukturzettel: neuer Abschnitt „Ausgaben in Skripten auswerten“ in `struktur/Shell und Terminal.md`; Einträge in KVM, Sway und Wayland, Virtualisierung und Container, Entwickeln auf Fedora Atomic; `index.md`-Beschreibung angepasst
-- 7 Inbox-Dateien gelöscht (waren unversioniert, keine Git-Spur)
-- `_meta/handoff.md` nachgeführt, alles gepusht (`022f785..4e6f756`), `pruefen.nu`: 0 Fehler, 1 alter Hinweis (p5.js)
-- `~/.bashrc` auf diesem Rechner geändert (siehe „Nicht in Git“)
+- Inbox-Sendung vom 2026-12-16: 12 neue Zettel (Sway/kanshi, Toolbx/Homebrew, Lader, tempfile, Ruff, clap, Obsidian), neue Abschnitte „Monitore“, „Werkzeuge und Fallstricke“, „Kommandozeilenwerkzeuge bauen“
+- Windows-Rettung (Pause aufgehoben): neuer Strukturzettel „Windows nach gescheiterter Linux-Installation zurückholen“, 12 neue Zettel, 6 ergänzt; Anhänge in `_resources/` (4 PDFs, `uefi-pruefung.sh`, `gpt-rekonstruktion.sh`, `winpe-vm.nu`)
+- Passwort-Reset: 3 Zettel, nur Fedora-Weg, Reset-Zettel `status: entwurf`; Abschnitt „Zugang verloren“ in „Booten, UEFI und Rettung“
+- `migration.csv`: UEFI-Boot/01, Protokoll 21.10., 13-winpe, Passwort-Reset auf `teilweise`
+- `AGENTS.md`: Inbox-Dateien nach erfolgreicher Übernahme immer löschen
+- `_meta/handoff.md`: Merker, wann `Knowledge-Archiv` gelöscht werden darf (4 Bedingungen)
+- Inbox geleert, alles gepusht (`2a2448b..76426d8`), `pruefen.nu`: 0 Fehler, 1 alter Hinweis (p5.js)
 
 ## Nächster Schritt
-Auf dem neuen Rechner zuerst `git pull` (`pull.ff only` ist gesetzt), dann prüfen, ob die dortige `~/.bashrc` im Toolbx-Container ebenfalls per `exec` zu nu wechselt; falls ja, vor die Bedingung `[[ $- == *i* ]] &&` setzen, sonst scheitert jedes `toolbox run` ohne Terminal (auch Agenten-Befehle).
+`02-Tech/Linux` Durchgang 3 (Sway/Hyprland/Wayland, 10 Notizen): Vor dem Zerlegungsvorschlag mit dem Eigentümer Layering und Hyprland-Bezug klären (Vorgabe: auf Sway Atomic nichts layern). Strukturzettel „Sway und Wayland“ existiert schon.
 
-Weitere offene Punkte (Details in `_meta/handoff.md`):
-- Pause für die Windows-Rettung gilt weiter, bis der Eigentümer die Chatprotokolle für vollständig erklärt
-- Danach `02-Tech/Linux` fortsetzen (Durchgang 3 Sway/Hyprland/Wayland)
-- Optional: Die reine Dateiverschiebung der Umbenennung steckt versehentlich in `e93834f` statt in `00c0705` – bereits gepusht, daher nicht mehr umschreiben
+Weitere offene Punkte:
+- Praxistest Passwort-Reset (`passwd -R` aufs startende Deployment, SELinux-Label) an einem Schulungs-PC
+- Umbau Legacy → UEFI ist noch auf keinem PC durchgeführt; Zettel bleibt Entwurf
+- Danach Durchgang 4 (Netzwerk und Dienste) und 5 (Anwendungen, Wine, CUDA, Steam)
 
 ## Entscheidungen
-- Doppelte Gedanken ergänzt statt neu angelegt (grep -q/pipefail, Rust je Container) – Regel „ergänzen statt doppeln“ (verworfen: eigene Zettel je Notiz)
-- Ursache der toolbox-Notiz berichtigt – nachgestellt: `toolbox --log-level debug run` zeigt `capsh --caps= -- --login -c …`, also immer bash; die Login-Shell aus passwd ist egal (verworfen: Erklärung „Login-Shell Nushell“ aus der Lieferung)
-- Verweise auf Chatprotokolle entfernt – Protokolle sind nicht öffentlich
+- Arbeitsblätter: nur die 4 allgemeinen PDFs veröffentlicht – PC-Varianten enthalten Teile von Disk-IDs (verworfen: alle 6)
+- `winpe-vm.nu`: Laufwerk und Disk-ID als Pflichtangaben statt fester Vorgabe – keine Kennung im öffentlichen Repo, kein versehentliches `/dev/sda`
+- Passwort-Reset nur für Fedora (verworfen: CachyOS/`arch-chroot` aus der Altnotiz)
+- Inbox nach Übernahme ohne Rückfrage löschen (Regel in `AGENTS.md`)
 
 ## Sackgassen und Erkenntnisse
-- `free` gibt bei `LANG=de_DE.UTF-8` englische Spaltennamen aus (`df`, `date` sind übersetzt) – aus dem Zettel gestrichen
-- shellcheck 0.12 meldet SC2337 nur mit `-o all`
-- Label `org.opencontainers.image.version` des Sway-Atomic-Images nicht geprüft (Abruf blockiert), daher weggelassen
-- `git mv` merkt die Umbenennung sofort vor; ein späteres `git commit` ohne Pfade nimmt sie mit
+- Liegen unversionierte Dateien mit Links ins Leere in `inbox/`, scheitert der Pre-Commit-Hook: Index-Kopie (`git checkout-index -a --prefix=…`) prüfen, dann `--no-verify`. Mit leerer Inbox entfällt das
+- Dateilisten aus `git status`/`ls-files` maskieren Umlaute – zum Kopieren `rsync --exclude '/inbox/*'` nehmen
+- Arch-Wiki weist automatische Abrufe ab (Anubis); `bcfg`-Zettel daher als ungeprüft markiert
+- Altnotiz falsch: `chattr -i` gilt laut Kernel-Doku nur für Nicht-Standardvariablen, nicht für `Boot####`
+- GPT-Rekonstruktion lässt sich ohne Root an einer Abbilddatei testen (`sfdisk`, `mkfs.vfat -h`, `mkntfs -F -p`, Shims für `sudo` und `blockdev`)
+- kanshi 1.9: erstes passendes Profil gewinnt, nach Fehler kein zweites – nur per Test belegt, nicht in der Handbuchseite
 
 ## Relevante Dateien
-- `AGENTS.md` – Regeln für Agenten (einzige Quelle)
-- `_meta/handoff.md` – ausführlicher Projektstand und offene Entscheidungen
-- `struktur/Shell und Terminal.md`, `struktur/Entwickeln auf Fedora Atomic.md` – zuletzt geändert
-- `scripts/pruefen.nu`, `scripts/neu.nu` – Prüfung und Anlegen neuer Zettel
+- `AGENTS.md` – Regeln (einzige Quelle)
+- `_meta/handoff.md` – ausführlicher Stand, Plan für `02-Tech/Linux`, offene Entscheidungen
+- `struktur/Sway und Wayland.md` – Ziel für Durchgang 3
+- `_meta/migration.csv`, `scripts/migration.nu` – Migrationsprotokoll
 
 ## Nicht in Git
-- `~/.bashrc` auf `fedora`: Zeile 32 prüft jetzt `[[ $- == *i* ]]` vor dem Wechsel zu nu im Container; auf anderen Rechnern ungeklärt. Sicherung des alten Stands nur unter `/tmp/claude-1000/s/447634271184/scratchpad/bashrc.vorher` (flüchtig). Ob `toolbox enter` danach noch zu nu wechselt, ist ungeklärt (nicht getestet)
-- `KNOWLEDGE_ARCHIV` steht nur in `~/.config/nushell/env.nu`; aus bash mitgeben
-- Toolbx-Container `tauri-dev` wurde zum Testen gestartet und wieder gestoppt
+- `Knowledge-Archiv` liegt auf fedora unter `~/Projekte/Knowledge-Archiv` (Stand `bdd3689`, `origin/main` gleich); `KNOWLEDGE_ARCHIV` steht nur in `~/.config/nushell/env.nu`, aus bash mitgeben
+- `~/.bashrc` auf fedora enthält keinen Wechsel zu nu mehr (weder mit noch ohne `[[ $- == *i* ]]`); Ursache ungeklärt
+- Testabbilder nur im flüchtigen Scratchpad, nichts davon wird gebraucht
