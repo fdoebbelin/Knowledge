@@ -5,7 +5,9 @@ type: zettel
 tags:
   - virtualisierung/kvm
 created: 2026-11-29
-herkunft: 02-Tech/Virtualization/KVM-QEMU/13-winpe-rettungs-vm.md
+herkunft:
+  - 02-Tech/Virtualization/KVM-QEMU/13-winpe-rettungs-vm.md
+  - 02-Tech/Linux/UEFI-Boot/2026-10-21 Windows-SSD und Legacy-zu-UEFI Umstellung.md
 ---
 
 Startet ein Windows-Rechner nicht, lässt sich klären, ob es an der SSD oder am PC liegt: Man schließt die ausgebaute SSD per USB-Adapter an einen Linux-Rechner an und reicht das ganze Laufwerk an eine UEFI-VM mit QEMU durch. Startet Windows dort, ist die Startkette auf der SSD weitgehend in Ordnung, und die Ursache liegt eher beim PC. In einem Fall hatte dieser im Legacy-Modus statt mit UEFI gestartet.
@@ -46,11 +48,14 @@ Die Firmware-Pfade stammen von Fedora.
 
 - **Richtiges Laufwerk:** Namen wie `/dev/sda` wechseln. Besser den Pfad unter `/dev/disk/by-id/` nehmen und mit `lsblk` gegenprüfen. Ein Startskript lehnt am besten jedes Laufwerk ab, von dem etwas eingehängt ist (`lsblk -no MOUNTPOINTS`), und verlangt vor dem Start eine ausdrückliche Bestätigung.
 - **Rechte:** Statt QEMU mit `sudo` zu starten, kann man dem eigenen Benutzer vorübergehend Zugriff geben (`sudo setfacl -m u:$USER:rw GERÄT`, danach `-x u:$USER`). Unter Sway scheiterte QEMU als root an der grafischen Sitzung.
-- **CD-Abfrage:** Wer bei „Press any key to boot from CD“ nichts drückt, startet das installierte Windows.
+- **CD-Abfrage:** Wer bei „Press any key to boot from CD“ nichts drückt, startet das installierte Windows. Ein Skript kann die Taste über den QEMU-Monitor schicken (`-monitor tcp:127.0.0.1:<port>,server,nowait`, dort `sendkey ret`).
+- **Anzeige und Maus:** `-display gtk,zoom-to-fit=on` passt das Bild ans Fenster an; mit `-device qemu-xhci -device usb-tablet` folgt der Mauszeiger, ohne eingefangen zu werden.
+
+Das Skript [[winpe-vm.nu]] fasst das zusammen: Es prüft vor dem Start QEMU, OVMF, ISO, Laufwerk, GPT, Disk-ID und Windows-Aufteilung, nimmt bei jedem Start eine frische Variablendatei und bestätigt die CD-Abfrage selbst. Laufwerk und erwartete Disk-ID sind Pflichtangaben.
 
 ## Reparieren
 
-Die normale Windows-ISO startet bereits eine kleine Windows-Umgebung (**WinPE**). Im Setup öffnet Shift+F10 eine Konsole mit Werkzeugen wie `diskpart`, `chkdsk` und `bcdboot`. Fehlen auf der EFI-Partition die Startdateien, schreibt `bcdboot C:\Windows /s S: /f UEFI` sie neu, wenn `S:` zuvor in `diskpart` dieser Partition zugewiesen wurde. `wpeutil shutdown` beendet WinPE.
+Die normale Windows-ISO startet bereits eine kleine Windows-Umgebung (**WinPE**). Im Setup öffnet Shift+F10 eine Konsole mit Werkzeugen wie `diskpart`, `chkdsk` und `bcdboot`. Fehlen auf der EFI-Partition die Startdateien, schreibt `bcdboot C:\Windows /s S: /f UEFI` sie neu, wenn `S:` zuvor in `diskpart` dieser Partition zugewiesen wurde. `wpeutil shutdown` beendet WinPE. Den ganzen Ablauf beschreibt [[bcdboot baut den Windows-Start aus WinPE neu auf]].
 
 ## Verbindungen
 
@@ -64,6 +69,7 @@ Die normale Windows-ISO startet bereits eine kleine Windows-Umgebung (**WinPE**)
 
 ## Quellen
 
+- Sitzung vom 19. bis 21.10.2026 (Skript `winpe-vm.nu`, CD-Abfrage, Anzeige)
 - QEMU-Dokumentation: [bootindex](https://www.qemu.org/docs/master/system/bootindex.html)
 - QEMU-Dokumentation: [Disk Images und Block-Treiber](https://www.qemu.org/docs/master/system/qemu-block-drivers.html)
 - Microsoft Learn: [BCDBoot](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bcdboot)

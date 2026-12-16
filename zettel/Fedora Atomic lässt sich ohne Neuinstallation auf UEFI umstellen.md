@@ -45,11 +45,20 @@ efibootmgr -v
 
 Schritt 3 ist nötig, weil `adopt-and-update` in Version 0.3.2 nach Prüfung des Quellcodes nur Dateien aktualisiert, die schon in der ESP liegen.
 
+## Arbeitsblätter
+
+- [[Legacy-zu-UEFI-Vorpruefung.pdf]] – vier Seiten: welche Befunde für den Umbau sprechen und welche für eine Neuinstallation
+- [[uefi-pruefung.sh]] – sammelt alle Prüfpunkte in eine Textdatei mit Mainboard und Rechnername im Namen; liest nur und bricht in einer Toolbx ab
+- [[Schritt-3-ESP-anlegen.pdf]] – Schritt 2 oben als Arbeitsblatt mit GParted, für einen PC mit ASUS P8B75-V
+
+Die Blätter sind für Schulungs-PCs entstanden und in der Ich-Form an den Teilnehmer gerichtet („schick mir die Ausgabe“).
+
 ## Verbindungen
 
 - [[Ob UEFI oder Legacy gilt, entscheidet sich beim Einschalten]] – warum die Firmware zuletzt umgestellt wird
 - [[Der Fallback-Pfad startet eine Platte auch ohne Booteintrag]] – der erste Start im neuen Modus
 - [[Ein beschädigtes btrfs prüft man zuerst nur lesend]] – wenn sich die Partition nicht verkleinern lässt
+- [[Die CSM-Einstellung entscheidet, ob die Firmware auf Platten nach UEFI-Startdateien sucht]] – die Einstellungen für den gemischten Modus
 
 ## Quellen
 

@@ -21,7 +21,8 @@ Wissensbasis zu Linux, Softwareentwicklung, Virtualisierung und Containern – a
 - [[Entwickeln auf Fedora Atomic]] – Toolbx, Flatpak und Tauri auf einem unveränderlichen System
 - [[Desktop-Apps mit Tauri]] – Oberfläche aus Webtechnik, Kern in Rust: aufsetzen, entwickeln, ausliefern
 - [[Sway und Wayland]] – Einstellungen, Monitore, Fensterregeln und Programme, die nativ unter Wayland laufen
-- [[Booten, UEFI und Rettung]] – Booteinträge, Live-Systeme und Datenrettung
+- [[Booten, UEFI und Rettung]] – Booteinträge, Firmware-Setup, Live-Systeme und Datenrettung
+- [[Windows nach gescheiterter Linux-Installation zurückholen]] – ein Rettungsweg von der gelöschten Partitionstabelle bis zum Windows-Start
 - [[Linux-Systemverwaltung]] – systemd-Dienste, Dateien und Programme, Energie und Notebook
 - [[Netzwerk und Freigaben]] – Dateifreigaben, SSH und erreichbare Dienste
 - [[Python-Umgebungen und Notebooks]] – virtuelle Umgebungen, Jupytext, eigene Module im Notebook und Fallen einzelner Werkzeuge

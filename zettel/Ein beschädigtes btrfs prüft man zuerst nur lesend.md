@@ -32,6 +32,8 @@ Meldungen wie `parent transid verify failed` deuten auf Metadaten, die nicht zum
 
 Die Ausgabe sollte man in eine Datei schreiben, sie kann sehr lang werden.
 
+Das Arbeitsblatt [[btrfs-Pruefung-Live-System.pdf]] führt in fünf Seiten durch Prüfung, SMART-Test und das Sichern des Ergebnisses aus dem Live-System.
+
 ## Verbindungen
 
 - [[SMART-Werte helfen zu entscheiden, ob man eine SSD tauscht]] – ob auch der Datenträger verdächtig ist

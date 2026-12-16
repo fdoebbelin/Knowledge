@@ -100,10 +100,10 @@ altpfad,ergebnis,zettel,datum,notiz
 02-Tech/Linux/Fedora/Passwort-Reset über Live-System.md,verworfen,,2026-11-29,CachyOS/Arch; Verfahren fuer Atomic nicht enthalten
 02-Tech/Linux/Fedora/systemd-User-Timer für git fetch.md,teilweise,202611291853 202611291851 202611291852,2026-11-29,"Vorlage, Timer und git status; Prompt-Konfiguration und Nushell-Helfer weggelassen"
 02-Tech/Linux/LINUX Live-ISOs.md,verworfen,,2026-11-29,Linkliste
-02-Tech/Linux/UEFI-Boot/01-UEFI-Booteinträge anlegen.md,teilweise,202611291732 202611291731 202611291730 202611291729,2026-11-29,"Grundlagen, efibootmgr und Fallback; Setup-Tasten und Menues je Hersteller, UEFI-Shell und Fehlertabelle weggelassen"
+02-Tech/Linux/UEFI-Boot/01-UEFI-Booteinträge anlegen.md,teilweise,202611291732 202611291731 202611291730 202611291729 202612161116 202612161117 202612161118 202612161119,2026-12-16,"Grundlagen, efibootmgr, Fallback; 2026-12-16 nachgeholt: Setup-Tasten (ungeprueft), CSM, selbst angelegte Eintraege, UEFI-Shell bcfg, Fehlerbilder. chattr -i auf Boot-Eintraege berichtigt (gilt laut Kernel nur fuer Nicht-Standardvariablen); bcdedit displayorder weggelassen"
 02-Tech/Linux/UEFI-Boot/02-Legacy-zu-UEFI bei Fedora Atomic.md,teilweise,202611291733,2026-11-29,"als Entwurf, nicht auf echter Hardware erprobt; Pruefskript, PDF, Mainboard-Menues und PC-Bezug weggelassen"
 02-Tech/Linux/UEFI-Boot/03-btrfs und SMART im Live-System prüfen.md,teilweise,202611291736 202611291734 202611291735,2026-11-29,"btrfs, SMART und Live-System; PC-Fallbeispiel weggelassen, SMART-Aussagen eingeschraenkt"
-02-Tech/Linux/UEFI-Boot/2026-10-21 Windows-SSD und Legacy-zu-UEFI Umstellung.md,verworfen,,2026-11-29,Sitzungsprotokoll; Wesentliches in den verdichteten Notizen
+02-Tech/Linux/UEFI-Boot/2026-10-21 Windows-SSD und Legacy-zu-UEFI Umstellung.md,teilweise,202611291649,2026-12-16,"Sitzungsprotokoll; 2026-12-16 nachgeholt: QEMU-Monitor sendkey, Anzeige, winpe-vm.nu als Anhang; Terra-Repo (Layering), Stand einzelner PCs, Disk-IDs und Prompts weggelassen"
 02-Tech/Linux/UEFI-Boot/Schulungs-PCs – Stand der Umstellung.md,verworfen,,2026-11-29,Arbeitsstand einzelner Rechner
 02-Tech/Linux/ddrescue.md,teilweise,202611291737,2026-11-29,Bedeutung von -N berichtigt; Kopierschutz-Bezug und Projektverweise weggelassen
 02-Tech/Virtualization/00 Einrichtung einer Container-Umgebung.md,teilweise,202611291609,2026-11-29,Arbeitsblatt; nur die Portweiterleitung uebernommen
@@ -116,7 +116,7 @@ altpfad,ergebnis,zettel,datum,notiz
 02-Tech/Virtualization/Incus auf CachyOS – Detaillierter Leitfaden.md,verworfen,,2026-11-29,"Eigentuemer: Incus ganz weglassen, im Standardablauf auf Fedora Atomic kein Paket-Layering"
 02-Tech/Virtualization/KVM-QEMU/11-kvm-windows11-vm.md,teilweise,202611291643 202611291645 202611291641 202611291647 202611291644 202611291646 202611291642,2026-11-29,"Prinzipien und Beobachtungen; Containerfile, Restore-Skript, Geraete- und Projektbezug weggelassen; Standardverbindung von virt-manager offener formuliert"
 02-Tech/Virtualization/KVM-QEMU/12-dateifreigabe-host-gast.md,teilweise,202611291648,2026-11-29,"virtiofs als Entwurf, nie live erprobt; Nextcloud-Aufbau, Windows-Registry und Samba weggelassen"
-02-Tech/Virtualization/KVM-QEMU/13-winpe-rettungs-vm.md,teilweise,202611291649,2026-11-29,Vorgehen; Skript und Laufwerkskennungen weggelassen
+02-Tech/Virtualization/KVM-QEMU/13-winpe-rettungs-vm.md,teilweise,202611291649,2026-12-16,"Vorgehen; Skript seit 2026-12-16 als Anhang winpe-vm.nu (Laufwerk und Disk-ID als Pflichtangaben, keine feste Kennung)"
 02-Tech/Virtualization/KVM-QEMU/KVM-QEMU Leitfaden.md,verworfen,,2026-11-29,allgemeiner KI-Leitfaden mit Arch-Installation
 02-Tech/Virtualization/KVM-QEMU/Looking Glass.md,verworfen,,2026-11-29,kurze KI-Antwort fuer Ubuntu
 02-Tech/Virtualization/KVM-QEMU/QEMU für den Export vorbereiten.md,verworfen,,2026-11-29,Kopierskript fuer eine Garuda-VM

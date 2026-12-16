@@ -31,6 +31,8 @@ Für **drehende Festplatten** (nicht SSDs) hat Backblaze ausgewertet: Bei den At
 
 Für einen Tausch sprechen ein schlechtes Gesamturteil, ein abgebrochener Selbsttest oder steigende Fehlerzähler, vor allem zusammen mit Fehlern im Dateisystem. In jedem Fall schützt nur eine Sicherung auf einem anderen Datenträger.
 
+Eine Bewertungstabelle für Schulungs-PCs steht im Arbeitsblatt [[btrfs-Pruefung-Live-System.pdf]]. Ihre Schwellen sind Faustregeln für diesen Einsatz, keine Herstellerangaben.
+
 ## Verbindungen
 
 - [[Ein beschädigtes btrfs prüft man zuerst nur lesend]] – die Prüfung auf der Ebene darüber

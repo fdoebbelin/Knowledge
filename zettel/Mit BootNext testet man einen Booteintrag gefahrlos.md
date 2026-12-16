@@ -38,12 +38,26 @@ sudo efibootmgr -o 0003,0001     # erst nach gelungenem Test: Reihenfolge setzen
 
 Manche Firmware entfernt Einträge wieder oder setzt die Reihenfolge zurück. Nach dem Neustart lohnt ein Blick mit `efibootmgr -v`.
 
+## Wenn es nicht klappt
+
+| Verhalten | häufige Ursache |
+|---|---|
+| `EFI variables are not supported on this system` | System läuft im Legacy-Modus oder in einem Container wie einer Toolbx |
+| Eintrag nach dem Neustart verschwunden | Die Firmware räumt Einträge für fehlende Platten ab; manche lässt nur eigene Einträge stehen |
+| Eintrag da, startet aber nicht | falscher Pfad oder falsche Partition, oder Secure Boot lehnt einen nicht signierten Loader ab |
+| Reihenfolge springt zurück | Windows setzt sich nach Updates nach vorn, oder eine Sperre in der Firmware ist aktiv |
+
+Löschen lassen sich Variablen, die nicht zu den bekannten Standardvariablen gehören, erst nach `chattr -i`: Der Kernel legt sie absichtlich schreibgeschützt an, weil manche Firmware ohne sie nicht mehr startet. Die Booteinträge selbst gehören zu den Standardvariablen.
+
 ## Verbindungen
 
 - [[UEFI-Booteinträge liegen im Mainboard, nicht auf der Platte]] – was hier verändert wird
 - [[Ob UEFI oder Legacy gilt, entscheidet sich beim Einschalten]] – Voraussetzung für `efibootmgr`
+- [[Mit der UEFI-Shell und bcfg legt man Booteinträge ohne Betriebssystem an]] – derselbe Eingriff ohne laufendes Linux
 
 ## Quellen
 
 - Debian-Handbuchseite: [efibootmgr(8)](https://manpages.debian.org/trixie/efibootmgr/efibootmgr.8.en.html)
 - [efibootmgr](https://github.com/rhboot/efibootmgr)
+- Linux-Kernel-Dokumentation: [efivarfs](https://docs.kernel.org/filesystems/efivarfs.html)
+- Eigene Notiz, Oktober 2026 (Fehlerbilder, nicht einzeln nachgestellt)

@@ -32,6 +32,8 @@ rd.live.ram=1
 
 Danach wird der Stick nicht mehr gebraucht und lässt sich tauschen. Das setzt genug Arbeitsspeicher voraus.
 
+Als Arbeitsblatt für die Prüfung eines btrfs: [[btrfs-Pruefung-Live-System.pdf]].
+
 ## Verbindungen
 
 - [[Ein beschädigtes btrfs prüft man zuerst nur lesend]] – die Prüfung, deren Ausgabe man behalten will
