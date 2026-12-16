@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Stand | 2026-12-15 |
+| Stand | 2026-12-16 |
 | Branch | main |
 
 ## Stand
@@ -51,6 +51,7 @@ Website läuft unter <https://fdoebbelin.github.io/Knowledge/>. Kurse aus `01-Co
 - Fünfte Sendung aus `00-Poststelle` vom 2026-12-13 eingeordnet: aus 19 gelieferten wurden 18 Zettel (7 Shell, Terminal und Nushell, 4 Linux-Systemverwaltung, 3 Fedora Atomic, 2 Sway, 1 Tauri, 1 ffmpeg), neuer Strukturzettel „Shell und Terminal“. Vier Titel geändert (`/` und `:` sind in Dateinamen verboten). **Weggelassen:** „Ein fehlerhaftes Repository blockiert jede Installation mit rpm-ostree“, weil er Layering voraussetzt (Text in der Git-Historie der Poststelle). Was auf Fedora Sway Atomic 44 getestet ist und was nicht, steht in jedem Zettel. Berichtigt: „Sway erkennt Wayland-Fenster …“ (`for_window` greift auch bei späterer Titeländerung) und „cargo tauri dev lädt …“ (Einschränkung unter Linux)
 - Sendung vom 2026-12-15 (7 Inbox-Notizen aus der VivoBook-Erfassung) eingeordnet: 5 neue Zettel (Locale und grep, OVMF_VARS-Kopie, Monitor-Seriennummern in Sway/kanshi, `podman build --pull`, `toolbox run` über Login-bash), 4 vorhandene ergänzt. „grep -m1 am Ende einer Pipe lässt curl abbrechen“ heißt jetzt „Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern“ (Alias). Neuer Abschnitt „Ausgaben in Skripten auswerten“ in „Shell und Terminal“. Die toolbox-Notiz nannte eine falsche Ursache: `toolbox run` startet immer `capsh -- --login` (= bash), die Login-Shell aus passwd ist egal; Auslöser ist die `.bashrc`, die im Container ohne Prüfung auf interaktiv per `exec` zu nu wechselt. Berichtigt: `free` ist nicht übersetzt. Nicht geprüft: Label `org.opencontainers.image.version` (weggelassen). Die Inbox-Notizen waren unversioniert und sind gelöscht
 - Eigene `~/.bashrc` (nur dieser Rechner): Wechsel zu nu im Container prüft jetzt `[[ $- == *i* ]]`; `toolbox run` ohne Terminal geht wieder. Auf dem Windows-/anderen Rechnern ggf. nachziehen
+- Sendung vom 2026-12-16 (12 Inbox-Notizen) eingeordnet: 12 neue Zettel, keiner verworfen. Neue Abschnitte „Monitore“ (Sway und Wayland), „Werkzeuge und Fallstricke“ (Python-Umgebungen und Notebooks), „Kommandozeilenwerkzeuge bauen“ (Shell und Terminal). kanshi (erstes passendes Profil, kein zweiter Versuch, Rückfall auf Sway-Positionen, logische Pixel), Sway-Kriterien als Regex, Homebrew-Lader in der Toolbx und `tempfile`-Rechte lokal nachgestellt (kanshi 1.9, Sway 1.11 in unsichtbarer Instanz, Python 3.15). **Nicht geprüft:** Ruff (nicht installiert) und clap; übernommen wie geliefert. Chatprotokoll-Verweise entfernt, Tags an vorhandene angeglichen. Inbox-Dateien gelöscht. Am 2026-12-16 enthielt `~/.bashrc` auf fedora keinen Wechsel zu nu mehr (weder mit noch ohne `[[ $- == *i* ]]`)
 - `fdoebbelin/Knowledge-Archiv` ist **seit 2026-12-13 privat** (auf GitHub weiterhin archiviert); die offene Entscheidung dazu ist erledigt
 
 ## Nächster Schritt
