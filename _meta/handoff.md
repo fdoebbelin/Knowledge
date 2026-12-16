@@ -95,6 +95,13 @@ Hinweis für Agenten: `KNOWLEDGE_ARCHIV` steht nur in `~/.config/nushell/env.nu`
 ## Offene Entscheidungen
 
 
+- **Merker: Wann kann `fdoebbelin/Knowledge-Archiv` gelöscht werden?** Das Archiv ist privat und auf GitHub archiviert (nur lesbar). Gelöscht wird es erst, wenn alle Bedingungen erfüllt sind – auf GitHub und in den Klonen auf **allen** Rechnern (fedora, Windows-Rechner, VivoBook und weitere):
+  1. `migration.nu uebersicht` zeigt für jeden Ordner 100 % (Stand 2026-12-16: 837 von 1388; offen v. a. `02-Tech` 124/341, `03-Projects` 0/103, `04-Languages` 1/109, `05-Notes` 5/123, dazu die Dateien im Hauptverzeichnis und `00-Inbox`).
+  2. Anhänge, die nicht Markdown sind (Bilder, PDFs, Skripte), sind gesichtet: übernommen nach `_resources/`, in ein Kurs-Repo verschoben oder bewusst verworfen.
+  3. Alle Kurs-Repos sind angelegt und gepusht; ihre Historie braucht das Archiv nicht mehr.
+  4. Entschieden, ob vorher eine Offline-Sicherung bleibt (z. B. `git bundle` auf einem externen Datenträger) oder nicht.
+  Unabhängig davon: Zugangsdaten, die früher öffentlich im Archiv standen, sind auszutauschen (siehe unten). Löschen allein macht sie nicht unbekannt. `herkunft` und `migration.csv` bleiben als Protokoll stehen, auch wenn ihre Pfade danach ins Leere zeigen.
+
 - `migration.nu offen <Unterordner>` bricht unter Windows mit `failed to parse glob expression` ab (Zeile 79), mit `\` wie mit `/` in `KNOWLEDGE_ARCHIV`; Ursache nicht untersucht. `status` und `eintragen` liefen für eine einzelne Datei. Pfadtrenner beim Vergleich mit `migration.csv` bei `offen` noch prüfen.
 - Poststelle: Der Skill `zustellen` vergleicht mit `git hash-object` ohne `--no-filters`. Bei Dateien mit CRLF prüfen, ob das Fehlalarme gibt (ungetestet).
 - Kurs-Repos sichten und öffentlich schalten? Dann `draft: true` aus den Kursquellen nehmen. Zu prüfen vor allem `Training/Military`, `Training/BFD-Programs`.
