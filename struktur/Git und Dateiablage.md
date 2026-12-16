@@ -24,6 +24,7 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 
 - [[Aus einem ausgeschlossenen Ordner kann .gitignore nichts wieder freigeben]] – warum eine Ausnahme ohne Meldung wirkungslos bleibt
 - [[Git maskiert Umlaute in Dateinamen]] – die Falle für Skripte, die Dateilisten verarbeiten
+- [[Obsidian schreibt seine Einstellungsdateien ohne Zeilenumbruch am Ende]] – warum eine Datei immer wieder als geändert erscheint
 
 ## Branches und Remotes
 
