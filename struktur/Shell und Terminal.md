@@ -7,7 +7,7 @@ tags:
 created: 2026-12-13
 ---
 
-Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das Zeichen darstellt, und die Shell, die Befehle startet. Der Lesepfad beginnt bei der Shell und dem Wechseln von Verzeichnissen und geht dann zu dem, was beim Einrichten eines neuen Terminalprogramms auffällt. Zuletzt geht es um Fallen, wenn ein Skript Befehlsausgaben auswertet.
+Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das Zeichen darstellt, und die Shell, die Befehle startet. Der Lesepfad beginnt bei der Shell und dem Wechseln von Verzeichnissen und geht dann zu dem, was beim Einrichten eines neuen Terminalprogramms auffällt. Danach geht es um Fallen, wenn ein Skript Befehlsausgaben auswertet, und zuletzt um die Gegenseite: eigene Kommandozeilenwerkzeuge.
 
 ## Verzeichnisse wechseln
 
@@ -25,5 +25,9 @@ Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das 
 
 - [[Auf einem deutschen System findet grep die englischen Feldnamen nicht]] – übersetzte Ausgaben und `LC_ALL=C`
 - [[Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern]] – warum `grep -q` mit `pipefail` manchmal falsch antwortet
+
+## Kommandozeilenwerkzeuge bauen
+
+- [[clap zeigt die Usage-Zeile nicht bei jedem Bedienfehler]] – woran ein Test die Fehler eines Rust-Werkzeugs zuverlässig erkennt
 
 Was an einer bestimmten Shell besonders ist, steht unter [[Nushell]].
