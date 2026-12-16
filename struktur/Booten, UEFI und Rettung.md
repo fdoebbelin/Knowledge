@@ -39,4 +39,10 @@ Wie ein PC startet, was man tut, wenn er es nicht tut, und wie man dabei keine D
 - [[ddrescue rettet zuerst das Lesbare und merkt sich den Stand]] – Daten von defekten Datenträgern holen
 - [[Eine ausgebaute Windows-SSD lässt sich in einer VM prüfen]] – Platte oder PC als Ursache trennen
 
+## Zugang verloren
+
+- [[Ein vergessenes Fedora-Passwort setzt man aus einem Live-System zurück]] – das Passwort von außen neu setzen (Entwurf)
+- [[Auf Fedora Atomic hat jedes Deployment ein eigenes Verzeichnis etc]] – welche Passwortdatei dabei zählt
+- [[Wer an die Platte kommt, umgeht das Anmeldepasswort]] – warum das überhaupt geht und was dagegen schützt
+
 Den ganzen Weg, ein verschwundenes Windows zurückzuholen – bis zur wiederhergestellten Partitionstabelle –, beschreibt [[Windows nach gescheiterter Linux-Installation zurückholen]].

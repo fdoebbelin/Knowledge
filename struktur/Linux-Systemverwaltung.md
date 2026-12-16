@@ -7,7 +7,7 @@ tags:
 created: 2026-11-29
 ---
 
-Einzelne Aufgaben rund um ein laufendes Linux-System: Dienste mit systemd, Dateien und Programme, Energie und Notebook. Die Abschnitte sind voneinander unabhängig. Wie der Rechner startet, steht unter [[Booten, UEFI und Rettung]], das image-basierte Fedora unter [[Entwickeln auf Fedora Atomic]].
+Einzelne Aufgaben rund um ein laufendes Linux-System: Dienste mit systemd, Dateien und Programme, Energie und Notebook, Zugang und Sicherheit. Die Abschnitte sind voneinander unabhängig. Wie der Rechner startet, steht unter [[Booten, UEFI und Rettung]], das image-basierte Fedora unter [[Entwickeln auf Fedora Atomic]].
 
 ## Eigene Dienste
 
@@ -29,3 +29,8 @@ Einzelne Aufgaben rund um ein laufendes Linux-System: Dienste mit systemd, Datei
 - [[Für den Ruhezustand reicht zram nicht]] – Voraussetzungen und Grenzen
 - [[Den Akkustand liest man direkt aus sysfs]] – Abfrage ohne Zusatzprogramm
 - [[Ein sauberes Journal beweist nicht, dass der Rechner aus war]] – prüfen, ob das Ausschalten geklappt hat
+
+## Zugang und Sicherheit
+
+- [[Ein vergessenes Fedora-Passwort setzt man aus einem Live-System zurück]] – wieder hineinkommen, wenn das Passwort fehlt
+- [[Wer an die Platte kommt, umgeht das Anmeldepasswort]] – was ein Anmeldepasswort schützt und was nicht

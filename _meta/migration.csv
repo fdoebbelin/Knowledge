@@ -97,7 +97,7 @@ altpfad,ergebnis,zettel,datum,notiz
 02-Tech/Linux/Fedora/Images mit Podman.md,verworfen,,2026-11-29,allgemeine KI-Antwort
 02-Tech/Linux/Fedora/Liste aller Programme die im GNOME-Startmenü angezeit werden.md,verworfen,,2026-11-29,KI-Antwort fuer Ubuntu
 02-Tech/Linux/Fedora/Login-Manager und Ruhezustand einrichten.md,verworfen,,2026-11-29,Hyprland auf klassischem Fedora mit Paketinstallation
-02-Tech/Linux/Fedora/Passwort-Reset über Live-System.md,verworfen,,2026-11-29,CachyOS/Arch; Verfahren fuer Atomic nicht enthalten
+02-Tech/Linux/Fedora/Passwort-Reset über Live-System.md,teilweise,202612161129,2026-12-16,"2026-12-16 wieder aufgenommen: nur der Weg fuer Fedora (Atomic), neu erarbeitet und als Entwurf; CachyOS/arch-chroot auf Wunsch weggelassen"
 02-Tech/Linux/Fedora/systemd-User-Timer für git fetch.md,teilweise,202611291853 202611291851 202611291852,2026-11-29,"Vorlage, Timer und git status; Prompt-Konfiguration und Nushell-Helfer weggelassen"
 02-Tech/Linux/LINUX Live-ISOs.md,verworfen,,2026-11-29,Linkliste
 02-Tech/Linux/UEFI-Boot/01-UEFI-Booteinträge anlegen.md,teilweise,202611291732 202611291731 202611291730 202611291729 202612161116 202612161117 202612161118 202612161119,2026-12-16,"Grundlagen, efibootmgr, Fallback; 2026-12-16 nachgeholt: Setup-Tasten (ungeprueft), CSM, selbst angelegte Eintraege, UEFI-Shell bcfg, Fehlerbilder. chattr -i auf Boot-Eintraege berichtigt (gilt laut Kernel nur fuer Nicht-Standardvariablen); bcdedit displayorder weggelassen"

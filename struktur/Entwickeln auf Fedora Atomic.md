@@ -19,6 +19,7 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 - [[Ein Flatpak-Programm braucht für Wayland den passenden Socket]] – wenn ein Programm kein Fenster zeigt oder über XWayland läuft
 - [[Eigene Sway-Einstellungen gehören ins Home und nicht unter usr]] – Anpassungen, die Updates überstehen
 - [[Auf Fedora Atomic ist das Verzeichnis home ein Symlink]] – warum Pfade auf Host und im Container verschieden aussehen
+- [[Auf Fedora Atomic hat jedes Deployment ein eigenes Verzeichnis etc]] – zwei Systemstände, zwei Konfigurationen
 - [[Eine tmpfiles-Regel verlinkt Konfiguration aus dem Image nach var]] – Vorgaben im eigenen Image mitliefern
 - [[Gelayerte Pakete liest man aus rpm-ostree aus, statt sie aufzuzählen]] – wie man das Basisimage wieder sauber bekommt
 
