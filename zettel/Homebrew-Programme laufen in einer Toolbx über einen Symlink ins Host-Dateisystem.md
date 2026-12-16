@@ -32,6 +32,21 @@ Damit stimmen alle Pfade wieder: der `PATH`, der Lader und die Bibliotheken. Die
 toolbox run -c <container> sudo rm /home/linuxbrew
 ```
 
+## Woran man den fehlenden Symlink erkennt
+
+Am häufigsten zeigt er sich beim Start von Nushell. Deren Konfiguration bindet den Hook von zoxide ein, und der ruft bei jedem Verzeichniswechsel `zoxide add` auf. Fehlt das Programm, bricht der Hook ab:
+
+```text
+Error: nu::shell::external_command
+  × External command failed
+    ╭─[~/.local/share/nushell/vendor/autoload/zoxide.nu:23:24]
+    ·   code: {|_, dir| ^zoxide add -- $dir}
+    ·                    ───┬──
+    ·                       ╰── Command `zoxide` not found
+```
+
+Nach dem Symlink verschwindet die Meldung.
+
 ## Einschränkungen
 
 - Der Symlink gilt nur für diesen einen Container. Wird er neu angelegt, fehlt auch der Symlink.
@@ -46,6 +61,7 @@ Getestet auf Fedora Sway Atomic 44 mit `fedora-toolbox:44`: zoxide 0.11.0, Helix
 - [[Datei nicht gefunden bei einem vorhandenen Programm meint oft den fehlenden Lader]] – warum der Weg über `/run/host` allein nicht reicht
 - [[Auf Fedora Atomic ist das Verzeichnis home ein Symlink]] – warum der Zielpfad mit `/var/home` beginnt
 - [[Eine Änderung an einer Toolbx probiert man in einem Wegwerf-Container aus demselben Image aus]] – wie die Abhilfe vorher geprüft wurde
+- [[toolbox run führt jeden Befehl über eine Login-bash aus]] – wie die `.bashrc` nur in Containern mit diesem Symlink zu Nushell wechselt
 
 ## Quellen
 

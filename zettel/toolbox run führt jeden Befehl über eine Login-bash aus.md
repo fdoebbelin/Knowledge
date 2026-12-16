@@ -28,6 +28,8 @@ if [[ $- == *i* ]] && [ -f /run/.toolboxenv ] && [ -x "$HOME/.local/bin/nu" ] &&
 fi
 ```
 
+Hängt die Nushell-Konfiguration an Homebrew-Programmen, etwa am Hook von zoxide, gehört eine weitere Bedingung dazu: `[[ -x /home/linuxbrew/.linuxbrew/lib/ld.so ]]`. Den Lader von Homebrew gibt es nur in Containern, in denen der Symlink auf das Host-Verzeichnis steht. Dort wechselt bash zu Nushell, in allen anderen bleibt sie bash, statt beim Start von Nushell mit einem Fehler zu enden. So gilt derselbe Block ohne Containernamen für jede Toolbx.
+
 Lässt sich die `.bashrc` nicht ändern, kann man den Container auch an toolbox vorbei ansprechen. Dann fehlt allerdings, was toolbox sonst einrichtet: Ohne `--user` läuft der Befehl als root, und `HOME` muss man selbst setzen.
 
 ```bash
@@ -42,8 +44,9 @@ Der Aufruf mit Debug-Ausgabe, die Fehlermeldung und `podman exec` sind getestet 
 - [[Toolbx übernimmt die Login-Shell vom Host]] – dort steht der Wechsel per `.bashrc`, der hier zur Falle wird
 - [[Eine Markerdatei zeigt an, dass die Shell im Toolbx-Container läuft]] – die zweite Bedingung im Beispiel
 - [[Toolbx teilt mit dem Host nur das Home-Verzeichnis]] – warum Host und Container dieselbe `.bashrc` lesen
+- [[Homebrew-Programme laufen in einer Toolbx über einen Symlink ins Host-Dateisystem]] – der Symlink, an dem die Bedingung mit `ld.so` hängt
 
 ## Quellen
 
 - Handbuchseite `capsh(1)`
-- Eigener Test, 2026-12-15
+- Eigener Test, 2026-12-15 und 2026-12-16 (Bedingung mit `ld.so`)
