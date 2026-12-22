@@ -19,6 +19,10 @@ Arbeiten unter Windows, mit und ohne das Linux-Subsystem (WSL 2). Fast alle Übe
 
 - [[Eine Junction gibt einem lokalen Ordner einen zweiten Namen]] – ein Verweis auf einen Ordner, der aber nicht bis nach WSL reicht
 
+## Darstellung
+
+- [[Eine Schriftart muss dort installiert sein, wo das Terminal läuft]] – warum die Schrift für WSL unter Windows installiert wird
+
 ## PowerShell
 
 - [[In PowerShell bindet das Komma stärker als das Pluszeichen]] – warum eine Liste ein Element zu viel hat

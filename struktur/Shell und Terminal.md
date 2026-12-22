@@ -15,11 +15,18 @@ Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das 
 - [[zoxide ordnet Verzeichnisse nach Häufigkeit und Aktualität]] – schnell zu Verzeichnissen springen, die man schon kennt
 - [[Die Ausschlussliste von zoxide muss in jeder Umgebung gleich sein]] – warum Einträge scheinbar grundlos verschwinden
 
+## Was die Shell ersetzt
+
+- [[In Anführungszeichen ist die Tilde kein Home-Verzeichnis]] – die Falle bei Pfaden mit Leerzeichen
+- [[Ein Suchmuster ohne Treffer bleibt in Bash als Text stehen]] – warum ein Sternchen in der Fehlermeldung auftaucht
+
 ## Das Terminalprogramm
 
 - [[Terminfo-Einträge lassen sich ohne Root-Rechte installieren]] – wenn Programme das neue Terminal nicht kennen
 - [[Ein Host-Programm kann ein Terminal aus der Flatpak-Sandbox nicht benennen]] – eine Meldung, die nach einem Konfigurationsfehler aussieht
 - [[Eine Schriftgröße in Punkt ist um ein Drittel größer als dieselbe Zahl in Pixel]] – warum die gleiche Zahl verschieden groß aussieht
+- [[Eine Schriftart muss dort installiert sein, wo das Terminal läuft]] – warum trotz Installation Kästchen erscheinen
+- [[Nerd Fonts gibt es mit drei Symbolbreiten]] – die passende Variante für das Terminal
 
 ## Ausgaben in Skripten auswerten
 
