@@ -36,6 +36,7 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 - [[Ein User-Timer hält die Remote-Stände im Hintergrund aktuell]] – den Fetch automatisieren
 - [[git fetch kann einen Branch aktualisieren, ohne dorthin zu wechseln]] – den lokalen Branch gleich mitziehen
 - [[git fetch lässt einen vorhandenen Tag auf dem alten Stand]] – warum man veröffentlichte Tags nicht verschiebt
+- [[git push überträgt Tags nicht von selbst]] – warum ein neuer Tag auf dem Server fehlt
 
 ## Zusammenführen und Konflikte
 
@@ -61,6 +62,7 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 - [[gh repo create bringt ein lokales Repository zu GitHub]] – ein vorhandenes Projekt hochladen
 - [[gh repo create legt ein neues Repository an und klont es sofort]] – ein neues Projekt auf GitHub beginnen
 - [[gh repo clone richtet bei Forks ein upstream-Remote ein]] – ein Repository auf den Rechner holen
+- [[In einem Fork sind GitHub Actions zunächst ausgeschaltet]] – warum im Fork kein Workflow läuft
 
 ## Dateien weiterreichen
 

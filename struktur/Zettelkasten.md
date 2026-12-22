@@ -19,3 +19,4 @@ Diese Wissensbasis setzt keine der hier genannten Erweiterungen voraus.
 
 - [[Meta Bind verbindet Eingabefelder mit den Eigenschaften einer Notiz]] – Werte im Text ändern statt im Frontmatter
 - [[Obsidian schreibt seine Einstellungsdateien ohne Zeilenumbruch am Ende]] – was beim Versionieren der Einstellungen in Git auffällt
+- [[BRAT lädt die Plugin-Dateien einzeln aus dem Release]] – Erweiterungen direkt von GitHub installieren
