@@ -15,6 +15,7 @@ Wie man Sway einrichtet, Monitore anordnet, einzelne Fenster gezielt anspricht u
 - [[Eigene Sway-Einstellungen gehören ins Home und nicht unter usr]] – wo die eigenen Dateien liegen und welche gewinnt
 - [[In Sway gehört die Titelleiste zum Rahmen]] – Titelleisten ausblenden, ohne den Rahmen zu verlieren
 - [[Eine Sway-Variable muss vor der Tastenbelegung gesetzt sein]] – warum ein zweites `set` die Tastenbelegung nicht ändert
+- [[Umgebungsvariablen für die Sway-Sitzung gehören in environment.d]] – Variablen, die für alle in Sway gestarteten Programme gelten
 - [[Monitornamen in Sway und kanshi enthalten die Seriennummer]] – was man vor dem Veröffentlichen der Konfiguration schwärzt
 
 ## Monitore
