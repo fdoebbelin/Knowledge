@@ -18,6 +18,7 @@ Nushell arbeitet mit strukturierten Daten statt mit Text. Wer von bash oder Powe
 
 - [[Nushell-Befehle verdecken gleichnamige Programme]] – wann das `^` nötig ist
 - [[Eine Closure ist in Nushell kein Text für externe Programme]] – wie man einem Programm den Inhalt der Pipeline übergibt
+- [[complete liefert in Nushell auch bei Fehlern Ausgabe und Exit-Code]] – mit einem Fehlschlag umgehen, ohne dass das Skript abbricht
 - [[Nushell führt die Skripte aus profile.d nicht aus]] – warum Variablen fehlen können, die in Bash gesetzt sind
 
 ## Projektumgebungen
