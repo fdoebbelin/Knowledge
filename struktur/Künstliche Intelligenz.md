@@ -39,6 +39,7 @@ Wie KI-Systeme arbeiten und wie man sie sicher einsetzt. Der Lesepfad beginnt be
 
 - [[Vibe Coding übernimmt KI-Code, ohne ihn zu prüfen]] – der Begriff und die Grenze zur verantworteten Entwicklung
 - [[Mit Coding-Agenten verschiebt sich Entwicklerarbeit vom Schreiben zum Vorgeben und Prüfen]] – was dabei vom Menschen verlangt ist
+- [[Bei Test Driven Generation kennt der Code-Agent die Tests nicht]] – ein Ablauf, der Tests und Code voneinander unabhängig hält
 - [[Gefühlte Beschleunigung durch KI ist kein Messergebnis]] – warum man den Nutzen messen sollte
 
 Wie man dabei programmieren lernt, steht unter [[Programmieren lernen]].
