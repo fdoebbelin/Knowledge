@@ -29,6 +29,7 @@ Die Variablen müssen gesetzt sein, **bevor** `rustup` installiert wird. Sonst l
 - [[Toolbx teilt mit dem Host nur das Home-Verzeichnis]] – die Ursache: `~/.cargo` liegt im geteilten Home
 - [[Eine Markerdatei zeigt an, dass die Shell im Toolbx-Container läuft]] – die Abfrage, hinter der die Umlenkung steht
 - [[In Nushell ist PATH eine Liste]] – warum im Beispiel `prepend` steht
+- [[Ein Fehler in env.nu lässt alle folgenden Zeilen aus]] – warum dieser Block in `env.nu` weit oben stehen sollte
 - [[Entwickeln auf Fedora Atomic]] – Strukturzettel zu diesem Thema
 
 ## Quellen
