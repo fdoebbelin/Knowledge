@@ -25,6 +25,11 @@ Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das 
 
 - [[Auf einem deutschen System findet grep die englischen Feldnamen nicht]] – übersetzte Ausgaben und `LC_ALL=C`
 - [[Ein Befehl, der früh aufhört zu lesen, lässt mit pipefail die Pipe scheitern]] – warum `grep -q` mit `pipefail` manchmal falsch antwortet
+- [[Ein gescanntes PDF ohne Textebene liest man als Bilder]] – warum die Suche in manchen PDFs nichts findet
+
+## Dateien per Skript ändern
+
+- [[Ein Skript prüft vor dem Ersetzen die Zahl der Treffer]] – stille Fehler beim Suchen und Ersetzen verhindern
 
 ## Kommandozeilenwerkzeuge bauen
 

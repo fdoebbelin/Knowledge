@@ -19,6 +19,11 @@ Arbeiten unter Windows, mit und ohne das Linux-Subsystem (WSL 2). Fast alle Übe
 
 - [[Eine Junction gibt einem lokalen Ordner einen zweiten Namen]] – ein Verweis auf einen Ordner, der aber nicht bis nach WSL reicht
 
+## PowerShell
+
+- [[In PowerShell bindet das Komma stärker als das Pluszeichen]] – warum eine Liste ein Element zu viel hat
+- [[PowerShell behandelt typografische Anführungszeichen wie gerade]] – warum deutsche Texte ein Skript zerbrechen
+
 ## Claude Code
 
 - [[Unter Windows gibt es die Sandbox von Claude Code nur in WSL 2]] – was der Wechsel nach WSL bringt und was er kostet
