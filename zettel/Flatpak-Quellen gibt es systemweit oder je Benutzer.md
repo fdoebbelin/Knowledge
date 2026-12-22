@@ -32,6 +32,7 @@ Auf Fedora kann zusätzlich eine Quelle von Fedora selbst eingerichtet sein. Dan
 
 - [[Auf Fedora Atomic entscheidet die Art der Software über ihren Ort]] – Flatpak als Ort für grafische Programme
 - [[Gebaut wird gegen dieselbe Umgebung, in der später gelaufen wird]] – die Laufzeitumgebungen von Flatpak
+- [[Ein lokales Flatpak-Repo trennt das Bauen vom Installieren]] – eine eigene Quelle aus einem Ordner auf dem Rechner
 
 ## Quellen
 

@@ -47,6 +47,7 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 
 - [[Gebaut wird gegen dieselbe Umgebung, in der später gelaufen wird]] – die zentrale Regel fürs Ausliefern
 - [[Die Rust-Erweiterung der Flatpak-SDK muss zur Freedesktop-Basis passen]] – die passende Version finden
+- [[Ein lokales Flatpak-Repo trennt das Bauen vom Installieren]] – bauen, installieren und aktualisieren wie bei der späteren Verteilung
 
 ## Tauri auf Fedora Atomic
 
