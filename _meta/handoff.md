@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Stand | 2026-12-16 |
+| Stand | 2026-12-22 |
 | Branch | main |
 
 ## Stand
@@ -53,6 +53,7 @@ Website läuft unter <https://fdoebbelin.github.io/Knowledge/>. Kurse aus `01-Co
 - Eigene `~/.bashrc` (nur dieser Rechner): Wechsel zu nu im Container prüft jetzt `[[ $- == *i* ]]`; `toolbox run` ohne Terminal geht wieder. Auf dem Windows-/anderen Rechnern ggf. nachziehen
 - Sendung vom 2026-12-16 (12 Inbox-Notizen) eingeordnet: 12 neue Zettel, keiner verworfen. Neue Abschnitte „Monitore“ (Sway und Wayland), „Werkzeuge und Fallstricke“ (Python-Umgebungen und Notebooks), „Kommandozeilenwerkzeuge bauen“ (Shell und Terminal). kanshi (erstes passendes Profil, kein zweiter Versuch, Rückfall auf Sway-Positionen, logische Pixel), Sway-Kriterien als Regex, Homebrew-Lader in der Toolbx und `tempfile`-Rechte lokal nachgestellt (kanshi 1.9, Sway 1.11 in unsichtbarer Instanz, Python 3.15). **Nicht geprüft:** Ruff (nicht installiert) und clap; übernommen wie geliefert. Chatprotokoll-Verweise entfernt, Tags an vorhandene angeglichen. Inbox-Dateien gelöscht. Am 2026-12-16 enthielt `~/.bashrc` auf fedora keinen Wechsel zu nu mehr (weder mit noch ohne `[[ $- == *i* ]]`)
 - Zwei Zettel ergänzt (2026-12-16, `c26cd39`): „toolbox run führt jeden Befehl über eine Login-bash aus“ um die Bedingung `[[ -x /home/linuxbrew/.linuxbrew/lib/ld.so ]]` (nu nur in Containern mit Homebrew-Symlink), „Homebrew-Programme laufen in einer Toolbx …“ um die zoxide-Fehlermeldung beim Start von `nu` als Erkennungszeichen. Eigene `~/.bashrc` auf fedora hat jetzt wieder einen Wechsel zu nu, mit genau diesen Bedingungen; Symlink in `glas` angelegt, die übrigen Container prüft der Eigentümer bei Bedarf selbst. `toolbox enter` im echten Terminal nicht getestet
+- Vier Chatprotokolle vom 2026-12-19 bis 2026-12-22 ausgewertet und direkt eingeordnet (2026-12-22, ohne Umweg über `inbox/`): 16 neue Zettel, neuer Strukturzettel „SQLite“, neue Abschnitte „Eine Web-App in Betrieb nehmen“, „PowerShell“, „Dateien per Skript ändern“ und „Wie Python Programme ausführt“. Lokal getestet: SQLite 3.53.4, Nushell 0.115.1, Python 3.14.7, PowerShell 7.4.2 (Container), p5.js 1.11.13 und 2.4.0, Poppler, `sway -C`. **Nicht geprüft:** Wirkung von `environment.d` nach dem Anmelden, der TDG-Ablauf (beruht auf einer Buchauswertung), Texterkennung; die NFS-Messung stammt aus dem Protokoll. Noch nicht hier: 10 Zettel aus der Sendung vom 2026-12-16 (SQLite, Laravel u. a.), die unversioniert auf dem Rechner `bluefin` in `inbox/` liegen; beim Einordnen mit „SQLite“ abgleichen
 - `fdoebbelin/Knowledge-Archiv` ist **seit 2026-12-13 privat** (auf GitHub weiterhin archiviert); die offene Entscheidung dazu ist erledigt
 
 ## Nächster Schritt
