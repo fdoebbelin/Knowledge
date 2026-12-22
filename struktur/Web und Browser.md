@@ -17,8 +17,14 @@ Wie das Web funktioniert, was im Browser läuft und wohin sich das Web entwickel
 
 - [[Ein script-Tag mit src ignoriert seinen Inhalt]] – wie JavaScript in die Seite kommt und eine stille Falle dabei
 - [[p5.js ist Processing für den Browser]] – Zeichnen und Animieren mit einer JavaScript-Bibliothek
+- [[In p5.js 2 misst textWidth Leerzeichen am Rand nicht mit]] – warum Textteile nach dem Umstieg auf Version 2 zusammenkleben
 - [[Python-Spiele kommen auf drei Wegen in den Browser]] – WebAssembly, Interpreter in JavaScript oder Webview
 - [[Pygame läuft nicht direkt im Browser, weil es über SDL die Hardware anspricht]] – warum die Sandbox den einfachen Weg versperrt und wie Pygbag ihn öffnet
+
+## Eine Web-App in Betrieb nehmen
+
+- [[Beim Einrichten einer Web-App kommt der öffentliche Ordner zuletzt]] – die Reihenfolge, bei der nichts Halbfertiges sichtbar wird
+- [[Eine 302-Umleitung lässt sich zurücknehmen, eine 301 merkt sich der Browser]] – die alte Adresse auf die neue zeigen lassen
 
 ## Wiedererkannt werden
 
