@@ -26,6 +26,7 @@ Auch `git maintenance` mit der Aufgabe `prefetch` holt im Hintergrund Objekte. E
 
 - [[Ein Upstream-Branch erspart bei Push und Pull die Zielangabe]] – womit `git status` vergleicht
 - [[Ein User-Timer hält die Remote-Stände im Hintergrund aktuell]] – den Fetch automatisch erledigen lassen
+- [[Nushell-Hooks reagieren auf Verzeichniswechsel und Prompt]] – beim Betreten eines Repositorys nachsehen lassen
 - [[Git lehnt einen Push ab, wenn dem lokalen Branch Commits des Remotes fehlen]] – wo sich ein veralteter Stand bemerkbar macht
 
 ## Quellen

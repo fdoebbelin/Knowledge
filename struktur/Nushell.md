@@ -28,4 +28,8 @@ Nushell arbeitet mit strukturierten Daten statt mit Text. Wer von bash oder Powe
 - [[uv run braucht keine aktivierte Umgebung]] – der Weg ohne Aktivierung, in jeder Shell gleich
 - [[Mit pixi run nu öffnet sich Nushell in der Pixi-Umgebung]] – dasselbe für Conda-Pakete
 
+## Auf Ereignisse reagieren
+
+- [[Nushell-Hooks reagieren auf Verzeichniswechsel und Prompt]] – eigenen Code beim Betreten eines Ordners ausführen
+
 Was für jede Shell gilt, steht unter [[Shell und Terminal]]. Wie man Nushell und andere Werkzeuge auf einem unveränderlichen System einrichtet, steht unter [[Entwickeln auf Fedora Atomic]].
