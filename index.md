@@ -27,6 +27,7 @@ Wissensbasis zu Linux, Softwareentwicklung, Virtualisierung und Containern – a
 - [[Netzwerk und Freigaben]] – Dateifreigaben, SSH und erreichbare Dienste
 - [[Python-Umgebungen und Notebooks]] – virtuelle Umgebungen, Jupytext, eigene Module im Notebook und Fallen einzelner Werkzeuge
 - [[Shell und Terminal]] – Verzeichnisse wechseln, ein Terminalprogramm einrichten, Ausgaben in Skripten auswerten und eigene Kommandozeilenwerkzeuge bauen
+- [[SQLite]] – eine Datenbank in einer Datei: wo sie liegen darf und wie man sie sichert
 - [[Nushell]] – strukturierte Daten, externe Programme und Projektumgebungen
 - [[Windows und WSL]] – zwei Dateisysteme auf einem Rechner, Ordnerverweise und Claude Code unter Windows
 - [[Videos mit ffmpeg]] – Bilder, Texte und Ton aus einem Skript zu Videos zusammensetzen
