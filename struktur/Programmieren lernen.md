@@ -27,6 +27,11 @@ Wie man Programmieren lernt und lehrt: was eine Lernumgebung leisten muss, wie m
 - [[Eine Tracing-Aufgabe verlangt eine eigene Vorhersage vor der Lösung]] – Abläufe im Kopf durchspielen üben
 - [[Parsons-Puzzles üben den Programmaufbau ohne die Hürde der Syntax]] – Programme aus vorgegebenen Zeilen zusammensetzen
 
+## Wie Python Programme ausführt
+
+- [[Ein vertippter Name fällt in Python erst zur Laufzeit auf]] – der Unterschied zwischen Syntaxfehler und Laufzeitfehler
+- [[Python speichert Bytecode nur für importierte Module]] – was in `__pycache__` liegt und warum Python beides ist, Compiler und Interpreter
+
 ## Einen Kurs planen
 
 - [[Ein Anfängerkurs legt auch fest, was nicht vorkommt]] – warum zur Liste der Inhalte eine Liste der Auslassungen gehört
