@@ -24,6 +24,7 @@ Einzelne Aufgaben rund um ein laufendes Linux-System: Dienste mit systemd, Datei
 - [[Datei nicht gefunden bei einem vorhandenen Programm meint oft den fehlenden Lader]] – was hinter einer irreführenden Fehlermeldung beim Programmstart steckt
 - [[Eine gültige Konfiguration kann trotzdem falsche Werte enthalten]] – was ein eingebauter Prüfbefehl aussagt und was nicht
 - [[findmnt findet ein Dateisystem über seine UUID, auch wenn die UUID-Spalte leer bleibt]] – eine externe Platte im Skript zuverlässig erkennen
+- [[cp -a mit Punkt am Ende überträgt auch die Rechte des Quellordners]] – wie ein geschützter Zielordner beim Kopieren wieder aufgeht
 
 ## Energie und Notebook
 

@@ -29,6 +29,7 @@ Getestet am 2026-12-16 mit Python 3.15 unter Linux: `mkstemp` ergab `0o600`, `os
 ## Verbindungen
 
 - [[Editoren ersetzen eine Datei beim Speichern oder überschreiben sie]] – dasselbe Ersetzen über eine neue Datei, wie es viele Editoren beim Speichern tun
+- [[cp -a mit Punkt am Ende überträgt auch die Rechte des Quellordners]] – der umgekehrte Fall: Rechte werden ohne Meldung weiter
 
 ## Quellen
 
