@@ -17,6 +17,8 @@ Die Lösung trennt Inhalt und Ort. Die Datei liegt im Image unter `/usr`, wo jed
 L+ /var/lib/beispiel/config.toml - - - - /usr/share/beispiel/config.toml
 ```
 
+Soll sich die Datei je Rechner anpassen lassen, legt man sie im Image unter `/etc/beispiel/` ab und verlinkt dorthin. Eigene Änderungen in `/etc` bleiben bei Updates erhalten.
+
 ## L oder L+
 
 | Typ | an der Stelle liegt schon eine Datei |
@@ -26,7 +28,7 @@ L+ /var/lib/beispiel/config.toml - - - - /usr/share/beispiel/config.toml
 
 `L+` setzt also die Fassung aus dem Image durch. Örtliche Änderungen an dieser Datei gehen dabei **ohne Nachfrage** verloren. Wer sie behalten will, nimmt `L`.
 
-Eine Folge haben beide: Unter `/usr` ist die Datei auf einem image-basierten System schreibgeschützt. Ein Programm, das seine Konfiguration selbst ändern will, kann das über die Verknüpfung nicht.
+Liegt das Ziel unter `/usr`, ist die Datei auf einem image-basierten System schreibgeschützt. Ein Programm, das seine Konfiguration selbst ändern will, kann das über die Verknüpfung nicht.
 
 ## Ausprobieren
 
@@ -36,14 +38,16 @@ Regeln lassen sich gefahrlos in einem Testverzeichnis prüfen, ohne das System z
 systemd-tmpfiles --root=<testverzeichnis> --create beispiel.conf
 ```
 
-So ist auch der Unterschied zwischen `L` und `L+` getestet. In einem gebauten Image ist die Regel nicht erprobt.
+So ist auch der Unterschied zwischen `L` und `L+` getestet. In einem gebauten Image ist die Variante mit `/etc` auf Fedora 45 im Einsatz: Eine schon vorhandene Datei in `/var` wurde im Containertest durch die Verknüpfung ersetzt, eine zweite Datei daneben blieb erhalten.
 
 ## Verbindungen
 
+- [[Der Anmeldebildschirm kennt die Einstellungen der Sitzung nicht]] – ein Programm, das seine Konfiguration in `/var` erwartet
+- [[Ein neuer Benutzer im Image fehlt auf Rechnern mit geänderter passwd]] – dasselbe Problem mit Benutzern
 - [[Neue Verzeichnisse unter var legt man auf Image-Systemen mit tmpfiles.d an]] – dasselbe Werkzeug für Verzeichnisse
 - [[bootc aktualisiert das Betriebssystem als Container-Image]] – wie sich `/var` bei Updates verhält
 
 ## Quellen
 
 - Handbuchseite `tmpfiles.d(5)`
-- Eigener Test, 2026-12-13
+- Eigener Test, 2026-12-13; Beobachtung an einem eigenen Image, 2026-12-22

@@ -30,10 +30,11 @@ Die Dateien enthalten nur Zuweisungen und müssen auf `.conf` enden. Eine Zahl a
 
 Manche Programme starten ein Terminal und richten sich dabei nach `$TERMINAL`. Die Oberfläche Noctalia 5 probiert ohne die Variable eine feste Liste durch und nimmt das erste vorhandene Terminal. Sway selbst richtet sich nicht danach: Seine Tastenbelegung benutzt `$term` aus der eigenen Konfiguration.
 
-Gelesen in `start-sway` aus `sway-config-fedora` 0.4.3 auf Fedora 44. Die Wirkung nach dem Anmelden ist nicht getestet.
+Gelesen in `start-sway` aus `sway-config-fedora` 0.4.3 auf Fedora 44. Auf Fedora 45 bestätigt: Ein in `environment.d` ergänzter `PATH` galt nach neuer Anmeldung in Sway und in den daraus gestarteten Programmen (2026-12-22). Mitgelieferte Dateien eines eigenen Images liegen unter `/usr/lib/environment.d/`.
 
 ## Verbindungen
 
+- [[Der Display-Manager bestimmt mit, welchen PATH die Sitzung bekommt]] – ein Fall, in dem ohne diese Datei Programme fehlen
 - [[Eine Sway-Variable muss vor der Tastenbelegung gesetzt sein]] – `$term` in der Konfiguration ist keine Umgebungsvariable
 - [[Eigene Sway-Einstellungen gehören ins Home und nicht unter usr]] – wo die übrigen eigenen Dateien liegen
 - [[Nushell führt die Skripte aus profile.d nicht aus]] – ein anderer Grund, warum eine Variable fehlt

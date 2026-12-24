@@ -34,6 +34,23 @@ systemd-analyze cat-config systemd/logind.conf    # was insgesamt gilt
 
 Sicher wirksam wird die Änderung nach einem Neustart. Wer stattdessen nur logind neu startet, sollte vorher seine Arbeit speichern, weil das die Sitzung beeinträchtigen kann.
 
+## Wenn der Deckel nichts auslöst
+
+Mit angeschlossenem Monitor ist das normal, denn dann gilt `HandleLidSwitchDocked` mit der Vorgabe `ignore`. Ob logind das Gerät gerade als angedockt ansieht, zeigt:
+
+```bash
+busctl get-property org.freedesktop.login1 /org/freedesktop/login1 \
+  org.freedesktop.login1.Manager Docked HandleLidSwitch HandleLidSwitchDocked
+```
+
+```text
+b true
+s "suspend"
+s "ignore"
+```
+
+`b true` in der ersten Zeile heißt: angedockt. Beobachtet auf Fedora 45 (systemd 262): Mit Monitor blieb das Notebook wach, ohne Monitor schlief es beim Zuklappen ein.
+
 ## Verbindungen
 
 - [[Für den Ruhezustand reicht zram nicht]] – Voraussetzung, bevor man `hibernate` einträgt
@@ -44,3 +61,4 @@ Sicher wirksam wird die Änderung nach einem Neustart. Wer stattdessen nur login
 
 - systemd-Handbuch: [logind.conf](https://www.freedesktop.org/software/systemd/man/latest/logind.conf.html)
 - systemd-Handbuch: [systemd-analyze](https://www.freedesktop.org/software/systemd/man/latest/systemd-analyze.html)
+- Eigene Beobachtung, 2026-12-23

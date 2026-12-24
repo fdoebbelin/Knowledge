@@ -33,18 +33,22 @@ sudo systemctl enable greetd.service
 sudo systemctl reboot
 ```
 
+Kürzer geht es mit `sudo systemctl enable --force greetd.service`: `--force` ersetzt die vorhandene Verknüpfung.
+
 Der Zusatz `--now` gehört hier **nicht** an `disable`. Er würde den laufenden Anmeldedienst sofort beenden und damit die grafische Sitzung, in der man gerade arbeitet.
 
 Für den Fall, dass der neue Anmeldebildschirm schwarz bleibt, sollte man den Rückweg kennen: Strg+Alt+F3 öffnet eine Textkonsole. Dort macht man den Tausch in umgekehrter Richtung rückgängig.
 
-Getestet ist die Fehlermeldung mit zwei Beispieldiensten in einem Testverzeichnis, nicht der Wechsel auf einem echten System.
+Fehlermeldung und `--force` sind mit zwei Beispieldiensten in einem Testverzeichnis getestet. Der Wechsel von SDDM zu greetd hat auf Fedora Sway Atomic 45 geklappt (2026-12-22). Der Rückweg ist nicht erprobt.
 
 ## Verbindungen
 
+- [[Der Display-Manager bestimmt mit, welchen PATH die Sitzung bekommt]] – was nach dem Wechsel in der Sitzung fehlen kann
+- [[Der Anmeldebildschirm kennt die Einstellungen der Sitzung nicht]] – was man im neuen Anmeldebildschirm einstellen muss
 - [[Eine systemd-Vorlage dient vielen Instanzen]] – auch dort steuert der Name, was systemd startet
 - [[Mit Linger laufen Benutzerdienste auch ohne Anmeldung]] – Dienste, die nicht auf die Anmeldung warten
 
 ## Quellen
 
 - Handbuchseite `systemd.unit(5)`, Abschnitt zu `Alias=`
-- Eigener Test, 2026-12-13
+- Eigener Test, 2026-12-13 und 2026-12-24

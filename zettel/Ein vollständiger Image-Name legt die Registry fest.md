@@ -25,10 +25,18 @@ Mit Kurznamen besteht immer die Gefahr, ein **untergeschobenes Image** zu bekomm
 
 Auch ein vollständiger Name mit Tag kann später auf einen anderen Inhalt zeigen. Wer genau einen Stand will, gibt den **Digest** an (`name@sha256:…`).
 
+Ob zwei Tags gerade denselben Stand meinen, etwa `stable` und eine feste Versionsnummer, zeigt der Vergleich ihrer Digests. Das Image wird dafür nicht heruntergeladen:
+
+```bash
+skopeo inspect --format '{{.Digest}}' docker://<image>:stable
+skopeo inspect --format '{{.Digest}}' docker://<image>:<version>
+```
+
 Vollständige Namen sind besonders in Dateien wichtig, die ohne Aufsicht laufen, etwa in Compose- und Quadlet-Dateien.
 
 ## Verbindungen
 
+- [[Layer-Digests im Manifest und diffIDs lassen sich nicht vergleichen]] – weitere Prüfsummen an einem Image
 - [[Die OCI-Standards machen Images zwischen Werkzeugen austauschbar]] – wie Images über Registries verteilt werden
 - [[podman auto-update erneuert dafür gekennzeichnete Container]] – verlangt den vollständigen Namen
 - [[Quadlet macht aus einer Textdatei einen systemd-Dienst für einen Container]] – eine Datei, in die der Name gehört
