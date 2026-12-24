@@ -19,6 +19,7 @@ Tauri verbindet eine Oberfläche aus HTML, CSS und JavaScript mit einem Programm
 
 - [[cargo tauri dev lädt auch ein Frontend ohne Bundler von selbst neu]] – Änderungen sofort sehen, auch ohne Vite
 - [[Unter Linux lädt cargo tauri dev nur neu, wenn der Editor die Datei ersetzt]] – warum das Fenster unter Linux manchmal stehen bleibt
+- [[Tauri und Vite müssen denselben festen Port verwenden]] – die Verbindung zwischen Fenster und Entwicklungsserver
 - [[serde lässt unbekannte Felder beim Einlesen stillschweigend weg]] – warum Daten zwischen Oberfläche und Rust verloren gehen können
 
 ## Ausliefern

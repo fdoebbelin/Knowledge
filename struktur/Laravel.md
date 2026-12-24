@@ -30,4 +30,5 @@ Laravel ist ein PHP-Framework für Webanwendungen. Vieles erledigt es von selbst
 
 - [[Beim Einrichten einer Web-App kommt der öffentliche Ordner zuletzt]] – die Reihenfolge, bei der nichts Halbfertiges sichtbar wird
 - [[Bei Strato sind die PHP-Programme in usr-bin CGI-Binaries]] – welches PHP auf der Kommandozeile funktioniert
+- [[Composer richtet sich nach der PHP-Version, mit der es läuft]] – damit die installierten Pakete auch im Web laufen
 - [[Befehle auf fremden Servern laufen über SSH mit geschlossenem stdin und Zeitgrenze]] – damit ein wartendes Programm die Sitzung nicht blockiert

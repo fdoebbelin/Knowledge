@@ -23,6 +23,8 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 ## Stolpersteine
 
 - [[Aus einem ausgeschlossenen Ordner kann .gitignore nichts wieder freigeben]] – warum eine Ausnahme ohne Meldung wirkungslos bleibt
+- [[Zeilenenden legt man mit .gitattributes für alle fest]] – warum Dateien zwischen Windows und Linux vollständig geändert erscheinen
+- [[Ein Obsidian-Vault in Git teilt Einstellungen, aber nicht den Fensterzustand]] – ein Vault auf mehreren Rechnern ohne ständige Konflikte
 - [[Git maskiert Umlaute in Dateinamen]] – die Falle für Skripte, die Dateilisten verarbeiten
 - [[Obsidian schreibt seine Einstellungsdateien ohne Zeilenumbruch am Ende]] – warum eine Datei immer wieder als geändert erscheint
 - [[Vor einer Migration den Code auf dem Server mit dem Git-Stand vergleichen]] – was live läuft, steht nicht unbedingt im Repository

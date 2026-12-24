@@ -21,6 +21,7 @@ Einzelne Aufgaben rund um ein laufendes Linux-System: Dienste mit systemd, Datei
 
 ## Dateien und Programme
 
+- [[Eine Prozessgruppe beendet man mit einem einzigen kill]] – ein Programm samt allem beenden, was es gestartet hat
 - [[xdg-mime legt das Standardprogramm je Dateityp fest]] – bestimmen, womit sich eine Datei öffnet
 - [[Editoren ersetzen eine Datei beim Speichern oder überschreiben sie]] – warum manche Programme eine Änderung nicht bemerken
 - [[Datei nicht gefunden bei einem vorhandenen Programm meint oft den fehlenden Lader]] – was hinter einer irreführenden Fehlermeldung beim Programmstart steckt

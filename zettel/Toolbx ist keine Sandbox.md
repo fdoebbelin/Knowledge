@@ -20,6 +20,7 @@ Toolbx trennt also Paketbestände, nicht Rechte. Genau dafür ist es gedacht: Bu
 
 ## Verbindungen
 
+- [[Ein Toolbx-Container benutzt das Netz des Hosts]] – die Folgen für Ports und Adressen
 - [[Toolbx teilt mit dem Host nur das Home-Verzeichnis]] – was ohne Zutun geteilt wird
 - [[Namespaces trennen die Sicht, cgroups begrenzen den Verbrauch]] – die Kernelfunktionen, mit denen Container überhaupt trennen können
 - [[Gebaut wird gegen dieselbe Umgebung, in der später gelaufen wird]] – warum die ausgelieferte App im Flatpak entsteht und nicht im Toolbx

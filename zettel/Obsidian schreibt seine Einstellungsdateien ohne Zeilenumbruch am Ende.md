@@ -32,6 +32,8 @@ Beobachtet in einem Vault unter Git. Am 2026-12-16 endeten in einem solchen Vaul
 
 ## Verbindungen
 
+- [[Ein Obsidian-Vault in Git teilt Einstellungen, aber nicht den Fensterzustand]] – was unter `.obsidian/` ins Repository gehört und was nicht
+- [[Zeilenenden legt man mit .gitattributes für alle fest]] – unsichtbare Unterschiede zwischen Windows und Linux
 - [[Editoren ersetzen eine Datei beim Speichern oder überschreiben sie]] – auch dort entscheidet das speichernde Programm, was genau auf der Platte landet
 - [[Meta Bind verbindet Eingabefelder mit den Eigenschaften einer Notiz]] – eine Erweiterung, deren Einstellungen ebenfalls unter `.obsidian/` liegen
 

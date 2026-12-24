@@ -13,6 +13,10 @@ Wie diese Wissensbasis aufgebaut ist und warum.
 
 - [[Ein Zettel enthält genau einen Gedanken]] – das Prinzip, auf dem alles andere aufbaut
 
+## Auf mehreren Rechnern
+
+- [[Ein Obsidian-Vault in Git teilt Einstellungen, aber nicht den Fensterzustand]] – was man abgleicht und was nicht
+
 ## Obsidian erweitern
 
 Diese Wissensbasis setzt keine der hier genannten Erweiterungen voraus.

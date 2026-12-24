@@ -27,6 +27,7 @@ Die Entwickler von `rpm-ostree` nennen **bootc** als den Schwerpunkt der Weitere
 
 ## Verbindungen
 
+- [[Ein image-basiertes System lässt sich als Fertighaus erklären]] – dasselbe für Menschen ohne IT-Hintergrund
 - [[Ein angepinntes Deployment bleibt bei Updates erhalten]] – einen Stand länger als bis zum nächsten Update behalten
 - [[Fedora 45 legt seine Paketquellen unter usr-share ab]] – auch die Paketquellen gehören jetzt zum Abbild
 - [[Auf Fedora Atomic entscheidet die Art der Software über ihren Ort]] – wohin Software stattdessen gehört

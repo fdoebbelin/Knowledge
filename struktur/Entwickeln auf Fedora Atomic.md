@@ -12,6 +12,7 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 ## Das System
 
 - [[Image-basierte Fedora-Varianten tauschen das System als Ganzes]] – das Grundprinzip
+- [[Ein image-basiertes System lässt sich als Fertighaus erklären]] – das Grundprinzip ohne Fachbegriffe
 - [[Auf Fedora Atomic entscheidet die Art der Software über ihren Ort]] – Flatpak, Home, Toolbx oder Basisabbild
 - [[Flatpak-Quellen gibt es systemweit oder je Benutzer]] – Programme mit Oberfläche beziehen
 - [[Flatpaks brauchen auf Fedora Sway Atomic einen eigenen Update-Timer]] – Programme aktuell halten, denn das Systemupdate tut es nicht
@@ -30,6 +31,7 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 
 - [[Toolbx teilt mit dem Host nur das Home-Verzeichnis]] – die Grundregel, aus der fast alles andere folgt
 - [[Toolbx ist keine Sandbox]] – was Toolbx trennt und was nicht
+- [[Ein Toolbx-Container benutzt das Netz des Hosts]] – Entwicklungsserver ohne Portweiterleitung erreichen
 - [[Eine Markerdatei zeigt an, dass die Shell im Toolbx-Container läuft]] – eine gemeinsame Konfiguration für Host und Container
 - [[Toolbx übernimmt die Login-Shell vom Host]] – warum `chsh` im Container nicht hält
 - [[toolbox run führt jeden Befehl über eine Login-bash aus]] – warum Skripte und Agenten an einer interaktiven `.bashrc` scheitern
