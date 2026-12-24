@@ -29,6 +29,7 @@ docker run -v meine-daten:/var/lib/app mein-image
 
 ## Verbindungen
 
+- [[Die Größen in podman images zählen gemeinsame Schichten mehrfach]] – was geteilte Schichten für den Platzbedarf heißen
 - [[docker run legt einen neuen Container an, start und exec nutzen einen vorhandenen]] – warum ein neues `run` mit leerer Schreibschicht beginnt
 - [[Die OCI-Standards machen Images zwischen Werkzeugen austauschbar]] – wie der Aufbau von Images festgelegt ist
 - [[Git speichert gleichen Inhalt nur einmal]] – ein verwandter Gedanke: Gleiches wird geteilt statt kopiert

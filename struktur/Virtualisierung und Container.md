@@ -42,6 +42,12 @@ Die Beispiele sind mit Blick auf Fedora Atomic geschrieben, die Zettel gelten ab
 - [[podman build holt ein neueres Basis-Image nur mit --pull]] – warum ein Neubau still auf altem Stand bleibt
 - [[Compose-Dateien laufen auch mit Podman]] – nur für vorhandene Compose-Dateien; für Dauerbetrieb ist Quadlet der Standard (nächster Abschnitt)
 
+### Images untersuchen und aufräumen
+
+- [[podman history zeigt, mit welchen Anweisungen ein Image gebaut wurde]] – herausfinden, wie ein vorhandenes Image entstanden ist
+- [[Layer-Digests im Manifest und diffIDs lassen sich nicht vergleichen]] – die richtigen Prüfsummen vergleichen
+- [[Die Größen in podman images zählen gemeinsame Schichten mehrfach]] – warum Löschen oft weniger Platz bringt als erwartet
+
 ## Container als Dienste
 
 - [[Quadlet macht aus einer Textdatei einen systemd-Dienst für einen Container]] – dauerhaft laufende Container
@@ -59,4 +65,5 @@ Die Beispiele sind mit Blick auf Fedora Atomic geschrieben, die Zettel gelten ab
 ## Das System als Image
 
 - [[bootc aktualisiert das Betriebssystem als Container-Image]] – Container-Technik für das Betriebssystem selbst
+- [[Ein neuer Benutzer im Image fehlt auf Rechnern mit geänderter passwd]] – eine Falle beim Bau eigener Systemabbilder
 - [[Entwickeln auf Fedora Atomic]] – wie man auf einem image-basierten System arbeitet

@@ -35,6 +35,8 @@ Weil Betriebssystem und Anwendungen dasselbe Format nutzen, lassen sich zum Baue
 
 ## Verbindungen
 
+- [[Ein angepinntes Deployment bleibt bei Updates erhalten]] – den Rückweg vor einem `bootc switch` sichern
+- [[Ein neuer Benutzer im Image fehlt auf Rechnern mit geänderter passwd]] – eine Folge des Zusammenführens von `/etc`
 - [[Die OCI-Standards machen Images zwischen Werkzeugen austauschbar]] – das gemeinsame Format
 - [[Gelayerte Pakete liest man aus rpm-ostree aus, statt sie aufzuzählen]] – Umgang mit einem image-basierten Fedora
 - [[Toolbx teilt mit dem Host nur das Home-Verzeichnis]] – wo man arbeitet, wenn das Basissystem unangetastet bleiben soll

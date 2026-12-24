@@ -16,6 +16,8 @@ Einzelne Aufgaben rund um ein laufendes Linux-System: Dienste mit systemd, Datei
 - [[Mit Linger laufen Benutzerdienste auch ohne Anmeldung]] – Dienste ohne Sitzung
 - [[Neue Verzeichnisse unter var legt man auf Image-Systemen mit tmpfiles.d an]] – Verzeichnisse beim Start anlegen lassen
 - [[Nur ein Display-Manager kann aktiviert sein]] – den Anmeldebildschirm wechseln
+- [[Der Anmeldebildschirm kennt die Einstellungen der Sitzung nicht]] – Tastatur und Monitore vor der Anmeldung
+- [[Der Display-Manager bestimmt mit, welchen PATH die Sitzung bekommt]] – warum nach dem Wechsel Programme fehlen können
 
 ## Dateien und Programme
 

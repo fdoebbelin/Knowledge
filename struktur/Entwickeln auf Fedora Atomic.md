@@ -20,7 +20,10 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 - [[Eigene Sway-Einstellungen gehören ins Home und nicht unter usr]] – Anpassungen, die Updates überstehen
 - [[Auf Fedora Atomic ist das Verzeichnis home ein Symlink]] – warum Pfade auf Host und im Container verschieden aussehen
 - [[Auf Fedora Atomic hat jedes Deployment ein eigenes Verzeichnis etc]] – zwei Systemstände, zwei Konfigurationen
+- [[Ein angepinntes Deployment bleibt bei Updates erhalten]] – den alten Stand vor einem großen Wechsel sichern
+- [[Fedora 45 legt seine Paketquellen unter usr-share ab]] – warum `/etc/yum.repos.d` leer sein kann
 - [[Eine tmpfiles-Regel verlinkt Konfiguration aus dem Image nach var]] – Vorgaben im eigenen Image mitliefern
+- [[Ein neuer Benutzer im Image fehlt auf Rechnern mit geänderter passwd]] – Dienstbenutzer im eigenen Image mitliefern
 - [[Gelayerte Pakete liest man aus rpm-ostree aus, statt sie aufzuzählen]] – wie man das Basisimage wieder sauber bekommt
 
 ## Toolbx: Entwickeln im Container

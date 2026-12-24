@@ -23,6 +23,10 @@ Nushell arbeitet mit strukturierten Daten statt mit Text. Wer von bash oder Powe
 - [[Nushell führt die Skripte aus profile.d nicht aus]] – warum Variablen fehlen können, die in Bash gesetzt sind
 - [[Ein Fehler in env.nu lässt alle folgenden Zeilen aus]] – warum nach einem Fehler beim Start auf einmal Programme fehlen
 
+## Befehle wiederfinden
+
+- [[Nushell merkt sich Verzeichnis und Zeit nur in der SQLite-History]] – später nachsehen, wo und wann ein Befehl lief
+
 ## Projektumgebungen
 
 - [[Nushell aktiviert eine virtuelle Umgebung mit overlay use]] – das passende Aktivierungsskript und wie man es wieder abnimmt
