@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Stand | 2026-12-22 |
+| Stand | 2026-12-24 |
 | Branch | main |
 
 ## Stand
@@ -56,6 +56,7 @@ Website läuft unter <https://fdoebbelin.github.io/Knowledge/>. Kurse aus `01-Co
 - Vier Chatprotokolle vom 2026-12-19 bis 2026-12-22 ausgewertet und direkt eingeordnet (2026-12-22, ohne Umweg über `inbox/`): 16 neue Zettel, neuer Strukturzettel „SQLite“, neue Abschnitte „Eine Web-App in Betrieb nehmen“, „PowerShell“, „Dateien per Skript ändern“ und „Wie Python Programme ausführt“. Lokal getestet: SQLite 3.53.4, Nushell 0.115.1, Python 3.14.7, PowerShell 7.4.2 (Container), p5.js 1.11.13 und 2.4.0, Poppler, `sway -C`. **Nicht geprüft:** Wirkung von `environment.d` nach dem Anmelden, der TDG-Ablauf (beruht auf einer Buchauswertung), Texterkennung; die NFS-Messung stammt aus dem Protokoll. Noch nicht hier: 10 Zettel aus der Sendung vom 2026-12-16 (SQLite, Laravel u. a.), die unversioniert auf dem Rechner `bluefin` in `inbox/` liegen; beim Einordnen mit „SQLite“ abgleichen
 - Chatprotokoll vom 2026-12-22 zu Toolbx, Tauri und Flatpak ausgewertet: 2 neue Zettel (Fehler in `env.nu`, lokales Flatpak-Repo), das Übrige war schon vorhanden. Lokal getestet mit Nushell 0.115.1 und flatpak-builder 1.4.12. Die Angabe im Protokoll, `--install --user` sei aus der Builder-Sandbox unzuverlässig, hat sich nicht bestätigt
 - Zwei Chatprotokolle (Nerd Font für Starship; Nushell Upstream-Prompt und Obsidian-Highlighting) ausgewertet: 8 neue Zettel, „gh repo clone …“ um `gh repo set-default` ergänzt, neue Abschnitte „Was die Shell ersetzt“, „Darstellung“ und „Auf Ereignisse reagieren“. Lokal getestet: Tilde, `nullglob`, `--follow-tags`, Nushell-Hooks (0.115.1). An Dokumentation geprüft: Nerd Fonts, Actions in Forks, BRAT. **Nicht geprüft:** Schriftinstallation unter Windows/WSL. Weggelassen: „Tags über die API lösen keinen Workflow aus“ (laut GitHub-Dokumentation gilt das nur für das `GITHUB_TOKEN`)
+- Sendung vom 2026-12-16 (10 Inbox-Notizen, auf `bluefin`) eingeordnet (2026-12-24): 11 neue Zettel (die Strato-Notiz geteilt in den Strato-Fall und „Befehle auf fremden Servern … mit geschlossenem stdin und Zeitgrenze“), neuer Strukturzettel „Laravel“, neuer Abschnitt „Umstieg von MySQL“ in „SQLite“, Einträge in „Web und Browser“, „Netzwerk und Freigaben“ und „Git und Dateiablage“. Lokal nachgestellt: SQLite-Dezimal und Platzhaltergrenze (SQLite 3.55), `UpdateHostKeys` in `ssh_config(5)` (OpenSSH 10.6). An Dokumentation geprüft: Mixed Content (MDN; berichtigt: Bilder werden hochgestuft, nicht nur gewarnt), Laravel-Middlewares seit 5.4 und `except:`-Closures, `decimal`-Regel und -Cast, PHPStan `--memory-limit`. **Nicht geprüft:** Strato-Pfade, `old()`/`hasOldInput`, die Ursache der PHPStan-Meldung (nicht dokumentiert, als Beobachtung gekennzeichnet). Weggelassen: Feldnamen bei `trimStrings(except:)` (nicht belegt). Chatprotokoll-Verweise entfernt, Inbox-Dateien gelöscht
 - `fdoebbelin/Knowledge-Archiv` ist **seit 2026-12-13 privat** (auf GitHub weiterhin archiviert); die offene Entscheidung dazu ist erledigt
 
 ## Nächster Schritt
