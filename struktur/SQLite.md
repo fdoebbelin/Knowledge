@@ -17,3 +17,8 @@ SQLite speichert eine ganze Datenbank in einer Datei und braucht keinen Server. 
 ## Sichern
 
 - [[VACUUM INTO sichert eine SQLite-Datenbank im laufenden Betrieb]] – eine stimmige Kopie, ohne die Anwendung anzuhalten
+
+## Umstieg von MySQL
+
+- [[SQLite liefert Dezimalspalten als Gleitkommazahl zurück]] – warum aus 28.90 still 28.9 wird
+- [[SQLite vor Version 3.32 erlaubt höchstens 999 Platzhalter je Abfrage]] – warum ein Import erst auf dem Server mit alter Bibliothek scheitert
