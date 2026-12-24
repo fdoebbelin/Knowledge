@@ -25,6 +25,7 @@ Dort hängt es vom Befehl ab, ob er die Tilde selbst auflöst (geprüft mit 0.11
 |---|---|
 | `cd "~/x"` | wechselt ins Home |
 | `"~/x" \| path exists` | sieht im Home nach |
+| `"~/x" \| path expand` | liefert den vollen Pfad im Home |
 | `ls "~/x"` | nicht gefunden |
 | `mkdir "~/x"` | legt im aktuellen Ordner einen Ordner namens `~` an |
 
@@ -32,6 +33,7 @@ Sicher ist ein zusammengesetzter Pfad:
 
 ```nu
 mkdir ($env.HOME | path join "Meine Notizen")
+mkdir ("~/Meine Notizen" | path expand)          # gleichwertig
 ```
 
 > [!warning] Ein Ordner namens ~
@@ -45,4 +47,4 @@ mkdir ($env.HOME | path join "Meine Notizen")
 ## Quellen
 
 - Bash-Handbuch: [Tilde Expansion](https://www.gnu.org/software/bash/manual/html_node/Tilde-Expansion.html)
-- Eigener Test, 2026-12-22
+- Eigener Test, 2026-12-22 und 2026-12-24
