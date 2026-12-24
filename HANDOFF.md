@@ -2,45 +2,40 @@
 
 | | |
 |---|---|
-| Stand | 2026-12-16 11:34 |
-| Von Rechner | fedora |
-| Branch | main @ 76426d8 (gepusht, `origin/main` gleich) |
+| Stand | 2026-12-24 12:57 |
+| Von Rechner | bluefin |
+| Branch | main @ 854efa3 (gepusht, `origin/main` gleich) |
 | Uncommittet | nein – nur diese Datei `HANDOFF.md` ist geändert |
-| Chat-Protokoll | keins zu dieser Sitzung (`2026-12-16 Zweiter Monitor Yoga kanshi.md` in `eingang/` ist nur die Quelle der kanshi-Zettel) |
+| Chat-Protokoll | keins (auf bluefin gibt es `~/Nextcloud/Documents/Claude Code/chat-protokolle/` nicht) |
 
 ## Ziel
-Zettelkasten `fdoebbelin/Knowledge` (öffentlich, Obsidian/Quartz) pflegen und das private Archiv `Knowledge-Archiv` schrittweise übernehmen. Regeln stehen in `AGENTS.md`, der ausführliche Projektstand in `_meta/handoff.md`.
+Den Zettelkasten `fdoebbelin/Knowledge` (öffentlich, Obsidian/Quartz) pflegen und das private Archiv `Knowledge-Archiv` schrittweise übernehmen. Die Regeln stehen in `AGENTS.md`, der ausführliche Projektstand in `_meta/handoff.md`.
 
 ## Erledigt in dieser Session
-- Inbox-Sendung vom 2026-12-16: 12 neue Zettel (Sway/kanshi, Toolbx/Homebrew, Lader, tempfile, Ruff, clap, Obsidian), neue Abschnitte „Monitore“, „Werkzeuge und Fallstricke“, „Kommandozeilenwerkzeuge bauen“
-- Windows-Rettung (Pause aufgehoben): neuer Strukturzettel „Windows nach gescheiterter Linux-Installation zurückholen“, 12 neue Zettel, 6 ergänzt; Anhänge in `_resources/` (4 PDFs, `uefi-pruefung.sh`, `gpt-rekonstruktion.sh`, `winpe-vm.nu`)
-- Passwort-Reset: 3 Zettel, nur Fedora-Weg, Reset-Zettel `status: entwurf`; Abschnitt „Zugang verloren“ in „Booten, UEFI und Rettung“
-- `migration.csv`: UEFI-Boot/01, Protokoll 21.10., 13-winpe, Passwort-Reset auf `teilweise`
-- `AGENTS.md`: Inbox-Dateien nach erfolgreicher Übernahme immer löschen
-- `_meta/handoff.md`: Merker, wann `Knowledge-Archiv` gelöscht werden darf (4 Bedingungen)
-- Inbox geleert, alles gepusht (`2a2448b..76426d8`), `pruefen.nu`: 0 Fehler, 1 alter Hinweis (p5.js)
+- 15 Commits von `origin/main` per Fast-Forward geholt (Stand von fedora bis `79b6a04`)
+- Inbox-Sendung vom 2026-12-16 eingeordnet (10 Notizen, die unversioniert auf bluefin lagen): 11 neue Zettel und der neue Strukturzettel `struktur/Laravel.md`, in `index.md` eingetragen
+- Neuer Abschnitt „Umstieg von MySQL“ in `struktur/SQLite.md`; Einträge in „Web und Browser“, „Netzwerk und Freigaben“ (Abschnitt „Andere Rechner erreichen“) und „Git und Dateiablage“ (Abschnitt „Stolpersteine“)
+- Die Strato-Notiz ist aufgeteilt; neu ist „Befehle auf fremden Servern laufen über SSH mit geschlossenem stdin und Zeitgrenze“
+- Selbst nachgestellt: SQLite-Dezimalwerte und die Grenze von 999 Platzhaltern (SQLite 3.55, Python), `UpdateHostKeys` in `ssh_config(5)` (OpenSSH 10.6). An der Dokumentation geprüft: MDN Mixed Content, Laravel (Middlewares seit 5.4, `except:`-Closures, `decimal`-Regel und -Cast), PHPStan `--memory-limit`
+- Inbox-Dateien gelöscht, `_meta/handoff.md` nachgeführt, alles gepusht (`79b6a04..854efa3`); `pruefen.nu`: 0 Fehler, 1 alter Hinweis (p5.js)
 
 ## Nächster Schritt
-`02-Tech/Linux` Durchgang 3 (Sway/Hyprland/Wayland, 10 Notizen): Vor dem Zerlegungsvorschlag mit dem Eigentümer Layering und Hyprland-Bezug klären (Vorgabe: auf Sway Atomic nichts layern). Strukturzettel „Sway und Wayland“ existiert schon.
+`02-Tech/Linux` Durchgang 3 (Sway/Hyprland/Wayland, 10 Notizen): Vor dem Zerlegungsvorschlag mit dem Eigentümer klären, ob etwas gelayert werden muss und wie weit Hyprland vorkommt. Vorgabe: Auf Sway Atomic wird nichts gelayert. Den Strukturzettel „Sway und Wayland“ gibt es schon. Vorher `nu scripts/migration.nu status <altpfad>` aufrufen.
 
 Weitere offene Punkte:
-- Praxistest Passwort-Reset (`passwd -R` aufs startende Deployment, SELinux-Label) an einem Schulungs-PC
-- Umbau Legacy → UEFI ist noch auf keinem PC durchgeführt; Zettel bleibt Entwurf
+- Praxistest Passwort-Reset (`passwd -R` auf das startende Deployment, SELinux-Label) an einem Schulungs-PC
 - Danach Durchgang 4 (Netzwerk und Dienste) und 5 (Anwendungen, Wine, CUDA, Steam)
 
 ## Entscheidungen
-- Arbeitsblätter: nur die 4 allgemeinen PDFs veröffentlicht – PC-Varianten enthalten Teile von Disk-IDs (verworfen: alle 6)
-- `winpe-vm.nu`: Laufwerk und Disk-ID als Pflichtangaben statt fester Vorgabe – keine Kennung im öffentlichen Repo, kein versehentliches `/dev/sda`
-- Passwort-Reset nur für Fedora (verworfen: CachyOS/`arch-chroot` aus der Altnotiz)
-- Inbox nach Übernahme ohne Rückfrage löschen (Regel in `AGENTS.md`)
+- Strato-Notiz geteilt: Der allgemeine SSH-Rat steht in einem eigenen Zettel, denn er gilt für jeden fremden Server (verworfen: eine Sammelnotiz)
+- Neuer Strukturzettel „Laravel“ statt einer Verteilung auf bestehende, denn es gab keinen PHP-Bereich. Neue Tags `php`, `php/laravel`, `web/hosting`; `testen` weggelassen
+- Chatprotokoll-Verweise entfernt, denn sie nennen den Projektnamen
+- Mixed Content berichtigt: Laut MDN werden Bilder auf https hochgestuft, nicht nur mit einer Warnung gezeigt
+- Weggelassen: Feldnamen bei `trimStrings(except:)` (in der Dokumentation nicht belegt)
 
 ## Sackgassen und Erkenntnisse
-- Liegen unversionierte Dateien mit Links ins Leere in `inbox/`, scheitert der Pre-Commit-Hook: Index-Kopie (`git checkout-index -a --prefix=…`) prüfen, dann `--no-verify`. Mit leerer Inbox entfällt das
-- Dateilisten aus `git status`/`ls-files` maskieren Umlaute – zum Kopieren `rsync --exclude '/inbox/*'` nehmen
-- Arch-Wiki weist automatische Abrufe ab (Anubis); `bcfg`-Zettel daher als ungeprüft markiert
-- Altnotiz falsch: `chattr -i` gilt laut Kernel-Doku nur für Nicht-Standardvariablen, nicht für `Boot####`
-- GPT-Rekonstruktion lässt sich ohne Root an einer Abbilddatei testen (`sfdisk`, `mkfs.vfat -h`, `mkntfs -F -p`, Shims für `sudo` und `blockdev`)
-- kanshi 1.9: erstes passendes Profil gewinnt, nach Fehler kein zweites – nur per Test belegt, nicht in der Handbuchseite
+- Nicht geprüft, wie geliefert übernommen: Strato-Pfade (`/opt/RZphp85/bin/php-cli`), `old()`/`hasOldInput`. Die Ursache der PHPStan-Meldung „Result is incomplete“ ist nicht dokumentiert; der Zettel kennzeichnet sie als Beobachtung
+- `nu -c` lädt `env.nu` nicht, `$env.KNOWLEDGE_ARCHIV` fehlt dort also. Bei Bedarf die Variable mitgeben oder eine interaktive Shell nutzen
 
 ## Relevante Dateien
 - `AGENTS.md` – Regeln (einzige Quelle)
@@ -49,6 +44,6 @@ Weitere offene Punkte:
 - `_meta/migration.csv`, `scripts/migration.nu` – Migrationsprotokoll
 
 ## Nicht in Git
-- `Knowledge-Archiv` liegt auf fedora unter `~/Projekte/Knowledge-Archiv` (Stand `bdd3689`, `origin/main` gleich); `KNOWLEDGE_ARCHIV` steht nur in `~/.config/nushell/env.nu`, aus bash mitgeben
-- `~/.bashrc` auf fedora enthält keinen Wechsel zu nu mehr (weder mit noch ohne `[[ $- == *i* ]]`); Ursache ungeklärt
-- Testabbilder nur im flüchtigen Scratchpad, nichts davon wird gebraucht
+- `Knowledge-Archiv` liegt auf bluefin unter `~/Projekte/Knowledge-Archiv`; ob der Klon aktuell ist, ist ungeklärt (vor dem Migrieren `git fetch`). Auf fedora ebenfalls unter `~/Projekte/Knowledge-Archiv`
+- Auf bluefin: Nushell 0.115.1, kein Ordner `chat-protokolle` in Nextcloud
+- Testdaten nur im flüchtigen Scratchpad, nichts davon wird gebraucht
