@@ -25,6 +25,8 @@ Wie das Web funktioniert, was im Browser läuft und wohin sich das Web entwickel
 
 - [[Beim Einrichten einer Web-App kommt der öffentliche Ordner zuletzt]] – die Reihenfolge, bei der nichts Halbfertiges sichtbar wird
 - [[Eine 302-Umleitung lässt sich zurücknehmen, eine 301 merkt sich der Browser]] – die alte Adresse auf die neue zeigen lassen
+- [[Ein per http geladenes Skript legt eine https-Seite lahm]] – vor dem Umstieg auf https nach „Mixed Content“ suchen
+- [[Bei Strato sind die PHP-Programme in usr-bin CGI-Binaries]] – welches PHP auf der Kommandozeile eines gemieteten Webspace funktioniert
 
 ## Wiedererkannt werden
 
