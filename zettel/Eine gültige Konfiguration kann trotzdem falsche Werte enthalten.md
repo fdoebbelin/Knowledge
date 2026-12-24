@@ -33,6 +33,7 @@ Das Beispiel mit Sway ist auf Fedora 44 getestet (2026-12-22), das mit Noctalia 
 - [[Sway-Regeln lassen sich in einer zweiten, unsichtbaren Sway-Instanz testen]] – die Wirkung prüfen, ohne die eigene Sitzung anzufassen
 - [[Ein Agent meldet Erfolg erst nach geprüftem Ergebnis]] – warum „Config is valid“ kein geprüftes Ergebnis ist
 - [[Linux-Systemverwaltung]] – Strukturzettel zu diesem Thema
+- [[In TOML gehört ein Schlüssel zur zuletzt geöffneten Tabelle]] – gültiges TOML, das etwas anderes bedeutet als gemeint
 
 ## Quellen
 

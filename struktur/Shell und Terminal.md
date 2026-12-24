@@ -7,7 +7,7 @@ tags:
 created: 2026-12-13
 ---
 
-Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das Zeichen darstellt, und die Shell, die Befehle startet. Der Lesepfad beginnt bei der Shell und dem Wechseln von Verzeichnissen und geht dann zu dem, was beim Einrichten eines neuen Terminalprogramms auffällt. Danach geht es um Fallen, wenn ein Skript Befehlsausgaben auswertet, und zuletzt um die Gegenseite: eigene Kommandozeilenwerkzeuge.
+Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das Zeichen darstellt, und die Shell, die Befehle startet. Der Lesepfad beginnt bei der Shell und dem Wechseln von Verzeichnissen und geht dann zu dem, was beim Einrichten eines neuen Terminalprogramms und des Prompts auffällt. Danach geht es um Fallen, wenn ein Skript Befehlsausgaben auswertet, und zuletzt um die Gegenseite: eigene Kommandozeilenwerkzeuge.
 
 ## Verzeichnisse wechseln
 
@@ -27,6 +27,12 @@ Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das 
 - [[Eine Schriftgröße in Punkt ist um ein Drittel größer als dieselbe Zahl in Pixel]] – warum die gleiche Zahl verschieden groß aussieht
 - [[Eine Schriftart muss dort installiert sein, wo das Terminal läuft]] – warum trotz Installation Kästchen erscheinen
 - [[Nerd Fonts gibt es mit drei Symbolbreiten]] – die passende Variante für das Terminal
+
+## Prompt und Konfiguration
+
+- [[In TOML gehört ein Schlüssel zur zuletzt geöffneten Tabelle]] – warum eine Einstellung ohne Meldung wirkungslos bleibt
+- [[In TOML setzt ein Backslash die Zeile nur zwischen doppelten Anführungszeichen fort]] – lange Werte auf mehrere Zeilen verteilen
+- [[Das Init-Skript von Starship enthält den festen Pfad des Programms]] – was beim Verschieben des Programms und in Containern zu beachten ist
 
 ## Ausgaben in Skripten auswerten
 

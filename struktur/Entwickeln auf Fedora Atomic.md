@@ -32,6 +32,7 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 - [[toolbox run führt jeden Befehl über eine Login-bash aus]] – warum Skripte und Agenten an einer interaktiven `.bashrc` scheitern
 - [[Rust-Toolchains lassen sich je Container trennen]] – die geteilte Toolchain als typische Falle
 - [[Homebrew-Programme laufen in einer Toolbx über einen Symlink ins Host-Dateisystem]] – Werkzeuge vom Host im Container nutzen, ohne sie doppelt zu installieren
+- [[Das Init-Skript von Starship enthält den festen Pfad des Programms]] – warum der Prompt aus dem Basisabbild im Container fehlt
 - [[Eine Änderung an einer Toolbx probiert man in einem Wegwerf-Container aus demselben Image aus]] – erst gefahrlos ausprobieren, dann im echten Container umsetzen
 
 ## Werkzeuge im Home
