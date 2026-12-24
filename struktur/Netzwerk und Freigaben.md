@@ -21,6 +21,8 @@ Wie Rechner einander erreichen und wie man Dateien und Dienste über das Netz fr
 ## Andere Rechner erreichen
 
 - [[Die SSH-Konfiguration gibt einer Verbindung einen Kurznamen]] – Adresse, Benutzer und Schlüssel einmal festlegen
+- [[Befehle auf fremden Servern laufen über SSH mit geschlossenem stdin und Zeitgrenze]] – damit ein wartendes Programm die Sitzung nicht blockiert
+- [[Die SSH-Warnung „server gave bad signature for RSA key“ ist harmlos]] – woher die Meldung nach dem Login kommt und wie man sie abschaltet
 
 ## Dienste erreichbar machen
 
