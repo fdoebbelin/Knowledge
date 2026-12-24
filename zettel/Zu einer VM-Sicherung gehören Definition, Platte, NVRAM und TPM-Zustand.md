@@ -14,12 +14,14 @@ Wer nur das Plattenabbild kopiert, hat nicht die ganze VM. Bei einer UEFI-VM mit
 
 | Teil | wie man ihn findet |
 |---|---|
-| Domain-Definition (XML) | `virsh dumpxml NAME > vm.xml` |
+| Domain-Definition (XML) | `virsh dumpxml --inactive --security-info NAME > vm.xml` |
 | Plattenabbilder | `virsh domblklist NAME` |
 | NVRAM: die UEFI-Variablen, etwa Booteinträge | Pfad im Element `<nvram>` der XML |
 | Zustand des emulierten TPM (`swtpm`) | Verzeichnis zur UUID der VM |
 
 Den TPM-Zustand übersieht man leicht, weil sein Pfad meist nicht in der XML steht. Auf einem Fedora-Atomic-System lag er in der Systemsitzung unter `/var/lib/libvirt/swtpm/<UUID>/` und gehörte `tss:tss`. Steht in der XML ein `<tpm>` mit emuliertem Backend, sollte man den Zustand suchen und nicht annehmen, es gebe keinen.
+
+`--inactive` liefert die gespeicherte Definition, auch wenn die VM gerade läuft. `--security-info` nimmt Angaben mit auf, die sonst fehlen, etwa ein Passwort für die Bildschirmausgabe. Die Datei gehört deshalb nicht in fremde Hände.
 
 ## Wiederherstellen
 
@@ -33,6 +35,9 @@ Die Dateien an die Orte legen, die die XML nennt, den TPM-Zustand unter dieselbe
 
 - [[BitLocker in einer VM hängt an ihrem virtuellen TPM]] – warum der TPM-Zustand so wichtig sein kann
 - [[OVMF-Code und OVMF-Variablen müssen zueinander passen]] – die häufige Hürde beim Umzug auf ein anderes System
+- [[libvirt unterscheidet die laufende von der gespeicherten VM-Definition]] – warum `--inactive` nötig ist
+- [[Mit einem Reflink ist eine VM für die Sicherung nur Sekunden aus]] – die VM nur kurz anhalten
+- [[Eine VM-Sicherung prüft man mit einer Probe-VM]] – die Wiederherstellung ausprobieren
 - [[Eine Quelle löscht man erst, wenn die Kopie geprüft ist]] – auch eine Sicherung zählt erst, wenn sie sich wiederherstellen lässt
 
 ## Quellen

@@ -43,6 +43,7 @@ Die Zuordnung stammt aus dem Rettungseinsatz vom 2026-11-16 und dem dazu entstan
 - [[Ob UEFI oder Legacy gilt, entscheidet sich beim Einschalten]] – die häufigste Ursache für „kein bootfähiges Medium“
 - [[Eine neu geschriebene GPT bekommt neue Partitions-GUIDs, und Windows bricht mit 0xc0000225 ab]] – ein Fehler im dritten Glied
 - [[bcdboot baut den Windows-Start aus WinPE neu auf]] – die Reparatur von ② und ③
+- [[Windows mit VBS startet unter QEMU 11 nicht, wenn die VM CET sieht]] – ein Startfehler in einer VM, bei dem alle vier Glieder in Ordnung sind
 
 ## Quellen
 

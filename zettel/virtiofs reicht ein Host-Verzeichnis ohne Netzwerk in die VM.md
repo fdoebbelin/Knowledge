@@ -44,6 +44,7 @@ Die Domain-Definition braucht **zwei** Ergänzungen: gemeinsam genutzten Speiche
 
 - Migration wird laut libvirt mit `virtiofsd` vor Version 1.11 nicht unterstützt.
 - Snapshots von libvirt sichern den Zustand der freigegebenen Dateien **nicht** mit.
+- Ein **gespeicherter VM-Zustand** (`virsh managedsave`) kann sich nicht mehr laden lassen, wenn sich freigegebene Dateien auf dem Host inzwischen geändert haben. Beobachtet mit einem synchronisierten Ordner: `Failed to load state: Inode …: No such file or directory`. Windows startete danach wie nach einem Stromausfall. Mit einer solchen Freigabe die VM besser herunterfahren.
 - Was der Gast in der Freigabe löschen oder verändern darf, trifft die echten Dateien auf dem Host. Man gibt deshalb nur frei, was der Gast wirklich braucht.
 
 ## Verbindungen
