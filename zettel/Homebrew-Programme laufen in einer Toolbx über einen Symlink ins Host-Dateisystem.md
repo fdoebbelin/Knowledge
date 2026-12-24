@@ -52,6 +52,23 @@ Nach dem Symlink verschwindet die Meldung.
 - Der Symlink gilt nur für diesen einen Container. Wird er neu angelegt, fehlt auch der Symlink.
 - Homebrew steht im `PATH` meist vor `/usr/bin`. Gibt es ein Programm in beiden, kommt es dann von Homebrew. In einem Container, in dem Software gebaut wird, kann das stören; dort ist das Fedora-Paket die ruhigere Wahl (`sudo dnf install zoxide`), auch wenn es älter ist. Welches gewinnt, zeigt in Nushell `which -a <programm>`.
 
+## Im Container nach hinten stellen
+
+Den Vorrang kann die geteilte Konfiguration selbst regeln: Auf dem Host steht Homebrew vorn, im Container hinten. Dort gewinnt dann das Fedora-Paket, und Homebrew liefert nur, was fehlt.
+
+```nu
+let brew = '/home/linuxbrew/.linuxbrew/bin'
+if ($brew | path exists) {
+    $env.PATH = if ('/run/.containerenv' | path exists) {
+        $env.PATH | append $brew
+    } else {
+        $env.PATH | prepend $brew
+    }
+}
+```
+
+Steht der Ordner schon im `PATH`, etwa von einer vorher gestarteten Bash geerbt, bleibt der frühere Eintrag an seiner Stelle.
+
 Getestet auf Fedora Sway Atomic 44 mit `fedora-toolbox:44`: zoxide 0.11.0, Helix und yazi starteten in der Toolbox, `z` sprang in Nushell wie erwartet. Fehlermeldung und Abhilfe am 2026-12-16 in einem Wegwerf-Container nachgestellt.
 
 ## Verbindungen
@@ -62,6 +79,8 @@ Getestet auf Fedora Sway Atomic 44 mit `fedora-toolbox:44`: zoxide 0.11.0, Helix
 - [[Auf Fedora Atomic ist das Verzeichnis home ein Symlink]] – warum der Zielpfad mit `/var/home` beginnt
 - [[Eine Änderung an einer Toolbx probiert man in einem Wegwerf-Container aus demselben Image aus]] – wie die Abhilfe vorher geprüft wurde
 - [[toolbox run führt jeden Befehl über eine Login-bash aus]] – wie die `.bashrc` nur in Containern mit diesem Symlink zu Nushell wechselt
+- [[Eine Markerdatei zeigt an, dass die Shell im Toolbx-Container läuft]] – die Abfrage, mit der die Konfiguration den Container erkennt
+- [[Das Init-Skript von Starship enthält den festen Pfad des Programms]] – derselbe Umweg für ein einzelnes Programm aus dem Basisabbild
 
 ## Quellen
 
