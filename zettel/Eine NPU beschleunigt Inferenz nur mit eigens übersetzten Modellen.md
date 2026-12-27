@@ -24,8 +24,19 @@ Daraus folgen drei praktische Grenzen:
 
 Gängige Werkzeuge wie Ollama oder LM Studio nutzen die NPU deshalb meist gar nicht, sondern rechnen auf CPU oder GPU.
 
+## Wofür sie passt
+
+Feste Tensorgrößen heißen bei einem Sprachmodell: Das Kontextfenster steht schon beim Übersetzen fest und ist oft klein. Gut geeignet sind deshalb Aufgaben, deren Eingabe ohnehin kurz und immer gleich groß ist, etwa Embeddings für eine Suche oder Spracherkennung in Abschnitten fester Länge.
+
+Dort lohnt es sich: In einer Untersuchung auf einem Notebook mit Snapdragon X Elite erzeugte die NPU Embeddings gut neunmal so schnell wie die CPU und brauchte ein Zwölftel der Energie. Auch die ganze Kette aus Suche und Antwort durch ein Sprachmodell war dort auf der NPU schneller als auf der CPU.
+
 ## Verbindungen
 
+- [[Ähnliche Embeddings bedeuten gleiches Thema, nicht gleiche Aussage]] – was man mit den berechneten Vektoren anfangen kann und was nicht
 - [[Quantisierung tauscht Genauigkeit gegen Speicher und Tempo]] – NPUs setzen eine niedrige, feste Bitbreite voraus
 - [[Lokale Modellserver sprechen die OpenAI-API]] – auch NPU-Laufzeiten wie Foundry Local bieten diese Schnittstelle
 - [[Künstliche Intelligenz]] – Strukturzettel zu diesem Thema
+
+## Quellen
+
+- [Energy-Efficient On-Device RAG on a Mobile NPU](https://arxiv.org/abs/2606.11257)

@@ -44,7 +44,11 @@ i/lf    w/crlf  attr/text=auto eol=lf   notiz.md
 
 `i/` steht für das Repository (Index), `w/` für das Arbeitsverzeichnis.
 
-Getestet unter Linux in Wegwerf-Repositories, nicht unter Windows.
+## Geändert, aber ohne Unterschied
+
+Meldet `git status` geänderte Dateien, während `git diff` nichts anzeigt, stecken oft Zeilenenden dahinter. Auch ein grafisches Vergleichsprogramm über `git difftool` öffnet sich dann nicht. Beobachtet wurde das unter Windows mit `core.autocrlf=true` bei 14 Dateien. Nach `.gitattributes` und `git add --renormalize .` waren die Meldungen weg, und der Commit enthielt nur die neue `.gitattributes`.
+
+Getestet unter Linux in Wegwerf-Repositories, nicht unter Windows. Der letzte Abschnitt ist eine Beobachtung aus einer Sitzung im November 2026.
 
 ## Verbindungen
 
