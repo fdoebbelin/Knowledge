@@ -26,7 +26,17 @@ Ohne die alte Zeile hätte Sway den neuen Monitor von sich aus neben die vorhand
 - Eine `output`-Datei, die nur noch Altlast ist, aus `config.d/` herausschieben statt löschen. Dann bleibt sie als Sicherung, Sway liest sie aber nicht mehr. Danach `swaymsg reload`.
 - Nach einem Monitorwechsel mit `swaymsg -t get_outputs` prüfen, ob zwei Ausgaben dieselbe Position haben.
 
-Getestet in einer unsichtbaren Sway-Instanz mit kanshi 1.9 (2026-12-16): Nach dem gescheiterten Profil behielt die Ausgabe die Position aus der Sway-Konfiguration. Dass die Überlappung die schwarzen Menüs verursacht hat, ist aus dem Verlauf erschlossen, nicht eigens getestet.
+## Beim Umzug nach kanshi
+
+Zieht man `output`-Zeilen aus Sway nach kanshi um, muss man die Position umschreiben. Sway nimmt `position 0 900` und `position 0,900`, kanshi **nur** die Form mit Komma. Mit Leerzeichen lehnt kanshi die ganze Datei ab, hier bei `kanshictl reload`:
+
+```text
+invalid output position: missing x/y
+(on line 2)
+failed to parse config file
+```
+
+Getestet in einer unsichtbaren Sway-Instanz mit kanshi 1.9 (2026-12-16): Nach dem gescheiterten Profil behielt die Ausgabe die Position aus der Sway-Konfiguration. Dass die Überlappung die schwarzen Menüs verursacht hat, ist aus dem Verlauf erschlossen, nicht eigens getestet. Die Schreibweise der Position ist am Quelltext von kanshi und Sway geprüft (2026-12-27), die Fehlermeldung stammt aus der Altnotiz.
 
 ## Verbindungen
 
@@ -37,3 +47,5 @@ Getestet in einer unsichtbaren Sway-Instanz mit kanshi 1.9 (2026-12-16): Nach de
 ## Quellen
 
 - Eigener Test und eigene Beobachtung, 2026-12-16
+- Handbuchseite [kanshi(5)](https://gitlab.freedesktop.org/emersion/kanshi/-/blob/master/doc/kanshi.5.scd), Eintrag `position`; Quelltext `config.c` (`parse_position`)
+- Sway-Quelltext: [`sway/commands/output/position.c`](https://github.com/swaywm/sway/blob/master/sway/commands/output/position.c), Stand 2026-12-27

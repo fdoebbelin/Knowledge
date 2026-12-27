@@ -47,6 +47,7 @@ Fehlermeldung und `--force` sind mit zwei Beispieldiensten in einem Testverzeich
 - [[Der Anmeldebildschirm kennt die Einstellungen der Sitzung nicht]] – was man im neuen Anmeldebildschirm einstellen muss
 - [[Eine systemd-Vorlage dient vielen Instanzen]] – auch dort steuert der Name, was systemd startet
 - [[Mit Linger laufen Benutzerdienste auch ohne Anmeldung]] – Dienste, die nicht auf die Anmeldung warten
+- [[loginctl zeigt, auf welcher Konsole die grafische Sitzung läuft]] – welche Taste wohin führt, und der Weg zurück ohne Taste
 
 ## Quellen
 

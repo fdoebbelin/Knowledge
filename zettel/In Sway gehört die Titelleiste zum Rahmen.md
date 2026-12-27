@@ -44,6 +44,7 @@ Nach dem Handbuch beschrieben, nicht selbst ausprobiert.
 
 - [[Eigene Sway-Einstellungen gehören ins Home und nicht unter usr]] – wo diese Zeilen hingehören
 - [[Sway erkennt Wayland-Fenster an app_id und XWayland-Fenster an class]] – das Merkmal in der Regel
+- [[Fensterknöpfe zeichnet unter Sway das Programm selbst]] – Knöpfe, die trotz `pixel` oder `none` bleiben
 
 ## Quellen
 
