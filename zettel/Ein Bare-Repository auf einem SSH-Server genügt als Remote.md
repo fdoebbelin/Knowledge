@@ -29,6 +29,8 @@ git push -u origin main
 
 Andere holen sich das Projekt mit `git clone` und derselben Adresse. Git nennt das Remote dann von selbst `origin`.
 
+Auf einem gemieteten Webspace gehört das Repository **außerhalb** jedes Ordners, den der Webserver ausliefert. Sonst lassen sich seine Dateien, und damit der ganze Inhalt, über HTTP herunterladen.
+
 ## Standardbranch
 
 `-b main` legt den Namen des ersten Branches für dieses eine Repository fest. Für alle künftigen `git init` auf einem Rechner gilt eine Einstellung:
@@ -43,6 +45,7 @@ git config --global init.defaultBranch main
 - [[Ein Upstream-Branch erspart bei Push und Pull die Zielangabe]] – was `-u` beim ersten Push bewirkt
 - [[gh repo create bringt ein lokales Repository zu GitHub]] – derselbe Zweck mit GitHub statt eigenem Server
 - [[Ein Bare-Repository kann Force-Push und Löschen verbieten]] – der Schutz, den sonst der Hosting-Dienst bietet
+- [[Jedes Gerät bekommt einen eigenen SSH-Schlüssel]] – wenn mehrere Rechner auf dasselbe Remote zugreifen
 
 ## Quellen
 

@@ -18,6 +18,7 @@ Arbeiten unter Windows, mit und ohne das Linux-Subsystem (WSL 2). Fast alle Übe
 ## Ordner unter Windows
 
 - [[Eine Junction gibt einem lokalen Ordner einen zweiten Namen]] – ein Verweis auf einen Ordner, der aber nicht bis nach WSL reicht
+- [[Unter Windows versteckt git init nur den Ordner .git]] – versteckt ist unter Windows ein Attribut, kein Punkt im Namen
 - [[Bei Scoop zeigt der Ordner current auf die installierte Version]] – ein Programmpfad, der Updates übersteht
 
 ## Darstellung

@@ -38,6 +38,8 @@ for_window [class="obsidian"] floating enable
 
 Nach dem Fenstertitel (`title`) sollte man nicht allgemein filtern: Ein Browser-Tab, in dessen Titel dasselbe Wort vorkommt, wäre ebenfalls betroffen.
 
+Auch `window_type` hilft bei Wayland-Programmen nicht. Das Kriterium unterscheidet etwa `normal` und `dialog`, gilt laut Handbuch aber nur für X11-Programme unter XWayland. Ein Dialog eines nativen Wayland-Programms trifft es nie.
+
 Der Wechsel von `class` zu `app_id` wurde auf Fedora Sway Atomic beobachtet. Die Regeln selbst sind dort nicht abschließend bestätigt.
 
 ## Verbindungen

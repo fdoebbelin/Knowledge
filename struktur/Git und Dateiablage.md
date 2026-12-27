@@ -25,6 +25,7 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 - [[Aus einem ausgeschlossenen Ordner kann .gitignore nichts wieder freigeben]] – warum eine Ausnahme ohne Meldung wirkungslos bleibt
 - [[Zeilenenden legt man mit .gitattributes für alle fest]] – warum Dateien zwischen Windows und Linux vollständig geändert erscheinen
 - [[Ein Obsidian-Vault in Git teilt Einstellungen, aber nicht den Fensterzustand]] – ein Vault auf mehreren Rechnern ohne ständige Konflikte
+- [[Unter Windows versteckt git init nur den Ordner .git]] – warum `.gitignore` im Explorer sichtbar ist, `.git` aber nicht
 - [[Git maskiert Umlaute in Dateinamen]] – die Falle für Skripte, die Dateilisten verarbeiten
 - [[Obsidian schreibt seine Einstellungsdateien ohne Zeilenumbruch am Ende]] – warum eine Datei immer wieder als geändert erscheint
 - [[Vor einer Migration den Code auf dem Server mit dem Git-Stand vergleichen]] – was live läuft, steht nicht unbedingt im Repository
@@ -68,6 +69,7 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 - [[Bei mehreren GitHub-Konten entscheidet der Kontoname in der Adresse]] – dasselbe mit dem Git Credential Manager
 - [[gh repo create bringt ein lokales Repository zu GitHub]] – ein vorhandenes Projekt hochladen
 - [[gh repo create legt ein neues Repository an und klont es sofort]] – ein neues Projekt auf GitHub beginnen
+- [[Ein öffentliches Repository ohne Lizenz darf man ansehen, aber nicht weiterverwenden]] – warum ein öffentliches Projekt eine Lizenz braucht
 - [[gh repo clone richtet bei Forks ein upstream-Remote ein]] – ein Repository auf den Rechner holen
 - [[In einem Fork sind GitHub Actions zunächst ausgeschaltet]] – warum im Fork kein Workflow läuft
 

@@ -25,6 +25,8 @@ Wie Rechner einander erreichen und wie man Dateien und Dienste über das Netz fr
 ## Andere Rechner erreichen
 
 - [[Die SSH-Konfiguration gibt einer Verbindung einen Kurznamen]] – Adresse, Benutzer und Schlüssel einmal festlegen
+- [[Jedes Gerät bekommt einen eigenen SSH-Schlüssel]] – Schlüssel nicht kopieren, sondern je Gerät erzeugen
+- [[Der SSH-Agent von 1Password fehlt in der Flatpak-Fassung]] – eine Grenze auf Fedora Atomic
 - [[Befehle auf fremden Servern laufen über SSH mit geschlossenem stdin und Zeitgrenze]] – damit ein wartendes Programm die Sitzung nicht blockiert
 - [[Die SSH-Warnung „server gave bad signature for RSA key“ ist harmlos]] – woher die Meldung nach dem Login kommt und wie man sie abschaltet
 

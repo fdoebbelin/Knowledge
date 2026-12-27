@@ -41,6 +41,7 @@ Was SSH für einen Namen tatsächlich verwendet, zeigt `ssh -G werkstatt`, ohne 
 
 - [[Ein Bare-Repository auf einem SSH-Server genügt als Remote]] – hier verkürzt der Name die Remote-Adresse
 - [[GitHub nimmt für Git-Zugriffe kein Kontopasswort an]] – SSH-Schlüssel als einer der beiden Wege zu GitHub
+- [[Jedes Gerät bekommt einen eigenen SSH-Schlüssel]] – welcher Schlüssel in `IdentityFile` gehört
 
 ## Quellen
 

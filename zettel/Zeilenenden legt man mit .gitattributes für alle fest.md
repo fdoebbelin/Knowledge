@@ -55,6 +55,7 @@ Getestet unter Linux in Wegwerf-Repositories, nicht unter Windows. Der letzte Ab
 - [[Obsidian schreibt seine Einstellungsdateien ohne Zeilenumbruch am Ende]] – ein anderer Unterschied, den man im Text nicht sieht
 - [[Ein Obsidian-Vault in Git teilt Einstellungen, aber nicht den Fensterzustand]] – ein Repository, an dem oft Windows und Linux beteiligt sind
 - [[Projektdateien gehören auf die Seite, auf der die Werkzeuge laufen]] – Windows und Linux auf demselben Rechner
+- [[Unter Windows versteckt git init nur den Ordner .git]] – noch ein Unterschied zwischen Git unter Windows und Linux
 
 ## Quellen
 
