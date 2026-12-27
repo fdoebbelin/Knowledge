@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Stand | 2026-12-24 |
+| Stand | 2026-12-27 |
 | Branch | main |
 
 ## Stand
@@ -63,6 +63,7 @@ Website läuft unter <https://fdoebbelin.github.io/Knowledge/>. Kurse aus `01-Co
 - Sieben Chatprotokolle zu einem eigenen Fedora-Atomic-Image ausgewertet (2026-12-24): 9 neue Zettel (3 zu Podman-Images, 1 zur Nushell-History, 3 zu Fedora Atomic und Fedora 45, 2 zum Anmeldebildschirm), 6 Zettel ergänzt, neue Abschnitte „Images untersuchen und aufräumen“ und „Befehle wiederfinden“. Lokal getestet: `podman history` mit `--squash`, `--squash-all` und `--build-arg`, diffIDs, `podman system df -v` (Podman 6.2.1, skopeo 1.25.1), beide History-Formate (Nushell 0.115.1), `systemctl enable --force`, `sysusers.d`. An Dokumentation geprüft: bootc, greetd, Noctalia Greeter, Paketquellen in Fedora 45. Berichtigt gegenüber den Protokollen: Build-Argumente stehen im Klartext in der Historie; der Greeter liest das Tastaturlayout auch aus der Systemkonfiguration. **Nicht geprüft:** Rückweg von greetd zu SDDM, fehlender Dienstbenutzer auf einem bestehenden Rechner, `PATH` als Ursache bei foot. Weggelassen: Fehler von `systemd-suspend.service` beim Einfrieren von `user.slice` (Ursache ungeklärt; auf einem dritten Rechner mit systemd 262.2 tritt er nicht auf)
 - Fünf Chatprotokolle zu Einzelthemen ausgewertet (2026-12-24): 7 neue Zettel (2 zu Git und Obsidian, je 1 zu Prozessgruppen, Toolbx-Netz, Tauri mit Vite, Composer und zum Fertighaus-Bild), 3 Zettel ergänzt (Flatpak-Quellen, Strato, Tilde), neuer Abschnitt „Auf mehreren Rechnern“ in „Zettelkasten“. Lokal getestet: `.gitattributes` mit und ohne `autocrlf`, `--renormalize`, `git rm --cached` mit Pull im zweiten Klon, `setsid` und `kill` auf Gruppen, Netz von Toolbx-Containern, Flatpak-Meldung, `path expand`. An Dokumentation geprüft: Composer, Vite, Tauri. Berichtigt gegenüber den Protokollen: `.gitattributes` gilt auch bei `autocrlf=true`; ein Neustart entfernt Schadprogramme aus `/etc`, `/var` und Home nicht. **Nicht geprüft:** Zeilenenden unter Windows, Composer auf Strato, Polkit-Agent unter Sway, Vollständigkeit der Ausschlussliste für `.obsidian/`
 - `fdoebbelin/Knowledge-Archiv` ist **seit 2026-12-13 privat** (auf GitHub weiterhin archiviert); die offene Entscheidung dazu ist erledigt
+- Fünf Chatprotokolle zu herdr, Nushell und OpenCode ausgewertet und direkt eingeordnet (2026-12-27): 6 neue Zettel (zwei zu `mut` in Nushell, Git-Worktrees, Terminal-Multiplexer, Scoop `current`, kostenlose KI-Modelle), „git merge-tree …“ um nicht committete Änderungen ergänzt. Lokal getestet: Nushell 0.116.0, Git 2.56.1. An Dokumentation geprüft: herdr, Scoop-Wiki, Datenschutzangaben von OpenCode. **Nicht geprüft:** herdr im Betrieb, Scoop und das Profil für das Windows Terminal
 
 ## Nächster Schritt
 
