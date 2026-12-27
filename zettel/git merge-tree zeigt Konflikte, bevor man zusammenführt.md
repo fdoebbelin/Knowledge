@@ -33,6 +33,8 @@ CONFLICT (content): Merge conflict in check.md
 
 Das eignet sich für Skripte und Agenten: erst prüfen, dem Menschen die Liste zeigen, dann zusammenführen. `--write-tree` gibt es seit Git 2.38.
 
+Verglichen werden nur **Commits**. Änderungen, die noch nicht committet sind, fehlen in der Vorschau: Sie meldet dann „konfliktfrei“, obwohl der Konflikt nach dem nächsten Commit da ist. Vorher also in jedem beteiligten Arbeitsverzeichnis `git status` ansehen.
+
 Ein Merge, der schon begonnen hat, lässt sich mit `git merge --abort` zurücknehmen. Die Vorschau erspart diesen Umweg.
 
 Geprüft mit Git 2.56.
@@ -41,6 +43,7 @@ Geprüft mit Git 2.56.
 
 - [[Beim Rebase sind ours und theirs vertauscht]] – wenn der Konflikt da ist und man eine Seite wählen will
 - [[Ein eigener Branch trennt die eigene Arbeit vom fremden Stand]] – dort lohnt die Vorschau vor jeder Übernahme
+- [[Git-Worktrees geben jedem Agenten ein eigenes Arbeitsverzeichnis]] – dort prüft die Vorschau, ob sich parallele Arbeiten vertragen
 - [[Je weniger umkehrbar eine Aktion ist, desto eher braucht ein Agent eine Freigabe]] – die Vorschau liefert die Grundlage für die Freigabe
 
 ## Quellen
