@@ -54,6 +54,7 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 
 - [[Einen Fork bringt man über das upstream-Remote auf Stand]] – zwei Remotes für einen Klon
 - [[Ein eigener Branch trennt die eigene Arbeit vom fremden Stand]] – der einfachere Weg, wenn man nicht pushen darf
+- [[Git-Worktrees geben jedem Agenten ein eigenes Arbeitsverzeichnis]] – mehrere Branches gleichzeitig in getrennten Ordnern
 - [[Ein Git-Workflow legt fest, wie ein Team Änderungen zusammenführt]] – wie sich die Bausteine zu einer Verabredung fügen
 
 ## GitHub auf der Kommandozeile

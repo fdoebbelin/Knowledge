@@ -34,6 +34,8 @@ Wie KI-Systeme arbeiten und wie man sie sicher einsetzt. Der Lesepfad beginnt be
 - [[Claude Code speichert Sitzungen nur lokal und löscht sie nach 30 Tagen]] – wo der Verlauf liegt und wie lange
 - [[Eine Übergabedatei im Repository ersetzt beim Rechnerwechsel den Chatverlauf]] – den Stand von einer Sitzung zur nächsten weitergeben
 - [[Aider macht jede Änderung zu einem Git-Commit]] – Git als Sicherheitsnetz für Agentenarbeit
+- [[Git-Worktrees geben jedem Agenten ein eigenes Arbeitsverzeichnis]] – mehrere Agenten zugleich, ohne dass sie sich stören
+- [[Ein Terminal-Multiplexer lässt Programme weiterlaufen, wenn das Fenster zugeht]] – lange laufende Agenten vom Fenster lösen
 
 ## Programmieren mit KI
 
@@ -48,6 +50,7 @@ Wie man dabei programmieren lernt, steht unter [[Programmieren lernen]].
 
 - [[Je weniger umkehrbar eine Aktion ist, desto eher braucht ein Agent eine Freigabe]] – wo der Mensch entscheidet
 - [[Ein KI-Agent bekommt nur die Rechte, die seine Aufgabe braucht]] – die technische Grenze, die immer hält
+- [[Kostenlose KI-Modelle können Eingaben speichern oder auswerten]] – was mit den Daten geschieht, die der Agent mitschickt
 - [[Unter Windows gibt es die Sandbox von Claude Code nur in WSL 2]] – was die Sandbox abdeckt und wo es sie gibt
 - [[Indirekte Prompt Injection versteckt Anweisungen in Daten, die der Agent liest]] – der Angriff über die Daten, die der Agent verarbeitet
 - [[Ein dauerhaftes Gedächtnis macht aus einer Prompt Injection ein bleibendes Problem]] – was sich ändert, wenn der Agent sich erinnert

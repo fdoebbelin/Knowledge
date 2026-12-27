@@ -13,6 +13,8 @@ Nushell arbeitet mit strukturierten Daten statt mit Text. Wer von bash oder Powe
 
 - [[In Nushell ist PATH eine Liste]] – der Unterschied an einem alltäglichen Beispiel
 - [[In interpolierten Nushell-Strings sind runde Klammern Code]] – die Falle bei regulären Ausdrücken
+- [[Eine mut-Variable behält in Nushell den Typ ihres Startwerts]] – warum eine Zuweisung schon vor dem Start abgelehnt wird
+- [[Eine Closure kann in Nushell keine mut-Variable benutzen]] – summieren und sammeln ohne veränderliche Variable
 
 ## Externe Programme
 

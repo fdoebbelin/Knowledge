@@ -27,6 +27,7 @@ Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das 
 - [[Eine Schriftgröße in Punkt ist um ein Drittel größer als dieselbe Zahl in Pixel]] – warum die gleiche Zahl verschieden groß aussieht
 - [[Eine Schriftart muss dort installiert sein, wo das Terminal läuft]] – warum trotz Installation Kästchen erscheinen
 - [[Nerd Fonts gibt es mit drei Symbolbreiten]] – die passende Variante für das Terminal
+- [[Ein Terminal-Multiplexer lässt Programme weiterlaufen, wenn das Fenster zugeht]] – Programme vom Fenster trennen und später zurückkehren
 
 ## Prompt und Konfiguration
 
