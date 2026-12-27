@@ -31,6 +31,7 @@ Getestet mit Sway 1.12: Nach `splitv` blieb das einzige Fenster unverändert, er
 - [[Ob ein Split horizontal heißt, hängt vom Programm ab]] – was `h` und `v` in anderen Programmen bedeuten
 - [[Ein Fenstermanager sieht nur Fenster, nicht was ein Programm darin zeichnet]] – warum Sway die Bereiche innerhalb eines Terminals nicht teilen kann
 - [[Sway-Regeln lassen sich in einer zweiten, unsichtbaren Sway-Instanz testen]] – so wurde das Verhalten geprüft
+- [[stacking stapelt die Titelleisten untereinander, tabbed legt sie nebeneinander]] – die Anordnungen, die nur ein Fenster zeigen
 
 ## Quellen
 

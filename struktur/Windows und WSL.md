@@ -25,6 +25,10 @@ Arbeiten unter Windows, mit und ohne das Linux-Subsystem (WSL 2). Fast alle Übe
 
 - [[Eine Schriftart muss dort installiert sein, wo das Terminal läuft]] – warum die Schrift für WSL unter Windows installiert wird
 
+## Benutzer und Rechte
+
+- [[wsl -u root öffnet eine Distribution ohne Passwort]] – ein vergessenes Passwort zurücksetzen, und was das Linux-Passwort schützt
+
 ## PowerShell
 
 - [[In PowerShell bindet das Komma stärker als das Pluszeichen]] – warum eine Liste ein Element zu viel hat

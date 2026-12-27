@@ -30,6 +30,7 @@ Der Gedanke stammt aus der Fehlersuche an einer Electron-App und ist als Erklär
 
 - [[Sway erkennt Wayland-Fenster an app_id und XWayland-Fenster an class]] – wie Regeln echte Fenster finden
 - [[withGlobalTauri macht Tauri ohne Bundler nutzbar]] – auch bei Tauri ist die Oberfläche eine Webseite in einem Fenster
+- [[Sway lässt ein Fenster nur von selbst schweben, wenn es ein Elternfenster oder eine feste Größe meldet]] – was Sway an einem echten Fenster erkennt
 
 ## Quellen
 

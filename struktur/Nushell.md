@@ -25,6 +25,7 @@ Nushell arbeitet mit strukturierten Daten statt mit Text. Wer von bash oder Powe
 - [[In Nushell startet job spawn ein Programm im Hintergrund, nicht das Und-Zeichen]] – die Entsprechung zu `&` in Bash und ihre Grenze
 - [[Nushell führt die Skripte aus profile.d nicht aus]] – warum Variablen fehlen können, die in Bash gesetzt sind
 - [[Ein Fehler in env.nu lässt alle folgenden Zeilen aus]] – warum nach einem Fehler beim Start auf einmal Programme fehlen
+- [[Eine Ergänzung in einer Konfigurationsdatei steht zwischen Markern, damit ein zweiter Lauf nichts verdoppelt]] – Einrichtungsskripte, die man beliebig oft laufen lassen kann
 
 ## Befehle wiederfinden
 

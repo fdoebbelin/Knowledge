@@ -32,6 +32,7 @@ Getestet mit Nushell 0.115.1 in einer interaktiven Shell. Mit `nu -c` und ausdr�
 - [[Rust-Toolchains lassen sich je Container trennen]] – ein Block in `env.nu`, der vor den Prompt gehört
 - [[Nushell-Befehle verdecken gleichnamige Programme]] – `uname -m` ist ein Beispiel für einen Fehler schon beim Einlesen
 - [[Eine gültige Konfiguration kann trotzdem falsche Werte enthalten]] – auch dort startet das Programm, obwohl etwas nicht stimmt
+- [[Eine Ergänzung in einer Konfigurationsdatei steht zwischen Markern, damit ein zweiter Lauf nichts verdoppelt]] – Zeilen in `env.nu` schreiben, ohne sie zu verdoppeln
 
 ## Quellen
 

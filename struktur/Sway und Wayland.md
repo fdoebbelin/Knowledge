@@ -32,12 +32,14 @@ Wie man Sway einrichtet, Monitore anordnet, einzelne Fenster gezielt anspricht u
 ## Fenster anordnen
 
 - [[Ein Split in Sway gilt erst für das nächste Fenster]] – warum `splith` allein nichts sichtbar ändert
+- [[stacking stapelt die Titelleisten untereinander, tabbed legt sie nebeneinander]] – viele Fenster in einem Container, nur eines sichtbar
 
 ## Fensterregeln
 
 - [[Sway erkennt Wayland-Fenster an app_id und XWayland-Fenster an class]] – das Merkmal, an dem eine Regel ihr Fenster findet
 - [[Sway-Kriterien sind reguläre Ausdrücke und treffen auch Teile]] – warum eine kurze Regel mehr trifft als gedacht und wie man sie verankert
 - [[Eine Sway-Fensterregel greift auch, wenn der Titel sich später ändert]] – Fenster, die ihren Namen erst nach dem Erscheinen bekommen
+- [[Sway lässt ein Fenster nur von selbst schweben, wenn es ein Elternfenster oder eine feste Größe meldet]] – warum zusätzliche Fenster eines Programms kacheln
 - [[Ein Fenstermanager sieht nur Fenster, nicht was ein Programm darin zeichnet]] – warum manche Dialoge für keine Regel erreichbar sind
 - [[Sway-Regeln lassen sich in einer zweiten, unsichtbaren Sway-Instanz testen]] – Regeln und Profile ausprobieren, ohne die eigene Sitzung anzufassen
 
