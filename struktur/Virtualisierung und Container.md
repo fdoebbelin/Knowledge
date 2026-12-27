@@ -65,5 +65,9 @@ Die Beispiele sind mit Blick auf Fedora Atomic geschrieben, die Zettel gelten ab
 ## Das System als Image
 
 - [[bootc aktualisiert das Betriebssystem als Container-Image]] – Container-Technik für das Betriebssystem selbst
+- [[bootc status zeigt, ob ein System schon einem Container-Image folgt]] – ein aus der ISO installiertes System erkennen
+- [[Ein gelayertes Paket nimmt das System aus dem Update-Weg von bootc]] – warum lokale Pakete und bootc sich nicht vertragen
 - [[Ein neuer Benutzer im Image fehlt auf Rechnern mit geänderter passwd]] – eine Falle beim Bau eigener Systemabbilder
+- [[Flatpaks kommen nicht ins bootc-Image, sondern werden beim Start nachinstalliert]] – Programme mit Oberfläche für alle Rechner
+- [[Ein eigenes Image prüft man in Stufen, vom Container bis zur Testmaschine]] – vom Bau bis zum Ausrollen
 - [[Entwickeln auf Fedora Atomic]] – wie man auf einem image-basierten System arbeitet

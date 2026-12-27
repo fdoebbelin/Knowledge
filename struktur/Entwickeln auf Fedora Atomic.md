@@ -26,6 +26,7 @@ Wie man auf einem unveränderlichen Fedora entwickelt, ohne das Basisimage anzuf
 - [[Eine tmpfiles-Regel verlinkt Konfiguration aus dem Image nach var]] – Vorgaben im eigenen Image mitliefern
 - [[Ein neuer Benutzer im Image fehlt auf Rechnern mit geänderter passwd]] – Dienstbenutzer im eigenen Image mitliefern
 - [[Gelayerte Pakete liest man aus rpm-ostree aus, statt sie aufzuzählen]] – wie man das Basisimage wieder sauber bekommt
+- [[Ein transient installiertes Paket verschwindet aus usr, aber nicht aus etc und var]] – ein Werkzeug ausprobieren, ohne zu layern
 
 ## Toolbx: Entwickeln im Container
 

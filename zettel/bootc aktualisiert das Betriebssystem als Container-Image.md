@@ -39,6 +39,8 @@ Weil Betriebssystem und Anwendungen dasselbe Format nutzen, lassen sich zum Baue
 - [[Ein neuer Benutzer im Image fehlt auf Rechnern mit geänderter passwd]] – eine Folge des Zusammenführens von `/etc`
 - [[Die OCI-Standards machen Images zwischen Werkzeugen austauschbar]] – das gemeinsame Format
 - [[Gelayerte Pakete liest man aus rpm-ostree aus, statt sie aufzuzählen]] – Umgang mit einem image-basierten Fedora
+- [[Ein gelayertes Paket nimmt das System aus dem Update-Weg von bootc]] – wann `bootc upgrade` nicht mehr geht
+- [[Flatpaks kommen nicht ins bootc-Image, sondern werden beim Start nachinstalliert]] – eine Folge davon, dass `/var` nur einmal befüllt wird
 - [[Toolbx teilt mit dem Host nur das Home-Verzeichnis]] – wo man arbeitet, wenn das Basissystem unangetastet bleiben soll
 
 ## Quellen
