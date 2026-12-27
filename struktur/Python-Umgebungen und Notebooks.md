@@ -13,6 +13,8 @@ Das Werkzeug rund um Python: in welcher Umgebung ein Programm läuft und wie man
 
 - [[uv run braucht keine aktivierte Umgebung]] – der einfachste Weg, in jeder Shell gleich
 - [[Nushell aktiviert eine virtuelle Umgebung mit overlay use]] – wenn man in Nushell doch aktivieren will
+- [[uv nimmt bei --python auch den Ordner einer Umgebung]] – eine Umgebung, die nicht `.venv` heißt
+- [[pixi lohnt sich, sobald ein Projekt native Bibliotheken braucht]] – wann man von uv zu pixi wechselt
 - [[Mit pixi run nu öffnet sich Nushell in der Pixi-Umgebung]] – Umgebungen aus Conda-Paketen
 
 ## Notebooks
