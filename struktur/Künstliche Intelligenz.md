@@ -16,6 +16,7 @@ Wie KI-Systeme arbeiten und wie man sie sicher einsetzt. Der Lesepfad beginnt be
 - [[Eine NPU beschleunigt Inferenz nur mit eigens übersetzten Modellen]] – warum der KI-Chip im Notebook so wenig Modelle ausführt
 - [[Lokale Modellserver sprechen die OpenAI-API]] – Ollama, LM Studio und Co. mit derselben Schnittstelle ansprechen
 - [[RAG gibt dem Modell passende Textstellen aus den eigenen Dokumenten mit]] – Fragen an die eigenen Notizen
+- [[Ähnliche Embeddings bedeuten gleiches Thema, nicht gleiche Aussage]] – was die Suche dahinter leistet und was nicht
 
 ## Agenten
 
@@ -35,6 +36,7 @@ Wie KI-Systeme arbeiten und wie man sie sicher einsetzt. Der Lesepfad beginnt be
 - [[Eine Übergabedatei im Repository ersetzt beim Rechnerwechsel den Chatverlauf]] – den Stand von einer Sitzung zur nächsten weitergeben
 - [[Aider macht jede Änderung zu einem Git-Commit]] – Git als Sicherheitsnetz für Agentenarbeit
 - [[Git-Worktrees geben jedem Agenten ein eigenes Arbeitsverzeichnis]] – mehrere Agenten zugleich, ohne dass sie sich stören
+- [[Ein geprüfter Branch kann sich bis zum Merge noch ändern]] – wenn der Agent nach der Prüfung weiterarbeitet
 - [[Ein Terminal-Multiplexer lässt Programme weiterlaufen, wenn das Fenster zugeht]] – lange laufende Agenten vom Fenster lösen
 
 ## Programmieren mit KI

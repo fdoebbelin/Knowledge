@@ -14,6 +14,10 @@ Laravel ist ein PHP-Framework für Webanwendungen. Vieles erledigt es von selbst
 - [[Laravel kürzt Eingaben und macht leere Felder zu null, bevor der Controller sie sieht]] – zwei Middlewares, die Werte verändern, bevor der eigene Code sie sieht
 - [[In Laravel holt old() mit Standardwert entfernte Formularzeilen zurück]] – warum nach einem Validierungsfehler gelöschte Listeneinträge wieder auftauchen
 
+## Cache
+
+- [[Laravel 13 liest aus dem Cache standardmäßig keine Objekte]] – warum man besser Arrays ablegt
+
 ## Testen und Prüfen
 
 - [[Laravel-Tests teilen den Cache mit der Entwicklungsumgebung]] – Tests, die nur scheitern, weil vorher jemand von Hand probiert hat

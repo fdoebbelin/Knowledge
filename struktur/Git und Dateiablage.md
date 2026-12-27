@@ -33,6 +33,7 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 
 - [[Ein Bare-Repository auf einem SSH-Server genügt als Remote]] – ein gemeinsames Repository ohne Hosting-Dienst
 - [[Ein Bare-Repository kann Force-Push und Löschen verbieten]] – Branches auf dem eigenen Server schützen
+- [[Ein post-receive-Hook hält einen Ordner auf dem Stand eines Branches]] – nach jedem Push die Dateien auf dem Server aktualisieren
 - [[Die SSH-Konfiguration gibt einer Verbindung einen Kurznamen]] – kurze Adressen für Server und Remotes
 - [[Ein Upstream-Branch erspart bei Push und Pull die Zielangabe]] – die Zuordnung zwischen lokal und Remote
 - [[git status fragt das Remote nicht]] – woher die Angabe „vor/zurück“ stammt
@@ -55,6 +56,8 @@ Was Git mit den Dateien macht, die man ihm anvertraut, und wie man Dateien geord
 - [[Einen Fork bringt man über das upstream-Remote auf Stand]] – zwei Remotes für einen Klon
 - [[Ein eigener Branch trennt die eigene Arbeit vom fremden Stand]] – der einfachere Weg, wenn man nicht pushen darf
 - [[Git-Worktrees geben jedem Agenten ein eigenes Arbeitsverzeichnis]] – mehrere Branches gleichzeitig in getrennten Ordnern
+- [[Drei Punkte in git diff zeigen nur, was der Branch geändert hat]] – einen Branch richtig mit `main` vergleichen
+- [[Ein geprüfter Branch kann sich bis zum Merge noch ändern]] – nur zusammenführen, was man gesehen hat
 - [[Ein Git-Workflow legt fest, wie ein Team Änderungen zusammenführt]] – wie sich die Bausteine zu einer Verabredung fügen
 
 ## GitHub auf der Kommandozeile
