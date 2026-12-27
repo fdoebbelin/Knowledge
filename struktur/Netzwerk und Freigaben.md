@@ -13,6 +13,10 @@ Wie Rechner einander erreichen und wie man Dateien und Dienste über das Netz fr
 
 - [[Das Internet ist nicht das Web]] – das Netz und die Dienste, die darauf laufen
 
+## Ins Netz kommen
+
+- [[NetworkManager bevorzugt das WLAN mit der höheren Priorität]] – den Hotspot des Handys als Notlösung einrichten
+
 ## Dateien freigeben
 
 - [[macOS 27 öffnet keine AFP-Freigaben mehr]] – warum ein NAS vom Mac aus über SMB eingebunden wird

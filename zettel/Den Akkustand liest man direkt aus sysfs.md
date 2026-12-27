@@ -37,6 +37,7 @@ def akku [] {
 ## Verbindungen
 
 - [[logind bestimmt, was beim Zuklappen eines Notebooks passiert]] – eine weitere Einstellung rund ums Notebook
+- [[Das Rechnermodell steht ohne Root-Rechte in sysfs]] – eine weitere Angabe, für die es kein Zusatzprogramm braucht
 - [[In interpolierten Nushell-Strings sind runde Klammern Code]] – so entsteht im Beispiel der Pfad
 
 ## Quellen

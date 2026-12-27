@@ -34,6 +34,7 @@ Einzelne Aufgaben rund um ein laufendes Linux-System: Dienste mit systemd, Datei
 - [[logind bestimmt, was beim Zuklappen eines Notebooks passiert]] – das Verhalten des Deckels
 - [[Für den Ruhezustand reicht zram nicht]] – Voraussetzungen und Grenzen
 - [[Den Akkustand liest man direkt aus sysfs]] – Abfrage ohne Zusatzprogramm
+- [[Das Rechnermodell steht ohne Root-Rechte in sysfs]] – die genaue Bezeichnung für Treiber und Handbuch
 - [[Ein sauberes Journal beweist nicht, dass der Rechner aus war]] – prüfen, ob das Ausschalten geklappt hat
 
 ## Zugang und Sicherheit
