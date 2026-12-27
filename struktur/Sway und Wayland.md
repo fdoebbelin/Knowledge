@@ -26,6 +26,10 @@ Wie man Sway einrichtet, Monitore anordnet, einzelne Fenster gezielt anspricht u
 - [[Monitorpositionen in Sway rechnen in logischen Pixeln]] – Positionen ausrechnen, wenn ein Monitor skaliert ist
 - [[Der Anmeldebildschirm kennt die Einstellungen der Sitzung nicht]] – warum die Anordnung dort noch einmal nötig ist
 
+## Fenster anordnen
+
+- [[Ein Split in Sway gilt erst für das nächste Fenster]] – warum `splith` allein nichts sichtbar ändert
+
 ## Fensterregeln
 
 - [[Sway erkennt Wayland-Fenster an app_id und XWayland-Fenster an class]] – das Merkmal, an dem eine Regel ihr Fenster findet

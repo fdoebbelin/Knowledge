@@ -28,11 +28,13 @@ Zwischen Tastatur und Programm liegen zwei Schichten: das Terminalprogramm, das 
 - [[Eine Schriftart muss dort installiert sein, wo das Terminal läuft]] – warum trotz Installation Kästchen erscheinen
 - [[Nerd Fonts gibt es mit drei Symbolbreiten]] – die passende Variante für das Terminal
 - [[Ein Terminal-Multiplexer lässt Programme weiterlaufen, wenn das Fenster zugeht]] – Programme vom Fenster trennen und später zurückkehren
+- [[Ob ein Split horizontal heißt, hängt vom Programm ab]] – `h` und `v` in Sway, tmux, Vim und Helix
 
 ## Prompt und Konfiguration
 
 - [[In TOML gehört ein Schlüssel zur zuletzt geöffneten Tabelle]] – warum eine Einstellung ohne Meldung wirkungslos bleibt
 - [[In TOML setzt ein Backslash die Zeile nur zwischen doppelten Anführungszeichen fort]] – lange Werte auf mehrere Zeilen verteilen
+- [[Ein ungültiger Wert kann die ganze Konfigurationsdatei außer Kraft setzen]] – warum auf einmal mehrere Einstellungen nicht gelten
 - [[Das Init-Skript von Starship enthält den festen Pfad des Programms]] – was beim Verschieben des Programms und in Containern zu beachten ist
 
 ## Ausgaben in Skripten auswerten
