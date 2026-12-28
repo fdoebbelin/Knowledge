@@ -12,7 +12,7 @@
 Den Zettelkasten `fdoebbelin/Knowledge` (öffentlich, Obsidian/Quartz) pflegen und das private Archiv `Knowledge-Archiv` schrittweise übernehmen. Die Regeln stehen in `AGENTS.md`, der ausführliche Projektstand in `_meta/handoff.md`.
 
 ## Erledigt in dieser Session
-- 15 Commits von `origin/main` per Fast-Forward geholt (Stand von fedora bis `79b6a04`)
+- 15 Commits von `origin/main` per Fast-Forward geholt (Stand von yoga920 (früher `fedora`) bis `79b6a04`)
 - Inbox-Sendung vom 2026-12-16 eingeordnet (10 Notizen, die unversioniert auf bluefin lagen): 11 neue Zettel und der neue Strukturzettel `struktur/Laravel.md`, in `index.md` eingetragen
 - Neuer Abschnitt „Umstieg von MySQL“ in `struktur/SQLite.md`; Einträge in „Web und Browser“, „Netzwerk und Freigaben“ (Abschnitt „Andere Rechner erreichen“) und „Git und Dateiablage“ (Abschnitt „Stolpersteine“)
 - Die Strato-Notiz ist aufgeteilt; neu ist „Befehle auf fremden Servern laufen über SSH mit geschlossenem stdin und Zeitgrenze“
@@ -44,6 +44,6 @@ Weitere offene Punkte:
 - `_meta/migration.csv`, `scripts/migration.nu` – Migrationsprotokoll
 
 ## Nicht in Git
-- `Knowledge-Archiv` liegt auf bluefin unter `~/Projekte/Knowledge-Archiv`; ob der Klon aktuell ist, ist ungeklärt (vor dem Migrieren `git fetch`). Auf fedora ebenfalls unter `~/Projekte/Knowledge-Archiv`
+- `Knowledge-Archiv` liegt auf bluefin unter `~/Projekte/Knowledge-Archiv`; ob der Klon aktuell ist, ist ungeklärt (vor dem Migrieren `git fetch`). Auf yoga920 ebenfalls unter `~/Projekte/Knowledge-Archiv`
 - Auf bluefin: Nushell 0.115.1, kein Ordner `chat-protokolle` in Nextcloud
 - Testdaten nur im flüchtigen Scratchpad, nichts davon wird gebraucht
