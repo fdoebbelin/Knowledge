@@ -1,7 +1,5 @@
-# Obsidian: arbeitsplatzbezogene Dateien
-.obsidian/workspace*.json
-.obsidian/cache
-.obsidian/plugins/*/data.json
+# Obsidian: Einstellungen bleiben auf dem jeweiligen Rechner
+.obsidian/
 .trash/
 
 # Quartz-Build (lokal)
